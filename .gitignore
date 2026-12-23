@@ -1,0 +1,131 @@
+# AnatoCards AI-XR – Root .gitignore
+# Protects against committing Unity caches, build outputs, IDE artifacts,
+# Python virtual environments, API keys, and local secrets.
+
+# =================
+# Unity Generated
+# =================
+[Uu]nity[Pp]roject/[Ll]ibrary/
+[Uu]nity[Pp]roject/[Tt]emp/
+[Uu]nity[Pp]roject/[Oo]bj/
+[Uu]nity[Pp]roject/[Bb]uild/
+[Uu]nity[Pp]roject/[Bb]uilds/
+[Uu]nity[Pp]roject/[Ll]ogs/
+[Uu]nity[Pp]roject/[Uu]ser[Ss]ettings/
+[Uu]nity[Pp]roject/[Mm]emory[Cc]aptures/
+[Uu]nity[Pp]roject/[Rr]ecordings/
+[Uu]nity[Pp]roject/[Aa]ssets/AssetStoreTools*
+[Uu]nity[Pp]roject/[Aa]ssets/Plugins/Editor/JetBrains*
+[Uu]nity[Pp]roject/ProjectSettings/BurstAotSettings_*.json
+[Uu]nity[Pp]roject/ProjectSettings/CommonBurstAotSettings.json
+
+# Generic Unity paths (if opened directly)
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emory[Cc]aptures/
+
+# Unity package manager / cache artifacts
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+crashlytics-build.properties
+
+# =================
+# Builds & Packages
+# =================
+*.apk
+*.aab
+*.unitypackage
+*.app
+*.ipa
+*.zip
+!AnatomyCards/**/*.zip
+
+# =================
+# Visual Studio / VS Code / Rider
+# =================
+.vs/
+.vscode/
+.idea/
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# =================
+# Blender Backups
+# =================
+*.blend1
+*.blend2
+*.blend@
+
+# =================
+# Python / AI Backend
+# =================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Node / Faculty Dashboard (future)
+node_modules/
+.next/
+.vite/
+
+# =================
+# Secrets & Local Configuration
+# =================
+.env
+.env.*
+!.env.example
+*secret*
+*secrets*
+*apikey*
+*api_key*
+*.pem
+*.key
+*.keystore
+*.jks
+*.p12
+local.properties
+config.local.json
+appsettings.Development.json
+
+# =================
+# OS Generated Files
+# =================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
