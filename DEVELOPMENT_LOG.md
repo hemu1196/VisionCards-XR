@@ -29,7 +29,14 @@ Inspected the Windows 11 development machine using non-destructive PowerShell qu
 
 ### Errors / Issues Encountered
 1. Initial PowerShell inspection snippet had a minor variable-colon syntax error (`"$er:"` instead of `"${er}:"`), corrected and re-run cleanly.
-2. **OneDrive Desktop Warning:** Desktop resolves inside `OneDrive\Attachments\OneDrive\Desktop`. Heavy Unity cache folders (`Library/`, `Temp/`) inside OneDrive may cause sync slowdowns or file locking during Unity imports/builds.
+2. **OneDrive Desktop Warning:** Desktop resolves inside `OneDrive\Attachments\OneDrive\Desktop`, and **OneDrive is actively running (PID 18624)**. Heavy Unity cache folders (`Library/`, `Temp/`) inside OneDrive may cause sync slowdowns, file-locking errors, or exhaust cloud storage quota.
+3. **Wikimedia HTTP 429:** Automated download of `High_quality_skull.stl` (`41.06 MB`) returned `HTTP 429 Too many requests` from `upload.wikimedia.org`. No file was written; verified `High_quality_skull.stl` does **not** exist in `BlenderAssets/RawModels/`.
+4. **GitHub REST API Rate Limit:** Subsequent unauthenticated call to `api.github.com/repos/Z-Anatomy/Models-of-human-anatomy` hit rate limit after initial directory listing succeeded; read `License.txt` and `Readme.md` directly via `raw.githubusercontent.com/.../master/` with HTTP 200.
+
+### Verified Template & Asset Checks
+- Unity `6000.7.1f1` includes local URP blank template: `com.unity.template.urp-blank-17.3.2.tgz` (~25.3 MB).
+- Verified `Z-Anatomy/Models-of-human-anatomy` (`master` branch) contains `Z-Anatomy.zip` (**82.72 MB**) and `TA2.csv` (**1.44 MB**), licensed under **CC BY-SA 4.0** (with BodyParts3D attribution; Inner Ear sub-model is CC BY-NC-SA 4.0 and Kidney is CC BY-NC 4.0).
+- Local Git repository initialized on branch `main` (commit `db9bc24`, no remote).
 
 ### Key Architectural Decisions
 - Selected **Unity `6000.7.1f1` (Unity 6.7 LTS)** as the target editor because it is already installed, actively supported LTS, and includes complete Android SDK/NDK/OpenJDK tooling required for Meta Quest 3.
@@ -47,5 +54,7 @@ Inspected the Windows 11 development machine using non-destructive PowerShell qu
 - `HARDWARE_REQUIREMENTS.md`
 
 ### Next Action
-- Initialize local Git repository in `AnatoCards-AI-XR/`.
-- Confirm preferred skull asset download (Coretti 41 MB STL vs Z-Anatomy 87–130 MB archive) and initialize Unity `6000.7.1f1` URP project (`UnityProject/`) to begin Phase 1.
+- Confirm with user before executing Phase 1 heavy operations:
+  1. **Unity Project Location:** Keep `UnityProject/` in OneDrive Desktop (pause OneDrive sync) vs place `UnityProject/` outside OneDrive (e.g., `D:\AnatoCards-AI-XR\UnityProject`, 254.81 GB free).
+  2. **Skull Asset Download:** Approve downloading `Z-Anatomy.zip` (`82.72 MB`, named separable bones) from GitHub **or** manually downloading `High_quality_skull.stl` (`41.06 MB`) from Wikimedia Commons in a browser.
+- Once confirmed, initialize Unity `6000.7.1f1` URP project, extract/optimize the skull in Blender `5.3.0`, and build the desktop-first `SkullExplorer` scene.
