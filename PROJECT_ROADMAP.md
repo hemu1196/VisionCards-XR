@@ -12,20 +12,21 @@ Incremental milestone plan prioritizing a working graphical prototype before XR 
 - [x] Research legally reusable human skull assets and Meta Quest 3 QR tracking capabilities.
 - [x] Initialize local Git repository (no remote).
 
-## Phase 1 — Initial Graphical Prototype (`SkullExplorer` Desktop) *(Next / In Progress)*
-- [ ] Initialize Unity `6000.7.1f1` URP project inside `UnityProject/` with modular `Assets/_AnatoCards/` folder layout.
-- [ ] Acquire approved open-licensed human skull model into `BlenderAssets/RawModels/`.
-- [ ] Inspect mesh topology, normals, scale, pivots, and separable bones in Blender `5.3.0`.
-- [ ] Optimize mesh & materials for standalone Quest 3 and export FBX into `BlenderAssets/Exports/`.
-- [ ] Build `SkullExplorer` scene with desktop camera/input controls: **rotate**, **zoom/scale**, **reset**.
-- [ ] Verify lighting, bone material, and stable frame rate on HP Victus.
+## Phase 1 — Initial Graphical Prototype (`SkullExplorer` Desktop) *(Completed)*
+- [x] Move active project to `D:\AnatoCards-AI-XR\` outside OneDrive (Desktop Phase 0 copy preserved).
+- [x] Initialize Unity `6000.7.1f1` URP project inside `UnityProject/` with modular `Assets/_AnatoCards/` folder layout.
+- [x] Download, verify (SHA256), extract, and inventory Z-Anatomy (`82.72 MB`, CC BY-SA 4.0) + `TA2.csv`.
+- [x] Extract 22 canonical skull bones + 28 permanent teeth (50 meshes), optimize (`153,300` → `112,824` tris), and export `HumanSkull.fbx` (`2.84 MB`) via Blender `5.3.0` (`prepare_skull.py`).
+- [x] Build `SkullExplorer` scene with desktop camera/input controls: **rotate**, **zoom/scale**, **reset**, dark-navy/cyan medical HUD.
+- [x] Run automated Unity validation (**13/13 checks passed**).
+- [ ] Manual interactive desktop QA + frame-rate check on HP Victus (user launches `Builds/Windows/AnatoCardsAIXR.exe`).
 
-## Phase 2 — Interactive Anatomy Exploration
-- [ ] Add modular script architecture (`Core`, `XR`, `CardTracking`, `Anatomy`, `Interaction`, `AI`, `UI`).
-- [ ] Implement individual bone selection, highlighting, isolate/hide, and restore-all controls.
-- [ ] Add ScriptableObject anatomy metadata (name, verified short description, source attribution).
-- [ ] Implement toggleable floating labels and exploded view (if model bones are separable).
-- [ ] Build reusable UI prefabs with medical-education visual style (cyan/blue accents, high contrast).
+## Phase 2 — Interactive Anatomy Exploration *(Core Implemented in Phase 1; Polish Remaining)*
+- [x] Modular script architecture (`Core`, `Anatomy`, `Interaction`, `UI`, `Editor`; `XR`, `CardTracking`, `AI` directories reserved).
+- [x] Individual bone selection, cyan highlight, hide, isolate, restore-all, and live bone search.
+- [x] Structured JSON anatomy metadata (`TA2` + OpenStax *A&P 2e*) for all 50 meshes.
+- [x] Toggleable screen-space anatomy labels and reversible exploded view slider (`restoreError = 0.0000000m`).
+- [ ] Polish additional reusable prefabs, ScriptableObject asset wrappers, and visual desktop usability tuning.
 
 ## Phase 3 — Meta Quest 3 Standalone XR Integration
 - [ ] Configure Android build target, OpenXR, Meta XR SDK, Interaction SDK, Passthrough, and MRUK.

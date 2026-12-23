@@ -1,0 +1,7246 @@
+{
+  "blender_version": "5.3.0",
+  "source_file": "D:\\AnatoCards-AI-XR\\BlenderAssets\\RawModels\\Z-Anatomy\\Z-Anatomy\\Startup.blend",
+  "total_objects": 7184,
+  "total_meshes": 4569,
+  "total_materials": 188,
+  "total_collections": 1944,
+  "collections_summary": [
+    {
+      "collection": "1: Skeletal system",
+      "mesh_count": 1244,
+      "tris": 598979
+    },
+    {
+      "collection": "4: Muscular system",
+      "mesh_count": 789,
+      "tris": 2138247
+    },
+    {
+      "collection": "2: Muscular insertions",
+      "mesh_count": 705,
+      "tris": 63843
+    },
+    {
+      "collection": "3: Joints",
+      "mesh_count": 480,
+      "tris": 160201
+    },
+    {
+      "collection": "7: Nervous system & Sense organs",
+      "mesh_count": 460,
+      "tris": 788098
+    },
+    {
+      "collection": "9: Regions of human body",
+      "mesh_count": 299,
+      "tris": 66881
+    },
+    {
+      "collection": "8: Visceral systems",
+      "mesh_count": 254,
+      "tris": 83918
+    },
+    {
+      "collection": "6: Lymphoid organs",
+      "mesh_count": 220,
+      "tris": 127009
+    },
+    {
+      "collection": "5: Cardiovascular system",
+      "mesh_count": 60,
+      "tris": 67840
+    },
+    {
+      "collection": "Reference lines, reference planes, movements",
+      "mesh_count": 19,
+      "tris": 2278
+    },
+    {
+      "collection": "General terms",
+      "mesh_count": 14,
+      "tris": 354
+    },
+    {
+      "collection": "Movements",
+      "mesh_count": 11,
+      "tris": 312
+    },
+    {
+      "collection": "Reference lines",
+      "mesh_count": 8,
+      "tris": 992
+    },
+    {
+      "collection": "Cross section planes",
+      "mesh_count": 3,
+      "tris": 0
+    },
+    {
+      "collection": "Scene Collection",
+      "mesh_count": 3,
+      "tris": 525
+    }
+  ],
+  "inventory_counts": {
+    "skeleton": 250,
+    "lungs": 53,
+    "skull_bones": 167,
+    "brain": 41,
+    "heart": 25
+  },
+  "inventory_samples": {
+    "skeleton": [
+      {
+        "name": "(Anterior tibial node).l",
+        "collections": [
+          "6: Lymphoid organs",
+          "Left lower limb",
+          "Lymphoid system"
+        ],
+        "verts": 86,
+        "tris": 168
+      },
+      {
+        "name": "(Anterior tibial node).r",
+        "collections": [
+          "6: Lymphoid organs",
+          "Lymphoid system",
+          "Right lower limb"
+        ],
+        "verts": 86,
+        "tris": 168
+      },
+      {
+        "name": "(Canal for vertebral artery).j",
+        "collections": [
+          "1: Skeletal system",
+          "Atlas"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "(Fibular node).l",
+        "collections": [
+          "6: Lymphoid organs",
+          "Left lower limb"
+        ],
+        "verts": 86,
+        "tris": 168
+      },
+      {
+        "name": "(Fibular node).r",
+        "collections": [
+          "6: Lymphoid organs",
+          "Right lower limb"
+        ],
+        "verts": 86,
+        "tris": 168
+      },
+      {
+        "name": "(Posterior tibial node).l",
+        "collections": [
+          "6: Lymphoid organs",
+          "Left lower limb",
+          "Lymphoid system"
+        ],
+        "verts": 86,
+        "tris": 168
+      },
+      {
+        "name": "(Posterior tibial node).r",
+        "collections": [
+          "6: Lymphoid organs",
+          "Lymphoid system",
+          "Right lower limb"
+        ],
+        "verts": 86,
+        "tris": 168
+      },
+      {
+        "name": "Ala of ilium.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Ala of ilium.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Ala of sacrum.j",
+        "collections": [
+          "1: Skeletal system"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Anatomical neck of humerus.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Anatomical neck of humerus.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Angle of rib.i",
+        "collections": [
+          "1: Skeletal system",
+          "Body of rib",
+          "Bonus collection",
+          "Thorax",
+          "Trunk"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Angle of rib.j",
+        "collections": [
+          "1: Skeletal system",
+          "Body of rib",
+          "Bonus collection",
+          "Thorax",
+          "Trunk"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Annular ligament of radius.l",
+        "collections": [
+          "3: Joints",
+          "Elbow joint",
+          "Left upper limb"
+        ],
+        "verts": 30,
+        "tris": 36
+      },
+      {
+        "name": "Annular ligament of radius.r",
+        "collections": [
+          "3: Joints",
+          "Elbow joint",
+          "Right upper limb"
+        ],
+        "verts": 30,
+        "tris": 36
+      },
+      {
+        "name": "Anterior border of fibula.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Anterior border of fibula.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Anterior border of humerus.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Anterior border of humerus.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Anterior border of radius.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Anterior border of radius.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Anterior border of tibia.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Anterior border of tibia.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Anterior border of ulna.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Anterior border of ulna.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Anterior cells of ethmoid bone.l",
+        "collections": [
+          "1: Skeletal system"
+        ],
+        "verts": 72,
+        "tris": 136
+      },
+      {
+        "name": "Anterior cells of ethmoid bone.r",
+        "collections": [
+          "1: Skeletal system"
+        ],
+        "verts": 72,
+        "tris": 136
+      },
+      {
+        "name": "Anterior ligament of fibular head.l",
+        "collections": [
+          "3: Joints",
+          "Left lower limb",
+          "Superior tibiofibular joint"
+        ],
+        "verts": 10,
+        "tris": 8
+      },
+      {
+        "name": "Anterior ligament of fibular head.r",
+        "collections": [
+          "3: Joints",
+          "Right lower limb",
+          "Superior tibiofibular joint"
+        ],
+        "verts": 10,
+        "tris": 8
+      },
+      {
+        "name": "Anterior meniscotibial ligament (Lateral meniscus).l",
+        "collections": [
+          "3: Joints",
+          "Lateral meniscus",
+          "Left lower limb"
+        ],
+        "verts": 20,
+        "tris": 24
+      },
+      {
+        "name": "Anterior meniscotibial ligament (Lateral meniscus).r",
+        "collections": [
+          "3: Joints",
+          "Lateral meniscus",
+          "Right lower limb"
+        ],
+        "verts": 20,
+        "tris": 24
+      },
+      {
+        "name": "Anterior meniscotibial ligament (Medial meniscus).l",
+        "collections": [
+          "3: Joints",
+          "Left lower limb",
+          "Medial meniscus"
+        ],
+        "verts": 10,
+        "tris": 9
+      },
+      {
+        "name": "Anterior meniscotibial ligament (Medial meniscus).r",
+        "collections": [
+          "3: Joints",
+          "Medial meniscus",
+          "Right lower limb"
+        ],
+        "verts": 10,
+        "tris": 9
+      },
+      {
+        "name": "Anterior surface of radius.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Anterior surface of radius.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Anterior talofibular ligament.l",
+        "collections": [
+          "3: Joints",
+          "Lateral collateral ligament",
+          "Left foot",
+          "Left lower limb"
+        ],
+        "verts": 4,
+        "tris": 2
+      },
+      {
+        "name": "Anterior talofibular ligament.r",
+        "collections": [
+          "3: Joints",
+          "Lateral collateral ligament",
+          "Right foot",
+          "Right lower limb"
+        ],
+        "verts": 4,
+        "tris": 2
+      },
+      {
+        "name": "Anterior tarsal tendon sheaths.j",
+        "collections": [
+          "4: Muscular system",
+          "Muscles of lower limb",
+          "Right lower limb"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Anterior tibiofibular ligament.l",
+        "collections": [
+          "3: Joints",
+          "Left foot",
+          "Left lower limb",
+          "Tibiofibular syndesmosis"
+        ],
+        "verts": 20,
+        "tris": 24
+      },
+      {
+        "name": "Anterior tibiofibular ligament.r",
+        "collections": [
+          "3: Joints",
+          "Right foot",
+          "Right lower limb",
+          "Tibiofibular syndesmosis"
+        ],
+        "verts": 20,
+        "tris": 24
+      },
+      {
+        "name": "Anterolateral surface of humerus.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Anterolateral surface of humerus.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Anteromedial surface of fibula.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Anteromedial surface of fibula.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Anteromedial surface of humerus.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Anteromedial surface of humerus.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Apex of coccyx.j",
+        "collections": [
+          "1: Skeletal system",
+          "Coccyx",
+          "Trunk"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Apex of head of fibula.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Apex of head of fibula.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Apex of sacrum.j",
+        "collections": [
+          "1: Skeletal system"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Arcuate line of ilium.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Arcuate line of ilium.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Articular capsule of interphalangeal joint of great toe.l",
+        "collections": [
+          "3: Joints",
+          "Interphalangeal joints of foot",
+          "Left foot",
+          "Left lower limb"
+        ],
+        "verts": 60,
+        "tris": 96
+      },
+      {
+        "name": "Articular capsule of interphalangeal joint of great toe.r",
+        "collections": [
+          "3: Joints",
+          "Interphalangeal joints of foot",
+          "Right foot",
+          "Right lower limb"
+        ],
+        "verts": 60,
+        "tris": 96
+      },
+      {
+        "name": "Articular capsule of radiocarpal joint.l",
+        "collections": [
+          "3: Joints",
+          "Distal radio-ulnar joint",
+          "Joints of hand",
+          "Left hand",
+          "Left upper limb"
+        ],
+        "verts": 207,
+        "tris": 331
+      },
+      {
+        "name": "Articular capsule of radiocarpal joint.r",
+        "collections": [
+          "3: Joints",
+          "Distal radio-ulnar joint",
+          "Joints of hand",
+          "Right hand",
+          "Right upper limb"
+        ],
+        "verts": 207,
+        "tris": 331
+      },
+      {
+        "name": "Articular capsule of superior tibiofibular joint.l",
+        "collections": [
+          "3: Joints",
+          "Left lower limb",
+          "Superior tibiofibular joint"
+        ],
+        "verts": 42,
+        "tris": 56
+      },
+      {
+        "name": "Articular capsule of superior tibiofibular joint.r",
+        "collections": [
+          "3: Joints",
+          "Right lower limb",
+          "Superior tibiofibular joint"
+        ],
+        "verts": 42,
+        "tris": 56
+      },
+      {
+        "name": "Articular capsules of distal interphalangeal joints of foot.l",
+        "collections": [
+          "3: Joints",
+          "Interphalangeal joints of foot",
+          "Left foot",
+          "Left lower limb"
+        ],
+        "verts": 220,
+        "tris": 356
+      },
+      {
+        "name": "Articular capsules of distal interphalangeal joints of foot.r",
+        "collections": [
+          "3: Joints",
+          "Interphalangeal joints of foot",
+          "Right foot",
+          "Right lower limb"
+        ],
+        "verts": 220,
+        "tris": 356
+      },
+      {
+        "name": "Articular capsules of distal interphalangeal joints.l",
+        "collections": [
+          "3: Joints",
+          "Interphalangeal joints of hand",
+          "Left hand",
+          "Left upper limb"
+        ],
+        "verts": 235,
+        "tris": 376
+      },
+      {
+        "name": "Articular capsules of distal interphalangeal joints.r",
+        "collections": [
+          "3: Joints",
+          "Interphalangeal joints of hand",
+          "Right hand",
+          "Right upper limb"
+        ],
+        "verts": 235,
+        "tris": 376
+      },
+      {
+        "name": "Articular capsules of metacarpophalangeal joints.l",
+        "collections": [
+          "3: Joints",
+          "Left hand",
+          "Left upper limb",
+          "Metacarpophalangeal joints"
+        ],
+        "verts": 244,
+        "tris": 392
+      },
+      {
+        "name": "Articular capsules of metacarpophalangeal joints.r",
+        "collections": [
+          "3: Joints",
+          "Metacarpophalangeal joints",
+          "Right hand",
+          "Right upper limb"
+        ],
+        "verts": 244,
+        "tris": 392
+      },
+      {
+        "name": "Articular capsules of metatarsophalangeal joints.l",
+        "collections": [
+          "3: Joints",
+          "Left foot",
+          "Left lower limb",
+          "Metatarsophalangeal joints"
+        ],
+        "verts": 273,
+        "tris": 438
+      },
+      {
+        "name": "Articular capsules of metatarsophalangeal joints.r",
+        "collections": [
+          "3: Joints",
+          "Metatarsophalangeal joints",
+          "Right foot",
+          "Right lower limb"
+        ],
+        "verts": 273,
+        "tris": 438
+      },
+      {
+        "name": "Articular capsules of proximal interphalangeal joints of foot.l",
+        "collections": [
+          "3: Joints",
+          "Interphalangeal joints of foot",
+          "Left foot",
+          "Left lower limb"
+        ],
+        "verts": 226,
+        "tris": 366
+      },
+      {
+        "name": "Articular capsules of proximal interphalangeal joints of foot.r",
+        "collections": [
+          "3: Joints",
+          "Interphalangeal joints of foot",
+          "Right foot",
+          "Right lower limb"
+        ],
+        "verts": 226,
+        "tris": 366
+      },
+      {
+        "name": "Articular capsules of proximal interphalangeal joints.l",
+        "collections": [
+          "3: Joints",
+          "Interphalangeal joints of hand",
+          "Left hand",
+          "Left upper limb"
+        ],
+        "verts": 215,
+        "tris": 348
+      },
+      {
+        "name": "Articular capsules of proximal interphalangeal joints.r",
+        "collections": [
+          "3: Joints",
+          "Interphalangeal joints of hand",
+          "Right hand",
+          "Right upper limb"
+        ],
+        "verts": 215,
+        "tris": 348
+      },
+      {
+        "name": "Articular circumference of head of radius.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Articular circumference of head of radius.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Articular circumference of head of ulna.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Articular circumference of head of ulna.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Articular disc of distal radio-ulnar joint.l",
+        "collections": [
+          "3: Joints",
+          "Distal radio-ulnar joint",
+          "Left upper limb"
+        ],
+        "verts": 8,
+        "tris": 7
+      },
+      {
+        "name": "Articular disc of distal radio-ulnar joint.r",
+        "collections": [
+          "3: Joints",
+          "Distal radio-ulnar joint",
+          "Right upper limb"
+        ],
+        "verts": 8,
+        "tris": 7
+      },
+      {
+        "name": "Articular facet of head of fibula.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Articular facet of head of fibula.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Articular facet of head of radius.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Articular facet of head of radius.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Articular facet of tubercle of rib.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Thorax",
+          "Trunk",
+          "Tubercle of rib"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Articular facet of tubercle of rib.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Thorax",
+          "Trunk",
+          "Tubercle of rib"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Articular facets of head of rib.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head of rib",
+          "Thorax",
+          "Trunk"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Articular facets of head of rib.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head of rib",
+          "Thorax",
+          "Trunk"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Auricular surface of ilium.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Auricular surface of ilium.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Auricular surface of sacrum.j",
+        "collections": [
+          "1: Skeletal system"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Base of coccyx.j",
+        "collections": [
+          "1: Skeletal system",
+          "Coccyx",
+          "Trunk"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Base of metatarsal bone.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Left lower limb",
+          "Metatarsal bone",
+          "Right foot"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Base of metatarsal bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Metatarsal bone",
+          "Right foot",
+          "Right lower limb"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Base of sacrum.j",
+        "collections": [
+          "1: Skeletal system"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Basilar part of occipital bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Basilar part of occipital bone",
+          "Head",
+          "Squamous part of occipital bone"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Body of clavicle.i",
+        "collections": [
+          "1: Skeletal system",
+          "Body of clavicle",
+          "Bonus collection",
+          "Left upper limb"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Body of clavicle.j",
+        "collections": [
+          "1: Skeletal system",
+          "Body of clavicle",
+          "Bonus collection",
+          "Right upper limb"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Body of femur.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Body of femur.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Body of fibula.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Body of fibula.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Body of humerus.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Body of humerus.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Body of hyoid bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Hyoid bone",
+          "Neck"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Body of ilium.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Body of ilium.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Body of ischium.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Body of ischium.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Body of metacarpal bone.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Body of metacarpal bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Body of metatarsal bone.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Left lower limb",
+          "Metatarsal bone",
+          "Right foot"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Body of metatarsal bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Metatarsal bone",
+          "Right foot",
+          "Right lower limb"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Body of pubis.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Body of pubis.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Body of radius.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Body of radius.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Body of rib.i",
+        "collections": [
+          "1: Skeletal system",
+          "Body of rib",
+          "Bonus collection",
+          "Thorax",
+          "Trunk"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Body of rib.j",
+        "collections": [
+          "1: Skeletal system",
+          "Body of rib",
+          "Bonus collection",
+          "Thorax",
+          "Trunk"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Body of sphenoid bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Body of sphenoid bone",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Body of sternum",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Sternum",
+          "Thoracic skeleton",
+          "Thorax",
+          "Trunk"
+        ],
+        "verts": 2240,
+        "tris": 4466
+      },
+      {
+        "name": "Body of tibia.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Body of tibia.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Body of ulna.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Body of ulna.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Bones of cranium.j",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Bones of foot.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bones of free lower limb",
+          "Bones of lower limb",
+          "Right foot",
+          "Right lower limb"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Bones of free part of lower limb.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bones of free lower limb",
+          "Bones of lower limb",
+          "Right lower limb"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Bones of free part of upper limb.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bones of upper limb",
+          "Right upper limb"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Bones of hand.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bones of upper limb",
+          "Right upper limb"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Bones of lower limb.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bones of lower limb",
+          "Right lower limb"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Bones of pectoral girdle.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bones of upper limb",
+          "Right upper limb"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Bones of pelvic girdle.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bones of lower limb",
+          "Right lower limb"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Bones of thorax.j",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Thoracic skeleton",
+          "Thorax",
+          "Trunk"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Bones of upper limb.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bones of upper limb",
+          "Right upper limb"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Bones of vertebral column.j",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Trunk"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Calcaneofibular ligament.l",
+        "collections": [
+          "3: Joints",
+          "Lateral collateral ligament",
+          "Left foot",
+          "Left lower limb"
+        ],
+        "verts": 4,
+        "tris": 2
+      },
+      {
+        "name": "Calcaneofibular ligament.r",
+        "collections": [
+          "3: Joints",
+          "Lateral collateral ligament",
+          "Right foot",
+          "Right lower limb"
+        ],
+        "verts": 4,
+        "tris": 2
+      },
+      {
+        "name": "Capitate bone.l",
+        "collections": [
+          "1: Skeletal system",
+          "Appendicular skeleton",
+          "Bonus collection",
+          "Left upper limb",
+          "Right hand"
+        ],
+        "verts": 238,
+        "tris": 472
+      },
+      {
+        "name": "Capitate bone.r",
+        "collections": [
+          "1: Skeletal system",
+          "Appendicular skeleton",
+          "Bonus collection",
+          "Right hand",
+          "Right upper limb"
+        ],
+        "verts": 238,
+        "tris": 472
+      },
+      {
+        "name": "Capitulum of humerus.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Capitulum of humerus.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Carpal articular surface.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Carpal articular surface.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Carpal bones.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bones of upper limb",
+          "Right upper limb"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Carpal region.j",
+        "collections": [
+          "9: Regions of human body",
+          "Carpal region"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Carpal tendon sheaths.j",
+        "collections": [
+          "4: Muscular system",
+          "Right upper limb"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Cartilaginous joints of sternum.j",
+        "collections": [
+          "3: Joints"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Cervical vertebra.j",
+        "collections": [
+          "1: Skeletal system",
+          "Cervical vertebra"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Cervical vertebrae.j",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Clavicle.l",
+        "collections": [
+          "1: Skeletal system",
+          "Appendicular skeleton",
+          "Bones of pectoral girdle",
+          "Bones of upper limb",
+          "Bonus collection",
+          "Left upper limb",
+          "Trunk"
+        ],
+        "verts": 789,
+        "tris": 1550
+      },
+      {
+        "name": "Clavicle.r",
+        "collections": [
+          "1: Skeletal system",
+          "Appendicular skeleton",
+          "Bones of pectoral girdle",
+          "Bones of upper limb",
+          "Bonus collection",
+          "Right upper limb",
+          "Trunk"
+        ],
+        "verts": 789,
+        "tris": 1550
+      },
+      {
+        "name": "Coccyx",
+        "collections": [
+          "1: Skeletal system",
+          "Abdomen",
+          "Axial skeleton",
+          "Back",
+          "Bony pelvis",
+          "Pelvis",
+          "Trunk",
+          "Vertebral column"
+        ],
+        "verts": 589,
+        "tris": 1166
+      },
+      {
+        "name": "Coccyx.j",
+        "collections": [
+          "1: Skeletal system",
+          "Coccyx",
+          "Trunk"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Collateral interphalangeal ligaments of foot.l",
+        "collections": [
+          "3: Joints",
+          "Interphalangeal joints of foot",
+          "Left foot",
+          "Left lower limb"
+        ],
+        "verts": 238,
+        "tris": 233
+      },
+      {
+        "name": "Collateral interphalangeal ligaments of foot.r",
+        "collections": [
+          "3: Joints",
+          "Interphalangeal joints of foot",
+          "Right foot",
+          "Right lower limb"
+        ],
+        "verts": 238,
+        "tris": 233
+      },
+      {
+        "name": "Collateral interphalangeal ligaments of hand.l",
+        "collections": [
+          "3: Joints",
+          "Interphalangeal joints of hand",
+          "Left hand",
+          "Left upper limb"
+        ],
+        "verts": 188,
+        "tris": 152
+      },
+      {
+        "name": "Collateral interphalangeal ligaments of hand.r",
+        "collections": [
+          "3: Joints",
+          "Interphalangeal joints of hand",
+          "Right hand",
+          "Right upper limb"
+        ],
+        "verts": 188,
+        "tris": 152
+      },
+      {
+        "name": "Collateral metacarpophalangeal ligaments.l",
+        "collections": [
+          "3: Joints",
+          "Left hand",
+          "Left upper limb",
+          "Metacarpophalangeal joints"
+        ],
+        "verts": 100,
+        "tris": 80
+      },
+      {
+        "name": "Collateral metacarpophalangeal ligaments.r",
+        "collections": [
+          "3: Joints",
+          "Metacarpophalangeal joints",
+          "Right hand",
+          "Right upper limb"
+        ],
+        "verts": 100,
+        "tris": 80
+      },
+      {
+        "name": "Collateral metatarsophalangeal ligaments.l",
+        "collections": [
+          "3: Joints",
+          "Left foot",
+          "Left lower limb",
+          "Metatarsophalangeal joints"
+        ],
+        "verts": 140,
+        "tris": 144
+      },
+      {
+        "name": "Collateral metatarsophalangeal ligaments.r",
+        "collections": [
+          "3: Joints",
+          "Metatarsophalangeal joints",
+          "Right foot",
+          "Right lower limb"
+        ],
+        "verts": 140,
+        "tris": 144
+      },
+      {
+        "name": "Common tendon sheath of fibularis muscles.l",
+        "collections": [
+          "4: Muscular system",
+          "Left lower limb",
+          "Tendon sheaths"
+        ],
+        "verts": 194,
+        "tris": 384
+      },
+      {
+        "name": "Common tendon sheath of fibularis muscles.r",
+        "collections": [
+          "4: Muscular system",
+          "Right lower limb",
+          "Tendon sheaths"
+        ],
+        "verts": 194,
+        "tris": 384
+      },
+      {
+        "name": "Condyle of humerus.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Condyle of humerus.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Coronoid process of ulna.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Coronoid process of ulna.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Costal cartilage of eighth rib.l",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cartilages",
+          "Costal cartilages",
+          "Thoracic skeleton",
+          "Thorax",
+          "Trunk"
+        ],
+        "verts": 328,
+        "tris": 652
+      },
+      {
+        "name": "Costal cartilage of eighth rib.r",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cartilages",
+          "Costal cartilages",
+          "Thoracic skeleton",
+          "Thorax",
+          "Trunk"
+        ],
+        "verts": 328,
+        "tris": 652
+      },
+      {
+        "name": "Costal cartilage of fifth rib.l",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cartilages",
+          "Costal cartilages",
+          "Thoracic skeleton",
+          "Thorax",
+          "Trunk"
+        ],
+        "verts": 543,
+        "tris": 1082
+      },
+      {
+        "name": "Costal cartilage of fifth rib.r",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cartilages",
+          "Costal cartilages",
+          "Thoracic skeleton",
+          "Thorax",
+          "Trunk"
+        ],
+        "verts": 543,
+        "tris": 1082
+      },
+      {
+        "name": "Costal cartilage of first rib.l",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cartilages",
+          "Costal cartilages",
+          "Thoracic skeleton",
+          "Thorax",
+          "Trunk"
+        ],
+        "verts": 233,
+        "tris": 462
+      },
+      {
+        "name": "Costal cartilage of first rib.r",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cartilages",
+          "Costal cartilages",
+          "Thoracic skeleton",
+          "Thorax",
+          "Trunk"
+        ],
+        "verts": 233,
+        "tris": 462
+      },
+      {
+        "name": "Costal cartilage of fourth rib.l",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cartilages",
+          "Costal cartilages",
+          "Thoracic skeleton",
+          "Thorax",
+          "Trunk"
+        ],
+        "verts": 375,
+        "tris": 746
+      },
+      {
+        "name": "Costal cartilage of fourth rib.r",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cartilages",
+          "Costal cartilages",
+          "Thoracic skeleton",
+          "Thorax",
+          "Trunk"
+        ],
+        "verts": 375,
+        "tris": 746
+      },
+      {
+        "name": "Costal cartilage of ninth rib.l",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cartilages",
+          "Costal cartilages",
+          "Thoracic skeleton",
+          "Thorax",
+          "Trunk"
+        ],
+        "verts": 246,
+        "tris": 488
+      },
+      {
+        "name": "Costal cartilage of ninth rib.r",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cartilages",
+          "Costal cartilages",
+          "Thoracic skeleton",
+          "Thorax",
+          "Trunk"
+        ],
+        "verts": 246,
+        "tris": 488
+      },
+      {
+        "name": "Costal cartilage of second rib.l",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cartilages",
+          "Costal cartilages",
+          "Thoracic skeleton",
+          "Thorax",
+          "Trunk"
+        ],
+        "verts": 286,
+        "tris": 568
+      },
+      {
+        "name": "Costal cartilage of second rib.r",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cartilages",
+          "Costal cartilages",
+          "Thoracic skeleton",
+          "Thorax",
+          "Trunk"
+        ],
+        "verts": 286,
+        "tris": 568
+      },
+      {
+        "name": "Costal cartilage of seventh rib.l",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cartilages",
+          "Costal cartilages",
+          "Thoracic skeleton",
+          "Thorax",
+          "Trunk"
+        ],
+        "verts": 1149,
+        "tris": 2294
+      },
+      {
+        "name": "Costal cartilage of seventh rib.r",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cartilages",
+          "Costal cartilages",
+          "Thoracic skeleton",
+          "Thorax",
+          "Trunk"
+        ],
+        "verts": 1149,
+        "tris": 2294
+      },
+      {
+        "name": "Costal cartilage of sixth rib.l",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cartilages",
+          "Costal cartilages",
+          "Thoracic skeleton",
+          "Thorax",
+          "Trunk"
+        ],
+        "verts": 679,
+        "tris": 1354
+      },
+      {
+        "name": "Costal cartilage of sixth rib.r",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cartilages",
+          "Costal cartilages",
+          "Thoracic skeleton",
+          "Thorax",
+          "Trunk"
+        ],
+        "verts": 679,
+        "tris": 1354
+      },
+      {
+        "name": "Costal cartilage of tenth rib.l",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cartilages",
+          "Costal cartilages",
+          "Thoracic skeleton",
+          "Thorax",
+          "Trunk"
+        ],
+        "verts": 191,
+        "tris": 378
+      },
+      {
+        "name": "Costal cartilage of tenth rib.r",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cartilages",
+          "Costal cartilages",
+          "Thoracic skeleton",
+          "Thorax",
+          "Trunk"
+        ],
+        "verts": 191,
+        "tris": 378
+      },
+      {
+        "name": "Costal cartilage of third rib.l",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cartilages",
+          "Costal cartilages",
+          "Thoracic skeleton",
+          "Thorax",
+          "Trunk"
+        ],
+        "verts": 302,
+        "tris": 600
+      },
+      {
+        "name": "Costal cartilage of third rib.r",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cartilages",
+          "Costal cartilages",
+          "Thoracic skeleton",
+          "Thorax",
+          "Trunk"
+        ],
+        "verts": 302,
+        "tris": 600
+      },
+      {
+        "name": "Costal surface of scapula.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Costal surface of scapula.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Crest of head of rib.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head of rib",
+          "Thorax",
+          "Trunk"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Crest of head of rib.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head of rib",
+          "Thorax",
+          "Trunk"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Crest of neck of rib.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Neck of rib",
+          "Thorax",
+          "Trunk"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Crest of neck of rib.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Neck of rib",
+          "Thorax",
+          "Trunk"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Cuboid bone.l",
+        "collections": [
+          "1: Skeletal system",
+          "Appendicular skeleton",
+          "Bones of free lower limb",
+          "Bones of lower limb",
+          "Bonus collection",
+          "Left lower limb",
+          "Right foot"
+        ],
+        "verts": 501,
+        "tris": 998
+      },
+      {
+        "name": "Cuboid bone.r",
+        "collections": [
+          "1: Skeletal system",
+          "Appendicular skeleton",
+          "Bones of free lower limb",
+          "Bones of lower limb",
+          "Bonus collection",
+          "Right foot",
+          "Right lower limb"
+        ],
+        "verts": 501,
+        "tris": 998
+      },
+      {
+        "name": "Cuneometatarsal interosseous ligaments.l",
+        "collections": [
+          "3: Joints",
+          "Left foot",
+          "Left lower limb",
+          "Tarsometatarsal joints"
+        ],
+        "verts": 12,
+        "tris": 6
+      },
+      {
+        "name": "Cuneometatarsal interosseous ligaments.r",
+        "collections": [
+          "3: Joints",
+          "Right foot",
+          "Right lower limb",
+          "Tarsometatarsal joints"
+        ],
+        "verts": 12,
+        "tris": 6
+      },
+      {
+        "name": "Deep infrapatellar bursa.l",
+        "collections": [
+          "4: Muscular system",
+          "Bursae",
+          "Left lower limb"
+        ],
+        "verts": 63,
+        "tris": 96
+      },
+      {
+        "name": "Deep infrapatellar bursa.r",
+        "collections": [
+          "4: Muscular system",
+          "Bursae",
+          "Right lower limb"
+        ],
+        "verts": 63,
+        "tris": 96
+      },
+      {
+        "name": "Deep part of tibial collateral ligament.l",
+        "collections": [
+          "3: Joints",
+          "Left lower limb",
+          "Tibial collateral ligament"
+        ],
+        "verts": 24,
+        "tris": 20
+      },
+      {
+        "name": "Deep part of tibial collateral ligament.r",
+        "collections": [
+          "3: Joints",
+          "Right lower limb",
+          "Tibial collateral ligament"
+        ],
+        "verts": 24,
+        "tris": 20
+      },
+      {
+        "name": "Deep transverse metacarpal ligament.l",
+        "collections": [
+          "3: Joints",
+          "Left hand",
+          "Left upper limb",
+          "Metacarpophalangeal joints"
+        ],
+        "verts": 18,
+        "tris": 12
+      },
+      {
+        "name": "Deep transverse metacarpal ligament.r",
+        "collections": [
+          "3: Joints",
+          "Metacarpophalangeal joints",
+          "Right hand",
+          "Right upper limb"
+        ],
+        "verts": 18,
+        "tris": 12
+      },
+      {
+        "name": "Deep transverse metatarsal ligament.l",
+        "collections": [
+          "3: Joints",
+          "Left foot",
+          "Left lower limb",
+          "Metatarsophalangeal joints"
+        ],
+        "verts": 18,
+        "tris": 10
+      },
+      {
+        "name": "Deep transverse metatarsal ligament.r",
+        "collections": [
+          "3: Joints",
+          "Metatarsophalangeal joints",
+          "Right foot",
+          "Right lower limb"
+        ],
+        "verts": 18,
+        "tris": 10
+      },
+      {
+        "name": "Distal radio-ulnar joint.j",
+        "collections": [
+          "3: Joints"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Dorsal carpal tendon sheaths.j",
+        "collections": [
+          "4: Muscular system",
+          "Right upper limb"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Dorsal carpometacarpal ligaments.l",
+        "collections": [
+          "3: Joints",
+          "Carpometacarpal joints",
+          "Left hand",
+          "Left upper limb"
+        ],
+        "verts": 43,
+        "tris": 26
+      },
+      {
+        "name": "Dorsal carpometacarpal ligaments.r",
+        "collections": [
+          "3: Joints",
+          "Carpometacarpal joints",
+          "Right hand",
+          "Right upper limb"
+        ],
+        "verts": 43,
+        "tris": 26
+      },
+      {
+        "name": "Dorsal intercarpal ligaments.l",
+        "collections": [
+          "3: Joints",
+          "Dorsal intercarpal ligaments",
+          "Left hand",
+          "Left upper limb"
+        ],
+        "verts": 33,
+        "tris": 39
+      },
+      {
+        "name": "Dorsal intercarpal ligaments.r",
+        "collections": [
+          "3: Joints",
+          "Dorsal intercarpal ligaments",
+          "Right hand",
+          "Right upper limb"
+        ],
+        "verts": 33,
+        "tris": 39
+      },
+      {
+        "name": "Dorsal metacarpal ligaments.l",
+        "collections": [
+          "3: Joints",
+          "Intermetacarpal joints",
+          "Left hand",
+          "Left upper limb"
+        ],
+        "verts": 16,
+        "tris": 8
+      },
+      {
+        "name": "Dorsal metacarpal ligaments.r",
+        "collections": [
+          "3: Joints",
+          "Intermetacarpal joints",
+          "Right hand",
+          "Right upper limb"
+        ],
+        "verts": 16,
+        "tris": 8
+      },
+      {
+        "name": "Dorsal metatarsal ligaments.l",
+        "collections": [
+          "3: Joints",
+          "Intermetatarsal joints",
+          "Left foot",
+          "Left lower limb"
+        ],
+        "verts": 18,
+        "tris": 10
+      },
+      {
+        "name": "Dorsal metatarsal ligaments.r",
+        "collections": [
+          "3: Joints",
+          "Intermetatarsal joints",
+          "Right foot",
+          "Right lower limb"
+        ],
+        "verts": 18,
+        "tris": 10
+      },
+      {
+        "name": "Dorsal radio-ulnar ligament.l",
+        "collections": [
+          "3: Joints",
+          "Distal radio-ulnar joint",
+          "Left upper limb"
+        ],
+        "verts": 4,
+        "tris": 2
+      },
+      {
+        "name": "Dorsal radio-ulnar ligament.r",
+        "collections": [
+          "3: Joints",
+          "Distal radio-ulnar joint",
+          "Right upper limb"
+        ],
+        "verts": 4,
+        "tris": 2
+      },
+      {
+        "name": "Dorsal radiocarpal ligament.l",
+        "collections": [
+          "3: Joints",
+          "Joints of hand",
+          "Left hand",
+          "Left upper limb",
+          "Radiocarpal joint"
+        ],
+        "verts": 22,
+        "tris": 20
+      },
+      {
+        "name": "Dorsal radiocarpal ligament.r",
+        "collections": [
+          "3: Joints",
+          "Joints of hand",
+          "Radiocarpal joint",
+          "Right hand",
+          "Right upper limb"
+        ],
+        "verts": 22,
+        "tris": 20
+      },
+      {
+        "name": "Dorsal surface of sacrum.j",
+        "collections": [
+          "1: Skeletal system"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Dorsal tarsometatarsal ligaments.l",
+        "collections": [
+          "3: Joints",
+          "Left foot",
+          "Left lower limb",
+          "Tarsometatarsal joints"
+        ],
+        "verts": 39,
+        "tris": 28
+      },
+      {
+        "name": "Dorsal tarsometatarsal ligaments.r",
+        "collections": [
+          "3: Joints",
+          "Right foot",
+          "Right lower limb",
+          "Tarsometatarsal joints"
+        ],
+        "verts": 39,
+        "tris": 28
+      },
+      {
+        "name": "Dorsal ulnocarpal ligament.l",
+        "collections": [
+          "3: Joints",
+          "Joints of hand",
+          "Left hand",
+          "Left upper limb",
+          "Radiocarpal joint"
+        ],
+        "verts": 13,
+        "tris": 8
+      },
+      {
+        "name": "Dorsal ulnocarpal ligament.r",
+        "collections": [
+          "3: Joints",
+          "Joints of hand",
+          "Radiocarpal joint",
+          "Right hand",
+          "Right upper limb"
+        ],
+        "verts": 13,
+        "tris": 8
+      },
+      {
+        "name": "Eighth rib.l",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "False ribs",
+          "Ribs",
+          "Thoracic skeleton",
+          "Thorax",
+          "Trunk"
+        ],
+        "verts": 4137,
+        "tris": 8270
+      },
+      {
+        "name": "Eighth rib.r",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "False ribs",
+          "Ribs",
+          "Thoracic skeleton",
+          "Thorax",
+          "Trunk"
+        ],
+        "verts": 4137,
+        "tris": 8270
+      },
+      {
+        "name": "Eleventh rib.l",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "False ribs",
+          "Floating ribs",
+          "Ribs",
+          "Thoracic skeleton",
+          "Thorax",
+          "Trunk"
+        ],
+        "verts": 2519,
+        "tris": 5034
+      },
+      {
+        "name": "Eleventh rib.r",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "False ribs",
+          "Floating ribs",
+          "Ribs",
+          "Thoracic skeleton",
+          "Thorax",
+          "Trunk"
+        ],
+        "verts": 2519,
+        "tris": 5034
+      },
+      {
+        "name": "Ethmoid bone",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Cranium",
+          "Head"
+        ],
+        "verts": 2108,
+        "tris": 4215
+      },
+      {
+        "name": "Extensor carpi ulnaris.el",
+        "collections": [
+          "2: Muscular insertions"
+        ],
+        "verts": 7,
+        "tris": 5
+      },
+      {
+        "name": "Extensor carpi ulnaris.er",
+        "collections": [
+          "2: Muscular insertions"
+        ],
+        "verts": 7,
+        "tris": 5
+      },
+      {
+        "name": "Extensor carpi ulnaris.ol",
+        "collections": [
+          "2: Muscular insertions"
+        ],
+        "verts": 11,
+        "tris": 9
+      },
+      {
+        "name": "Extensor carpi ulnaris.or",
+        "collections": [
+          "2: Muscular insertions"
+        ],
+        "verts": 11,
+        "tris": 9
+      },
+      {
+        "name": "External surface of frontal bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "External surface of squamous part of frontal bone"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "External surface of parietal bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Extracranial bones of head.j",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Facial bones.j",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "False ribs.j",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Thoracic skeleton",
+          "Thorax"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Femur.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Femur.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Femur.l",
+        "collections": [
+          "1: Skeletal system",
+          "Appendicular skeleton",
+          "Bones of free lower limb",
+          "Bones of lower limb",
+          "Bonus collection",
+          "Left lower limb"
+        ],
+        "verts": 1899,
+        "tris": 3794
+      },
+      {
+        "name": "Femur.r",
+        "collections": [
+          "1: Skeletal system",
+          "Appendicular skeleton",
+          "Bones of free lower limb",
+          "Bones of lower limb",
+          "Bonus collection",
+          "Right lower limb"
+        ],
+        "verts": 1899,
+        "tris": 3794
+      },
+      {
+        "name": "Fibula.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Fibula.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Fibula.l",
+        "collections": [
+          "1: Skeletal system",
+          "Appendicular skeleton",
+          "Bones of free lower limb",
+          "Bones of lower limb",
+          "Bonus collection",
+          "Left lower limb"
+        ],
+        "verts": 653,
+        "tris": 1264
+      },
+      {
+        "name": "Fibula.r",
+        "collections": [
+          "1: Skeletal system",
+          "Appendicular skeleton",
+          "Bones of free lower limb",
+          "Bones of lower limb",
+          "Bonus collection",
+          "Right lower limb"
+        ],
+        "verts": 653,
+        "tris": 1264
+      },
+      {
+        "name": "Fibular",
+        "collections": [
+          "General terms",
+          "Orientations",
+          "Reference lines, reference planes, movements"
+        ],
+        "verts": 23,
+        "tris": 21
+      },
+      {
+        "name": "Fibular articular facet.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Fibular articular facet.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Fibular collateral ligament.l",
+        "collections": [
+          "3: Joints",
+          "Knee joint",
+          "Left lower limb"
+        ],
+        "verts": 8,
+        "tris": 6
+      },
+      {
+        "name": "Fibular collateral ligament.r",
+        "collections": [
+          "3: Joints",
+          "Knee joint",
+          "Right lower limb"
+        ],
+        "verts": 8,
+        "tris": 6
+      },
+      {
+        "name": "Fibular notch.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection"
+        ],
+        "verts": 2,
+        "tris": 0
+      }
+    ],
+    "lungs": [
+      {
+        "name": "Anterior basal segment of left lung (SVIII).j",
+        "collections": [
+          "8: Visceral systems"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Anterior basal segment of right lung (SVIII).j",
+        "collections": [
+          "8: Visceral systems"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Anterior border of lung.j",
+        "collections": [
+          "8: Visceral systems"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Anterior segment of left lung (SIII).j",
+        "collections": [
+          "8: Visceral systems"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Anterior segment of right lung (SIII).j",
+        "collections": [
+          "8: Visceral systems"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Apex of lung.j",
+        "collections": [
+          "8: Visceral systems"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Apical segment of right lung (SI).j",
+        "collections": [
+          "8: Visceral systems"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Apicoposterior segment of left lung (SI+SII).j",
+        "collections": [
+          "8: Visceral systems"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Base of lung.j",
+        "collections": [
+          "8: Visceral systems"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Cardiac impression of lung.j",
+        "collections": [
+          "8: Visceral systems"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Cardiac notch of left lung.j",
+        "collections": [
+          "8: Visceral systems"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Costal surface of lung.j",
+        "collections": [
+          "8: Visceral systems"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Diaphragmatic surface of lung.j",
+        "collections": [
+          "8: Visceral systems"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Hilum of lung.j",
+        "collections": [
+          "8: Visceral systems"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Horizontal fissure of right lung.j",
+        "collections": [
+          "8: Visceral systems"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Inferior border of lung.j",
+        "collections": [
+          "8: Visceral systems"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Inferior lingular segment of left lung (SV).j",
+        "collections": [
+          "8: Visceral systems"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Inferior lobar artery of left lung.j",
+        "collections": [
+          "5: Cardiovascular system"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Inferior lobe of left lung",
+        "collections": [
+          "8: Visceral systems",
+          "Lungs",
+          "Respiratory system",
+          "Thorax",
+          "Trunk"
+        ],
+        "verts": 1142,
+        "tris": 2275
+      },
+      {
+        "name": "Inferior lobe of right lung",
+        "collections": [
+          "8: Visceral systems",
+          "Lungs",
+          "Respiratory system",
+          "Thorax",
+          "Trunk"
+        ],
+        "verts": 1040,
+        "tris": 2074
+      },
+      {
+        "name": "Interlobar surface of lung.j",
+        "collections": [
+          "8: Visceral systems"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Lateral basal segment of left lung (SIX).j",
+        "collections": [
+          "8: Visceral systems"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Lateral basal segment of right lung (SIX).j",
+        "collections": [
+          "8: Visceral systems"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Lateral segment of right lung (SIV).j",
+        "collections": [
+          "8: Visceral systems"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Left lung.j",
+        "collections": [
+          "8: Visceral systems",
+          "Respiratory system"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Lingula of left lung.j",
+        "collections": [
+          "8: Visceral systems"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Lobe of lung.j",
+        "collections": [
+          "8: Visceral systems"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Lungs.j",
+        "collections": [
+          "8: Visceral systems",
+          "Respiratory system"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Medial basal segment of left lung (SVII).j",
+        "collections": [
+          "8: Visceral systems"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Medial basal segment of right lung (SVII).j",
+        "collections": [
+          "8: Visceral systems"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Medial segment of right lung (SV).j",
+        "collections": [
+          "8: Visceral systems"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Medial surface of lung.j",
+        "collections": [
+          "8: Visceral systems"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Mediastinal surface of lung.j",
+        "collections": [
+          "8: Visceral systems"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Middle lobe of right lung",
+        "collections": [
+          "8: Visceral systems",
+          "Lungs",
+          "Respiratory system",
+          "Thorax",
+          "Trunk"
+        ],
+        "verts": 914,
+        "tris": 1818
+      },
+      {
+        "name": "Oblique fissure of left lung.j",
+        "collections": [
+          "8: Visceral systems"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Oblique fissure of right lung.j",
+        "collections": [
+          "8: Visceral systems"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Paratracheal cervical nodes",
+        "collections": [
+          "6: Lymphoid organs",
+          "Neck",
+          "Trunk"
+        ],
+        "verts": 516,
+        "tris": 1008
+      },
+      {
+        "name": "Paratracheal thoracic nodes",
+        "collections": [
+          "6: Lymphoid organs"
+        ],
+        "verts": 860,
+        "tris": 1680
+      },
+      {
+        "name": "Pleura",
+        "collections": [
+          "8: Visceral systems",
+          "Respiratory system",
+          "Thorax",
+          "Trunk"
+        ],
+        "verts": 3442,
+        "tris": 6876
+      },
+      {
+        "name": "Posterior basal segment of left lung (SX).j",
+        "collections": [
+          "8: Visceral systems"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Posterior basal segment of right lung (SX).j",
+        "collections": [
+          "8: Visceral systems"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Posterior segment of right lung (SII).j",
+        "collections": [
+          "8: Visceral systems"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Pretracheal nodes.l",
+        "collections": [
+          "6: Lymphoid organs",
+          "Neck",
+          "Trunk"
+        ],
+        "verts": 258,
+        "tris": 504
+      },
+      {
+        "name": "Pretracheal nodes.r",
+        "collections": [
+          "6: Lymphoid organs",
+          "Neck",
+          "Trunk"
+        ],
+        "verts": 258,
+        "tris": 504
+      },
+      {
+        "name": "Right lung.j",
+        "collections": [
+          "8: Visceral systems",
+          "Respiratory system"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Root of lung.j",
+        "collections": [
+          "8: Visceral systems"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Superior lingular segment of left lung (SIV).j",
+        "collections": [
+          "8: Visceral systems"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Superior lobar artery of left lung.j",
+        "collections": [
+          "5: Cardiovascular system"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Superior lobe of left lung",
+        "collections": [
+          "8: Visceral systems",
+          "Lungs",
+          "Respiratory system",
+          "Thorax",
+          "Trunk"
+        ],
+        "verts": 1141,
+        "tris": 2265
+      },
+      {
+        "name": "Superior lobe of right lung",
+        "collections": [
+          "8: Visceral systems",
+          "Lungs",
+          "Respiratory system",
+          "Thorax",
+          "Trunk"
+        ],
+        "verts": 968,
+        "tris": 1910
+      },
+      {
+        "name": "Superior segment of left lung (SVI).j",
+        "collections": [
+          "8: Visceral systems"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Superior segment of right lung (SVI).j",
+        "collections": [
+          "8: Visceral systems"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Trachea",
+        "collections": [
+          "8: Visceral systems",
+          "Bronchi",
+          "Respiratory system",
+          "Thorax",
+          "Trunk"
+        ],
+        "verts": 2400,
+        "tris": 4756
+      }
+    ],
+    "skull_bones": [
+      {
+        "name": "Anterior cells of ethmoid bone.l",
+        "collections": [
+          "1: Skeletal system"
+        ],
+        "verts": 72,
+        "tris": 136
+      },
+      {
+        "name": "Anterior cells of ethmoid bone.r",
+        "collections": [
+          "1: Skeletal system"
+        ],
+        "verts": 72,
+        "tris": 136
+      },
+      {
+        "name": "Anterior limb of stapes.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Stapes"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Anterior limb of stapes.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Stapes"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Anterior process of malleus.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Malleus"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Anterior process of malleus.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Malleus"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Articular facet for malleus.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Incus"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Articular facet for malleus.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Incus"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Articular facet for stapes.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Incus"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Articular facet for stapes.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Incus"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Articular facet of head of malleus.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Malleus"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Articular facet of head of malleus.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Malleus"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Articular facet of head of stapes.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Stapes"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Articular facet of head of stapes.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Stapes"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Base of mandible.j",
+        "collections": [
+          "1: Skeletal system",
+          "Head",
+          "Mandible"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Base of stapes.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Stapes"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Base of stapes.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Stapes"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Basilar part of occipital bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Basilar part of occipital bone",
+          "Head",
+          "Squamous part of occipital bone"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Body of hyoid bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Hyoid bone",
+          "Neck"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Body of incus.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Incus"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Body of incus.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Incus"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Body of mandible.j",
+        "collections": [
+          "1: Skeletal system",
+          "Head",
+          "Mandible"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Body of sphenoid bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Body of sphenoid bone",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Crown of tooth.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Posterior teeth"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Crown of tooth.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Posterior teeth"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Cusp of tooth.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Posterior teeth"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Cusp of tooth.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Posterior teeth"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Distal surface of tooth.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Posterior teeth"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Distal surface of tooth.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Posterior teeth"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Ethmoid bone",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Cranium",
+          "Head"
+        ],
+        "verts": 2108,
+        "tris": 4215
+      },
+      {
+        "name": "External surface of frontal bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "External surface of squamous part of frontal bone"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "External surface of parietal bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Foramen caecum of frontal bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Frontal bone",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Frontal angle of parietal bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Frontal bone",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Cranium",
+          "Head"
+        ],
+        "verts": 3902,
+        "tris": 7776
+      },
+      {
+        "name": "Frontal border of parietal bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Greater horn of hyoid bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Hyoid bone",
+          "Neck"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Handle of malleus.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Malleus"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Handle of malleus.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Malleus"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Head of malleus.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Malleus"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Head of malleus.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Malleus"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Hyoid bone",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Extracranial bones of head",
+          "Head",
+          "Neck",
+          "Trunk"
+        ],
+        "verts": 664,
+        "tris": 1324
+      },
+      {
+        "name": "Incus.l",
+        "collections": [
+          "1: Skeletal system",
+          "Auditory ossicles",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cranium",
+          "Head"
+        ],
+        "verts": 1268,
+        "tris": 2532
+      },
+      {
+        "name": "Incus.r",
+        "collections": [
+          "1: Skeletal system",
+          "Auditory ossicles",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cranium",
+          "Head"
+        ],
+        "verts": 1268,
+        "tris": 2532
+      },
+      {
+        "name": "Inferior nasal concha bone.l",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cranium",
+          "Head"
+        ],
+        "verts": 238,
+        "tris": 476
+      },
+      {
+        "name": "Inferior nasal concha bone.r",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cranium",
+          "Head"
+        ],
+        "verts": 238,
+        "tris": 476
+      },
+      {
+        "name": "Internal surface of parietal bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Internal surface of squamous part of frontal bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Head",
+          "Internal surface of frontal bone"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Intrajugular process of occipital bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Head",
+          "Lateral part of occipital bone"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Jugular notch of occipital bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Head",
+          "Lateral part of occipital bone",
+          "Squamous part of occipital bone"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Lacrimal bone.l",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cranium",
+          "Head"
+        ],
+        "verts": 296,
+        "tris": 588
+      },
+      {
+        "name": "Lacrimal bone.r",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cranium",
+          "Head"
+        ],
+        "verts": 296,
+        "tris": 588
+      },
+      {
+        "name": "Lateral process of malleus.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Malleus"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Lateral process of malleus.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Malleus"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Lenticular process of incus.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Incus"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Lenticular process of incus.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Incus"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Lesser horn of hyoid bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Hyoid bone",
+          "Neck"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Lingual surface of tooth.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Posterior teeth"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Lingual surface of tooth.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Posterior teeth"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Long limb of incus.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Incus"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Long limb of incus.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Incus"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Lower canine.l",
+        "collections": [
+          "1: Skeletal system",
+          "Anterior teeth",
+          "Axial skeleton",
+          "Bonus collection",
+          "Digestive system",
+          "Head",
+          "Inferior teeth",
+          "Mandible",
+          "Teeth"
+        ],
+        "verts": 640,
+        "tris": 1276
+      },
+      {
+        "name": "Lower canine.r",
+        "collections": [
+          "1: Skeletal system",
+          "Anterior teeth",
+          "Axial skeleton",
+          "Bonus collection",
+          "Digestive system",
+          "Head",
+          "Inferior teeth",
+          "Mandible",
+          "Teeth"
+        ],
+        "verts": 640,
+        "tris": 1276
+      },
+      {
+        "name": "Lower first molar tooth.l",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Digestive system",
+          "Head",
+          "Inferior teeth",
+          "Mandible",
+          "Posterior teeth",
+          "Teeth"
+        ],
+        "verts": 2260,
+        "tris": 4508
+      },
+      {
+        "name": "Lower first molar tooth.r",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Digestive system",
+          "Head",
+          "Inferior teeth",
+          "Mandible",
+          "Posterior teeth",
+          "Teeth"
+        ],
+        "verts": 2260,
+        "tris": 4508
+      },
+      {
+        "name": "Lower first premolar.l",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Digestive system",
+          "Head",
+          "Inferior teeth",
+          "Mandible",
+          "Posterior teeth",
+          "Teeth"
+        ],
+        "verts": 613,
+        "tris": 1222
+      },
+      {
+        "name": "Lower first premolar.r",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Digestive system",
+          "Head",
+          "Inferior teeth",
+          "Mandible",
+          "Posterior teeth",
+          "Teeth"
+        ],
+        "verts": 613,
+        "tris": 1222
+      },
+      {
+        "name": "Lower lateral incisor.l",
+        "collections": [
+          "1: Skeletal system",
+          "Anterior teeth",
+          "Axial skeleton",
+          "Bonus collection",
+          "Digestive system",
+          "Head",
+          "Inferior teeth",
+          "Mandible",
+          "Teeth"
+        ],
+        "verts": 522,
+        "tris": 1040
+      },
+      {
+        "name": "Lower lateral incisor.r",
+        "collections": [
+          "1: Skeletal system",
+          "Anterior teeth",
+          "Axial skeleton",
+          "Bonus collection",
+          "Digestive system",
+          "Head",
+          "Inferior teeth",
+          "Mandible",
+          "Teeth"
+        ],
+        "verts": 522,
+        "tris": 1040
+      },
+      {
+        "name": "Lower medial incisor.r",
+        "collections": [
+          "1: Skeletal system",
+          "Anterior teeth",
+          "Axial skeleton",
+          "Bonus collection",
+          "Digestive system",
+          "Head",
+          "Inferior teeth",
+          "Mandible",
+          "Teeth"
+        ],
+        "verts": 494,
+        "tris": 984
+      },
+      {
+        "name": "Lower medial incisor.l",
+        "collections": [
+          "1: Skeletal system",
+          "Anterior teeth",
+          "Axial skeleton",
+          "Bonus collection",
+          "Digestive system",
+          "Head",
+          "Inferior teeth",
+          "Mandible",
+          "Teeth"
+        ],
+        "verts": 494,
+        "tris": 984
+      },
+      {
+        "name": "Lower second molar tooth.l",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Digestive system",
+          "Head",
+          "Inferior teeth",
+          "Mandible",
+          "Posterior teeth",
+          "Teeth"
+        ],
+        "verts": 840,
+        "tris": 1676
+      },
+      {
+        "name": "Lower second molar tooth.r",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Digestive system",
+          "Head",
+          "Inferior teeth",
+          "Mandible",
+          "Posterior teeth",
+          "Teeth"
+        ],
+        "verts": 840,
+        "tris": 1676
+      },
+      {
+        "name": "Lower second premolar.l",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Digestive system",
+          "Head",
+          "Inferior teeth",
+          "Mandible",
+          "Posterior teeth",
+          "Teeth"
+        ],
+        "verts": 592,
+        "tris": 1180
+      },
+      {
+        "name": "Lower second premolar.r",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Digestive system",
+          "Head",
+          "Inferior teeth",
+          "Mandible",
+          "Posterior teeth",
+          "Teeth"
+        ],
+        "verts": 592,
+        "tris": 1180
+      },
+      {
+        "name": "Malleus.l",
+        "collections": [
+          "1: Skeletal system",
+          "Auditory ossicles",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cranium",
+          "Head"
+        ],
+        "verts": 1993,
+        "tris": 3982
+      },
+      {
+        "name": "Malleus.r",
+        "collections": [
+          "1: Skeletal system",
+          "Auditory ossicles",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cranium",
+          "Head"
+        ],
+        "verts": 1993,
+        "tris": 3982
+      },
+      {
+        "name": "Mandible",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Extracranial bones of head",
+          "Head",
+          "Mandible"
+        ],
+        "verts": 9388,
+        "tris": 18838
+      },
+      {
+        "name": "Mastoid angle of parietal bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Maxilla.l",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cranium",
+          "Head",
+          "Right maxilla"
+        ],
+        "verts": 2399,
+        "tris": 4798
+      },
+      {
+        "name": "Maxilla.r",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cranium",
+          "Head",
+          "Right maxilla"
+        ],
+        "verts": 2399,
+        "tris": 4798
+      },
+      {
+        "name": "Maxillary dental arch.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Maxilla"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Maxillary dental arch.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Maxilla"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Maxillary surface of greater wing.j",
+        "collections": [
+          "1: Skeletal system",
+          "Greater wing",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Mesial surface of tooth.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Posterior teeth"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Mesial surface of tooth.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Posterior teeth"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Middle cells of ethmoid bone.l",
+        "collections": [
+          "1: Skeletal system"
+        ],
+        "verts": 84,
+        "tris": 160
+      },
+      {
+        "name": "Middle cells of ethmoid bone.r",
+        "collections": [
+          "1: Skeletal system"
+        ],
+        "verts": 84,
+        "tris": 160
+      },
+      {
+        "name": "Nasal bone.l",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cranium",
+          "Head"
+        ],
+        "verts": 148,
+        "tris": 292
+      },
+      {
+        "name": "Nasal bone.r",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cranium",
+          "Head"
+        ],
+        "verts": 148,
+        "tris": 292
+      },
+      {
+        "name": "Nasal spine of frontal bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Frontal bone",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Neck of malleus.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Malleus"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Neck of malleus.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Malleus"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Neck of tooth.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Posterior teeth"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Neck of tooth.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Posterior teeth"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Oblique line of mandible.j",
+        "collections": [
+          "1: Skeletal system",
+          "Head",
+          "Mandible"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Occipital angle of parietal bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Occipital bone",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Cranium",
+          "Head"
+        ],
+        "verts": 3757,
+        "tris": 7531
+      },
+      {
+        "name": "Occipital margin of temporal bone.i",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Occlusal surface of tooth.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Posterior teeth"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Occlusal surface of tooth.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Posterior teeth"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Orbital plate of frontal bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Frontal bone",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Orbital surface of frontal bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Frontal bone",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Palatine bone.l",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cranium",
+          "Head"
+        ],
+        "verts": 732,
+        "tris": 1460
+      },
+      {
+        "name": "Palatine bone.r",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cranium",
+          "Head"
+        ],
+        "verts": 732,
+        "tris": 1460
+      },
+      {
+        "name": "Parietal bone.l",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Cranium",
+          "Head"
+        ],
+        "verts": 3443,
+        "tris": 6886
+      },
+      {
+        "name": "Parietal bone.r",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Cranium",
+          "Head"
+        ],
+        "verts": 3386,
+        "tris": 6780
+      },
+      {
+        "name": "Petrous part of temporal bone.i",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Posterior cells of ethmoid bone.l",
+        "collections": [
+          "1: Skeletal system"
+        ],
+        "verts": 114,
+        "tris": 216
+      },
+      {
+        "name": "Posterior cells of ethmoid bone.r",
+        "collections": [
+          "1: Skeletal system"
+        ],
+        "verts": 114,
+        "tris": 216
+      },
+      {
+        "name": "Posterior limb of stapes.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Stapes"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Posterior limb of stapes.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Stapes"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Sphenoid bone",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Cranium",
+          "Head"
+        ],
+        "verts": 3650,
+        "tris": 7308
+      },
+      {
+        "name": "Sphenoidal angle of parietal bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Lateral part of occipital bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Head",
+          "Lateral part of occipital bone",
+          "Squamous part of occipital bone"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Mastoid border of occipital bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Head",
+          "Squamous part of occipital bone"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Nasal margin of frontal bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Head",
+          "Nasal part of frontal bone"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Nasal part of frontal bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Head",
+          "Nasal part of frontal bone"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Occipital border of parietal bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Occipital margin of temporal bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Orbital part of frontal bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Frontal bone",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Parietal margin of frontal bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Frontal bone",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Petrous part of temporal bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Root of tooth.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Posterior teeth"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Root of tooth.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Posterior teeth"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Sagittal border of parietal bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Sinus of frontal bone",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Cranium",
+          "Head"
+        ],
+        "verts": 770,
+        "tris": 1504
+      },
+      {
+        "name": "Sinus of sphenoid bone",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Cranium",
+          "Head"
+        ],
+        "verts": 210,
+        "tris": 384
+      },
+      {
+        "name": "Sphenoidal margin of frontal bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Frontal bone",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Spine of sphenoid bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Greater wing",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Squamosal border of parietal bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Squamous part of frontal bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Head",
+          "Squamous part of frontal bone"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Squamous part of occipital bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Head",
+          "Squamous part of occipital bone"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Squamous part of temporal bone.i",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Squamous part of temporal bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Stapes.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Stapes"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Stapes.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Stapes"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Stapes.l",
+        "collections": [
+          "1: Skeletal system",
+          "Auditory ossicles",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cranium",
+          "Head"
+        ],
+        "verts": 2171,
+        "tris": 4342
+      },
+      {
+        "name": "Stapes.r",
+        "collections": [
+          "1: Skeletal system",
+          "Auditory ossicles",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cranium",
+          "Head"
+        ],
+        "verts": 2171,
+        "tris": 4342
+      },
+      {
+        "name": "Styloid process of temporal bone.i",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Styloid process of temporal bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Temporal bone.l",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cranium",
+          "Head"
+        ],
+        "verts": 7051,
+        "tris": 14094
+      },
+      {
+        "name": "Temporal bone.r",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cranium",
+          "Head"
+        ],
+        "verts": 7051,
+        "tris": 14094
+      },
+      {
+        "name": "Temporal surface of frontal bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Head",
+          "Temporal surface of frontal bone"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Tympanic part of temporal bone.i",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Tympanic part of temporal bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Upper canine.l",
+        "collections": [
+          "1: Skeletal system",
+          "Anterior teeth",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cranium",
+          "Digestive system",
+          "Head",
+          "Right maxilla",
+          "Superior teeth",
+          "Teeth"
+        ],
+        "verts": 737,
+        "tris": 1470
+      },
+      {
+        "name": "Upper canine.r",
+        "collections": [
+          "1: Skeletal system",
+          "Anterior teeth",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cranium",
+          "Digestive system",
+          "Head",
+          "Right maxilla",
+          "Superior teeth",
+          "Teeth"
+        ],
+        "verts": 737,
+        "tris": 1470
+      },
+      {
+        "name": "Upper first molar tooth.l",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cranium",
+          "Digestive system",
+          "Head",
+          "Posterior teeth",
+          "Right maxilla",
+          "Superior teeth",
+          "Teeth"
+        ],
+        "verts": 1090,
+        "tris": 2176
+      },
+      {
+        "name": "Upper first molar tooth.r",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cranium",
+          "Digestive system",
+          "Head",
+          "Posterior teeth",
+          "Right maxilla",
+          "Superior teeth",
+          "Teeth"
+        ],
+        "verts": 1090,
+        "tris": 2176
+      },
+      {
+        "name": "Upper first premolar.l",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cranium",
+          "Digestive system",
+          "Head",
+          "Posterior teeth",
+          "Right maxilla",
+          "Superior teeth",
+          "Teeth"
+        ],
+        "verts": 844,
+        "tris": 1684
+      },
+      {
+        "name": "Upper first premolar.r",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cranium",
+          "Digestive system",
+          "Head",
+          "Posterior teeth",
+          "Right maxilla",
+          "Superior teeth",
+          "Teeth"
+        ],
+        "verts": 844,
+        "tris": 1684
+      },
+      {
+        "name": "Upper lateral incisor.l",
+        "collections": [
+          "1: Skeletal system",
+          "Anterior teeth",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cranium",
+          "Digestive system",
+          "Head",
+          "Right maxilla",
+          "Superior teeth",
+          "Teeth"
+        ],
+        "verts": 729,
+        "tris": 1454
+      },
+      {
+        "name": "Upper lateral incisor.r",
+        "collections": [
+          "1: Skeletal system",
+          "Anterior teeth",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cranium",
+          "Digestive system",
+          "Head",
+          "Right maxilla",
+          "Superior teeth",
+          "Teeth"
+        ],
+        "verts": 729,
+        "tris": 1454
+      },
+      {
+        "name": "Upper medial incisor.l",
+        "collections": [
+          "1: Skeletal system",
+          "Anterior teeth",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cranium",
+          "Digestive system",
+          "Head",
+          "Right maxilla",
+          "Superior teeth",
+          "Teeth"
+        ],
+        "verts": 686,
+        "tris": 1368
+      },
+      {
+        "name": "Upper medial incisor.r",
+        "collections": [
+          "1: Skeletal system",
+          "Anterior teeth",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cranium",
+          "Digestive system",
+          "Head",
+          "Right maxilla",
+          "Superior teeth",
+          "Teeth"
+        ],
+        "verts": 686,
+        "tris": 1368
+      },
+      {
+        "name": "Upper second molar tooth.l",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cranium",
+          "Digestive system",
+          "Head",
+          "Posterior teeth",
+          "Right maxilla",
+          "Superior teeth",
+          "Teeth"
+        ],
+        "verts": 924,
+        "tris": 1844
+      },
+      {
+        "name": "Upper second molar tooth.r",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cranium",
+          "Digestive system",
+          "Head",
+          "Posterior teeth",
+          "Right maxilla",
+          "Superior teeth",
+          "Teeth"
+        ],
+        "verts": 924,
+        "tris": 1844
+      },
+      {
+        "name": "Upper second premolar.l",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cranium",
+          "Digestive system",
+          "Head",
+          "Posterior teeth",
+          "Right maxilla",
+          "Superior teeth",
+          "Teeth"
+        ],
+        "verts": 779,
+        "tris": 1554
+      },
+      {
+        "name": "Upper second premolar.r",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cranium",
+          "Digestive system",
+          "Head",
+          "Posterior teeth",
+          "Right maxilla",
+          "Superior teeth",
+          "Teeth"
+        ],
+        "verts": 779,
+        "tris": 1554
+      },
+      {
+        "name": "Vaginal process of sphenoid bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Head",
+          "Vaginal process of sphenoid bone"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Vestibular surface of tooth.i",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Posterior teeth"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Vestibular surface of tooth.j",
+        "collections": [
+          "1: Skeletal system",
+          "Bonus collection",
+          "Head",
+          "Posterior teeth"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Vomer",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cranium",
+          "Head"
+        ],
+        "verts": 514,
+        "tris": 1022
+      },
+      {
+        "name": "Zygomatic bone.l",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cranium",
+          "Head"
+        ],
+        "verts": 666,
+        "tris": 1328
+      },
+      {
+        "name": "Zygomatic bone.r",
+        "collections": [
+          "1: Skeletal system",
+          "Axial skeleton",
+          "Bonus collection",
+          "Cranium",
+          "Head"
+        ],
+        "verts": 666,
+        "tris": 1328
+      },
+      {
+        "name": "Zygomatic process of frontal bone.j",
+        "collections": [
+          "1: Skeletal system",
+          "Frontal bone",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      }
+    ],
+    "brain": [
+      {
+        "name": "Anterior median fissure of medulla oblongata.j",
+        "collections": [
+          "7: Nervous system & Sense organs"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Anterolateral sulcus of medulla oblongata.j",
+        "collections": [
+          "7: Nervous system & Sense organs"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Aqueduct of midbrain",
+        "collections": [
+          "7: Nervous system & Sense organs",
+          "Brain",
+          "Brainstem",
+          "Central mesencephalic structures",
+          "Central nervous system",
+          "Head"
+        ],
+        "verts": 256,
+        "tris": 508
+      },
+      {
+        "name": "Basal forebrain.j",
+        "collections": [
+          "7: Nervous system & Sense organs",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Basilar part of pons.j",
+        "collections": [
+          "7: Nervous system & Sense organs",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Brain.j",
+        "collections": [
+          "7: Nervous system & Sense organs",
+          "Brain",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Brainstem.j",
+        "collections": [
+          "7: Nervous system & Sense organs",
+          "Brainstem",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Cerebellum.j",
+        "collections": [
+          "7: Nervous system & Sense organs",
+          "Cerebellum",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Cerebrum.j",
+        "collections": [
+          "7: Nervous system & Sense organs",
+          "Cerebrum",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Frontal lobe.j",
+        "collections": [
+          "7: Nervous system & Sense organs",
+          "Frontal lobe",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Grey matter of medulla oblongata.j",
+        "collections": [
+          "7: Nervous system & Sense organs"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Grey matter of tegmentum of midbrain.j",
+        "collections": [
+          "7: Nervous system & Sense organs",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Hippocampus.l",
+        "collections": [
+          "7: Nervous system & Sense organs",
+          "Brain",
+          "Central nervous system",
+          "Cerebrum",
+          "Head",
+          "Hippocampus",
+          "Left cerebral hemisphere",
+          "Telencephalon"
+        ],
+        "verts": 512,
+        "tris": 1020
+      },
+      {
+        "name": "Hippocampus.r",
+        "collections": [
+          "7: Nervous system & Sense organs",
+          "Brain",
+          "Central nervous system",
+          "Cerebrum",
+          "Head",
+          "Hippocampus",
+          "Right cerebal hemisphere",
+          "Telencephalon"
+        ],
+        "verts": 512,
+        "tris": 1020
+      },
+      {
+        "name": "Hypothalamus",
+        "collections": [
+          "7: Nervous system & Sense organs",
+          "Brain",
+          "Central nervous system",
+          "Cerebrum",
+          "Diencephalon",
+          "Head",
+          "Hypothalamus"
+        ],
+        "verts": 2148,
+        "tris": 4258
+      },
+      {
+        "name": "Lateral funiculus of medulla oblongata.j",
+        "collections": [
+          "7: Nervous system & Sense organs"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Lingula of cerebellum",
+        "collections": [
+          "7: Nervous system & Sense organs",
+          "Cerebellum",
+          "Head"
+        ],
+        "verts": 530,
+        "tris": 1028
+      },
+      {
+        "name": "Medulla oblongata.l",
+        "collections": [
+          "7: Nervous system & Sense organs",
+          "Brain",
+          "Brainstem",
+          "Central nervous system",
+          "Head",
+          "Medulla oblongata"
+        ],
+        "verts": 3042,
+        "tris": 6080
+      },
+      {
+        "name": "Medulla oblongata.r",
+        "collections": [
+          "7: Nervous system & Sense organs",
+          "Head"
+        ],
+        "verts": 3042,
+        "tris": 6080
+      },
+      {
+        "name": "Midbrain.j",
+        "collections": [
+          "7: Nervous system & Sense organs",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Midbrain.l",
+        "collections": [
+          "7: Nervous system & Sense organs",
+          "Brain",
+          "Brainstem",
+          "Central nervous system",
+          "Head",
+          "Midbrain"
+        ],
+        "verts": 3049,
+        "tris": 6092
+      },
+      {
+        "name": "Midbrain.r",
+        "collections": [
+          "7: Nervous system & Sense organs",
+          "Brain",
+          "Brainstem",
+          "Central nervous system",
+          "Head",
+          "Midbrain"
+        ],
+        "verts": 3049,
+        "tris": 6092
+      },
+      {
+        "name": "Occipital lobe.j",
+        "collections": [
+          "7: Nervous system & Sense organs",
+          "Head",
+          "Occipital lobe"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Parietal lobe.j",
+        "collections": [
+          "7: Nervous system & Sense organs",
+          "Head",
+          "Parietal lobe"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Inferior medulla oblongata.j",
+        "collections": [
+          "7: Nervous system & Sense organs",
+          "Head",
+          "Medulla oblongata"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Pons.l",
+        "collections": [
+          "7: Nervous system & Sense organs",
+          "Brain",
+          "Brainstem",
+          "Central nervous system",
+          "Head",
+          "Pons"
+        ],
+        "verts": 5088,
+        "tris": 10171
+      },
+      {
+        "name": "Pons.r",
+        "collections": [
+          "7: Nervous system & Sense organs",
+          "Brain",
+          "Brainstem",
+          "Central nervous system",
+          "Head",
+          "Pons"
+        ],
+        "verts": 5088,
+        "tris": 10171
+      },
+      {
+        "name": "Posterior median sulcus of medulla oblongata.j",
+        "collections": [
+          "7: Nervous system & Sense organs"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Posterolateral sulcus of medulla oblongata.j",
+        "collections": [
+          "7: Nervous system & Sense organs"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Pyramid of medulla oblongata.j",
+        "collections": [
+          "7: Nervous system & Sense organs"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Pyramid of medulla oblongata.l",
+        "collections": [
+          "7: Nervous system & Sense organs",
+          "Brain",
+          "Brainstem",
+          "Central nervous system",
+          "Head",
+          "Medulla oblongata"
+        ],
+        "verts": 482,
+        "tris": 960
+      },
+      {
+        "name": "Pyramid of medulla oblongata.r",
+        "collections": [
+          "7: Nervous system & Sense organs",
+          "Brain",
+          "Brainstem",
+          "Central nervous system",
+          "Head",
+          "Medulla oblongata"
+        ],
+        "verts": 482,
+        "tris": 960
+      },
+      {
+        "name": "Superior medulla oblongata.j",
+        "collections": [
+          "7: Nervous system & Sense organs",
+          "Head",
+          "Medulla oblongata"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Tectum of midbrain.j",
+        "collections": [
+          "7: Nervous system & Sense organs",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Tegmentum of midbrain.j",
+        "collections": [
+          "7: Nervous system & Sense organs",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Tegmentum of pons.j",
+        "collections": [
+          "7: Nervous system & Sense organs",
+          "Head"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Temporal lobe.j",
+        "collections": [
+          "7: Nervous system & Sense organs",
+          "Head",
+          "Temporal lobe"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Thalamus.l",
+        "collections": [
+          "7: Nervous system & Sense organs",
+          "Brain",
+          "Central nervous system",
+          "Cerebrum",
+          "Diencephalon",
+          "Head",
+          "Thalamus"
+        ],
+        "verts": 381,
+        "tris": 758
+      },
+      {
+        "name": "Thalamus.r",
+        "collections": [
+          "7: Nervous system & Sense organs",
+          "Brain",
+          "Central nervous system",
+          "Cerebrum",
+          "Diencephalon",
+          "Head",
+          "Thalamus"
+        ],
+        "verts": 381,
+        "tris": 758
+      },
+      {
+        "name": "Tonsil of cerebellum.l",
+        "collections": [
+          "7: Nervous system & Sense organs",
+          "Cerebellum",
+          "Head"
+        ],
+        "verts": 1821,
+        "tris": 3638
+      },
+      {
+        "name": "Tonsil of cerebellum.r",
+        "collections": [
+          "7: Nervous system & Sense organs",
+          "Cerebellum",
+          "Head"
+        ],
+        "verts": 1821,
+        "tris": 3638
+      }
+    ],
+    "heart": [
+      {
+        "name": "Anterior papillary muscle of right ventricle",
+        "collections": [
+          "5: Cardiovascular system",
+          "Heart",
+          "Trunk"
+        ],
+        "verts": 774,
+        "tris": 1544
+      },
+      {
+        "name": "Anterior surface of heart.j",
+        "collections": [
+          "5: Cardiovascular system"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Aorta.j",
+        "collections": [
+          "5: Cardiovascular system",
+          "Trunk"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Apex of heart.j",
+        "collections": [
+          "5: Cardiovascular system"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Arteries of heart.j",
+        "collections": [
+          "5: Cardiovascular system",
+          "Trunk"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Base of heart.j",
+        "collections": [
+          "5: Cardiovascular system"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Fourth ventricle",
+        "collections": [
+          "7: Nervous system & Sense organs",
+          "Brain",
+          "Brainstem",
+          "Central nervous system",
+          "Fourth ventricle",
+          "Head"
+        ],
+        "verts": 2915,
+        "tris": 5798
+      },
+      {
+        "name": "Inferior border of heart.j",
+        "collections": [
+          "5: Cardiovascular system"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Inferior papillary muscle of left ventricle",
+        "collections": [
+          "5: Cardiovascular system",
+          "Heart",
+          "Trunk"
+        ],
+        "verts": 782,
+        "tris": 1560
+      },
+      {
+        "name": "Inferior papillary muscle of right ventricle",
+        "collections": [
+          "5: Cardiovascular system",
+          "Heart",
+          "Trunk"
+        ],
+        "verts": 547,
+        "tris": 1090
+      },
+      {
+        "name": "Inferior surface of heart.j",
+        "collections": [
+          "5: Cardiovascular system"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Lateral ventricle.l",
+        "collections": [
+          "7: Nervous system & Sense organs",
+          "Brain",
+          "Central nervous system",
+          "Cerebrum",
+          "Head",
+          "Lateral ventricle",
+          "Left cerebral hemisphere",
+          "Telencephalon"
+        ],
+        "verts": 1451,
+        "tris": 2898
+      },
+      {
+        "name": "Lateral ventricle.r",
+        "collections": [
+          "7: Nervous system & Sense organs",
+          "Brain",
+          "Central nervous system",
+          "Cerebrum",
+          "Head",
+          "Lateral ventricle",
+          "Right cerebal hemisphere",
+          "Telencephalon"
+        ],
+        "verts": 1451,
+        "tris": 2898
+      },
+      {
+        "name": "Left atrium",
+        "collections": [
+          "5: Cardiovascular system",
+          "Heart",
+          "Trunk"
+        ],
+        "verts": 2609,
+        "tris": 5105
+      },
+      {
+        "name": "Left surface of heart.j",
+        "collections": [
+          "5: Cardiovascular system"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Left ventricle",
+        "collections": [
+          "5: Cardiovascular system",
+          "Heart",
+          "Trunk"
+        ],
+        "verts": 2856,
+        "tris": 5532
+      },
+      {
+        "name": "Right surface of heart.j",
+        "collections": [
+          "5: Cardiovascular system"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Septal papillary muscle of right ventricle",
+        "collections": [
+          "5: Cardiovascular system",
+          "Heart",
+          "Trunk"
+        ],
+        "verts": 424,
+        "tris": 844
+      },
+      {
+        "name": "Right atrium",
+        "collections": [
+          "5: Cardiovascular system",
+          "Heart",
+          "Trunk"
+        ],
+        "verts": 2878,
+        "tris": 5641
+      },
+      {
+        "name": "Right border of heart.j",
+        "collections": [
+          "5: Cardiovascular system"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Right ventricle",
+        "collections": [
+          "5: Cardiovascular system",
+          "Heart",
+          "Trunk"
+        ],
+        "verts": 2850,
+        "tris": 5533
+      },
+      {
+        "name": "Third ventricle",
+        "collections": [
+          "7: Nervous system & Sense organs",
+          "Brain",
+          "Central nervous system",
+          "Cerebrum",
+          "Diencephalon",
+          "Head",
+          "Third ventricle"
+        ],
+        "verts": 2158,
+        "tris": 4315
+      },
+      {
+        "name": "Root of aorta.j",
+        "collections": [
+          "5: Cardiovascular system"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Valvular complex of heart.j",
+        "collections": [
+          "5: Cardiovascular system"
+        ],
+        "verts": 2,
+        "tris": 0
+      },
+      {
+        "name": "Walls of lateral ventricle.j",
+        "collections": [
+          "7: Nervous system & Sense organs",
+          "Walls of lateral ventricle"
+        ],
+        "verts": 2,
+        "tris": 0
+      }
+    ]
+  },
+  "skull_candidates_count": 79,
+  "skull_candidates": [
+    {
+      "category": "ethmoid",
+      "name": "Anterior cells of ethmoid bone.l",
+      "collections": [
+        "1: Skeletal system"
+      ],
+      "verts": 72,
+      "tris": 136,
+      "hidden": false,
+      "dim_m": [
+        0.0081,
+        0.008,
+        0.0156
+      ]
+    },
+    {
+      "category": "ethmoid",
+      "name": "Anterior cells of ethmoid bone.r",
+      "collections": [
+        "1: Skeletal system"
+      ],
+      "verts": 72,
+      "tris": 136,
+      "hidden": false,
+      "dim_m": [
+        0.0081,
+        0.008,
+        0.0156
+      ]
+    },
+    {
+      "category": "ethmoid",
+      "name": "Ethmoid bone",
+      "collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Cranium",
+        "Head"
+      ],
+      "verts": 2108,
+      "tris": 4215,
+      "hidden": false,
+      "dim_m": [
+        0.0375,
+        0.0445,
+        0.0394
+      ]
+    },
+    {
+      "category": "ethmoid",
+      "name": "Middle cells of ethmoid bone.l",
+      "collections": [
+        "1: Skeletal system"
+      ],
+      "verts": 84,
+      "tris": 160,
+      "hidden": false,
+      "dim_m": [
+        0.0095,
+        0.0089,
+        0.0141
+      ]
+    },
+    {
+      "category": "ethmoid",
+      "name": "Middle cells of ethmoid bone.r",
+      "collections": [
+        "1: Skeletal system"
+      ],
+      "verts": 84,
+      "tris": 160,
+      "hidden": false,
+      "dim_m": [
+        0.0095,
+        0.0089,
+        0.0141
+      ]
+    },
+    {
+      "category": "ethmoid",
+      "name": "Posterior cells of ethmoid bone.l",
+      "collections": [
+        "1: Skeletal system"
+      ],
+      "verts": 114,
+      "tris": 216,
+      "hidden": false,
+      "dim_m": [
+        0.0103,
+        0.0095,
+        0.0134
+      ]
+    },
+    {
+      "category": "ethmoid",
+      "name": "Posterior cells of ethmoid bone.r",
+      "collections": [
+        "1: Skeletal system"
+      ],
+      "verts": 114,
+      "tris": 216,
+      "hidden": false,
+      "dim_m": [
+        0.0103,
+        0.0095,
+        0.0134
+      ]
+    },
+    {
+      "category": "frontal",
+      "name": "External surface of frontal bone.j",
+      "collections": [
+        "1: Skeletal system",
+        "External surface of squamous part of frontal bone"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.0031,
+        0.0113,
+        0.0145
+      ]
+    },
+    {
+      "category": "frontal",
+      "name": "Foramen caecum of frontal bone.j",
+      "collections": [
+        "1: Skeletal system",
+        "Frontal bone",
+        "Head"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.0,
+        0.0163,
+        0.0034
+      ]
+    },
+    {
+      "category": "frontal",
+      "name": "Frontal",
+      "collections": [
+        "General terms",
+        "Orientations",
+        "Reference lines, reference planes, movements"
+      ],
+      "verts": 17,
+      "tris": 15,
+      "hidden": false,
+      "dim_m": [
+        0.0607,
+        0.0,
+        0.0138
+      ]
+    },
+    {
+      "category": "frontal",
+      "name": "Frontal angle of parietal bone.j",
+      "collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Head"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.0359,
+        0.0,
+        0.0001
+      ]
+    },
+    {
+      "category": "frontal",
+      "name": "Frontal bone",
+      "collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Cranium",
+        "Head"
+      ],
+      "verts": 3902,
+      "tris": 7776,
+      "hidden": false,
+      "dim_m": [
+        0.1224,
+        0.0691,
+        0.1066
+      ]
+    },
+    {
+      "category": "frontal",
+      "name": "Frontal border of parietal bone.j",
+      "collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Head"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.0,
+        0.0323,
+        0.0001
+      ]
+    },
+    {
+      "category": "frontal",
+      "name": "Frontal crest.j",
+      "collections": [
+        "1: Skeletal system",
+        "Head",
+        "Internal surface of frontal bone"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.0,
+        0.0125,
+        0.001
+      ]
+    },
+    {
+      "category": "frontal",
+      "name": "Frontal eminence.j",
+      "collections": [
+        "1: Skeletal system",
+        "Frontal bone",
+        "Head"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.0,
+        0.009,
+        0.0024
+      ]
+    },
+    {
+      "category": "frontal",
+      "name": "Frontal margin of greater wing.j",
+      "collections": [
+        "1: Skeletal system",
+        "Greater wing",
+        "Head"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.0003,
+        0.0003,
+        0.0245
+      ]
+    },
+    {
+      "category": "frontal",
+      "name": "Frontal part of orbital margin.j",
+      "collections": [
+        "1: Skeletal system",
+        "External surface of squamous part of frontal bone"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.0008,
+        0.0014,
+        0.0204
+      ]
+    },
+    {
+      "category": "frontal",
+      "name": "Internal surface of squamous part of frontal bone.j",
+      "collections": [
+        "1: Skeletal system",
+        "Head",
+        "Internal surface of frontal bone"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.0049,
+        0.0115,
+        0.0034
+      ]
+    },
+    {
+      "category": "frontal",
+      "name": "Nasal margin of frontal bone.j",
+      "collections": [
+        "1: Skeletal system",
+        "Head",
+        "Nasal part of frontal bone"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.0,
+        0.0174,
+        0.0001
+      ]
+    },
+    {
+      "category": "frontal",
+      "name": "Nasal part of frontal bone.j",
+      "collections": [
+        "1: Skeletal system",
+        "Head",
+        "Nasal part of frontal bone"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.0003,
+        0.0,
+        0.0252
+      ]
+    },
+    {
+      "category": "frontal",
+      "name": "Nasal spine of frontal bone.j",
+      "collections": [
+        "1: Skeletal system",
+        "Frontal bone",
+        "Head"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.0,
+        0.0156,
+        0.0015
+      ]
+    },
+    {
+      "category": "frontal",
+      "name": "Orbital part of frontal bone.j",
+      "collections": [
+        "1: Skeletal system",
+        "Frontal bone",
+        "Head"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.0,
+        0.0013,
+        0.0339
+      ]
+    },
+    {
+      "category": "frontal",
+      "name": "Orbital plate of frontal bone.j",
+      "collections": [
+        "1: Skeletal system",
+        "Frontal bone",
+        "Head"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.004,
+        0.0,
+        0.0119
+      ]
+    },
+    {
+      "category": "frontal",
+      "name": "Orbital surface of frontal bone.j",
+      "collections": [
+        "1: Skeletal system",
+        "Frontal bone",
+        "Head"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.0003,
+        0.0001,
+        0.0223
+      ]
+    },
+    {
+      "category": "frontal",
+      "name": "Parietal margin of frontal bone.j",
+      "collections": [
+        "1: Skeletal system",
+        "Frontal bone",
+        "Head"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.0102,
+        0.0,
+        0.011
+      ]
+    },
+    {
+      "category": "frontal",
+      "name": "Sphenoidal margin of frontal bone.j",
+      "collections": [
+        "1: Skeletal system",
+        "Frontal bone",
+        "Head"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.0001,
+        0.0,
+        0.006
+      ]
+    },
+    {
+      "category": "frontal",
+      "name": "Squamous part of frontal bone.j",
+      "collections": [
+        "1: Skeletal system",
+        "Head",
+        "Squamous part of frontal bone"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.0002,
+        0.0404,
+        0.0005
+      ]
+    },
+    {
+      "category": "frontal",
+      "name": "Temporal surface of frontal bone.j",
+      "collections": [
+        "1: Skeletal system",
+        "Head",
+        "Temporal surface of frontal bone"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.0278,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "category": "frontal",
+      "name": "Zygomatic process of frontal bone.j",
+      "collections": [
+        "1: Skeletal system",
+        "Frontal bone",
+        "Head"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.0284,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "category": "inferior_nasal_concha",
+      "name": "Inferior nasal concha bone.l",
+      "collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "verts": 238,
+      "tris": 476,
+      "hidden": false,
+      "dim_m": [
+        0.0105,
+        0.0346,
+        0.0225
+      ]
+    },
+    {
+      "category": "inferior_nasal_concha",
+      "name": "Inferior nasal concha bone.r",
+      "collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "verts": 238,
+      "tris": 476,
+      "hidden": false,
+      "dim_m": [
+        0.0105,
+        0.0346,
+        0.0225
+      ]
+    },
+    {
+      "category": "lacrimal",
+      "name": "Lacrimal bone.l",
+      "collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "verts": 296,
+      "tris": 588,
+      "hidden": false,
+      "dim_m": [
+        0.0107,
+        0.0147,
+        0.0251
+      ]
+    },
+    {
+      "category": "lacrimal",
+      "name": "Lacrimal bone.r",
+      "collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "verts": 296,
+      "tris": 588,
+      "hidden": false,
+      "dim_m": [
+        0.0107,
+        0.0147,
+        0.0251
+      ]
+    },
+    {
+      "category": "mandible",
+      "name": "Base of mandible.j",
+      "collections": [
+        "1: Skeletal system",
+        "Head",
+        "Mandible"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.0257,
+        0.001,
+        0.0005
+      ]
+    },
+    {
+      "category": "mandible",
+      "name": "Body of mandible.j",
+      "collections": [
+        "1: Skeletal system",
+        "Head",
+        "Mandible"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.0293,
+        0.0008,
+        0.0004
+      ]
+    },
+    {
+      "category": "mandible",
+      "name": "Mandible",
+      "collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Extracranial bones of head",
+        "Head",
+        "Mandible"
+      ],
+      "verts": 9388,
+      "tris": 18838,
+      "hidden": false,
+      "dim_m": [
+        0.1033,
+        0.0819,
+        0.0824
+      ]
+    },
+    {
+      "category": "maxilla",
+      "name": "Maxilla.l",
+      "collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head",
+        "Right maxilla"
+      ],
+      "verts": 2399,
+      "tris": 4798,
+      "hidden": false,
+      "dim_m": [
+        0.0462,
+        0.0538,
+        0.0678
+      ]
+    },
+    {
+      "category": "maxilla",
+      "name": "Maxilla.r",
+      "collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head",
+        "Right maxilla"
+      ],
+      "verts": 2399,
+      "tris": 4798,
+      "hidden": false,
+      "dim_m": [
+        0.0462,
+        0.0538,
+        0.0678
+      ]
+    },
+    {
+      "category": "nasal",
+      "name": "Nasal bone.l",
+      "collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "verts": 148,
+      "tris": 292,
+      "hidden": false,
+      "dim_m": [
+        0.0084,
+        0.0209,
+        0.0314
+      ]
+    },
+    {
+      "category": "nasal",
+      "name": "Nasal bone.r",
+      "collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "verts": 148,
+      "tris": 292,
+      "hidden": false,
+      "dim_m": [
+        0.0084,
+        0.0209,
+        0.0314
+      ]
+    },
+    {
+      "category": "occipital",
+      "name": "Basilar part of occipital bone.j",
+      "collections": [
+        "1: Skeletal system",
+        "Basilar part of occipital bone",
+        "Head",
+        "Squamous part of occipital bone"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.0,
+        0.005,
+        0.0065
+      ]
+    },
+    {
+      "category": "occipital",
+      "name": "Intrajugular process of occipital bone.j",
+      "collections": [
+        "1: Skeletal system",
+        "Head",
+        "Lateral part of occipital bone"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.0,
+        0.0,
+        0.0077
+      ]
+    },
+    {
+      "category": "occipital",
+      "name": "Jugular notch of occipital bone.j",
+      "collections": [
+        "1: Skeletal system",
+        "Head",
+        "Lateral part of occipital bone",
+        "Squamous part of occipital bone"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.0,
+        0.0093,
+        0.0061
+      ]
+    },
+    {
+      "category": "occipital",
+      "name": "Lateral part of occipital bone.j",
+      "collections": [
+        "1: Skeletal system",
+        "Head",
+        "Lateral part of occipital bone",
+        "Squamous part of occipital bone"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.0,
+        0.0004,
+        0.0171
+      ]
+    },
+    {
+      "category": "occipital",
+      "name": "Mastoid border of occipital bone.j",
+      "collections": [
+        "1: Skeletal system",
+        "Head",
+        "Squamous part of occipital bone"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.0095,
+        0.0,
+        0.0034
+      ]
+    },
+    {
+      "category": "occipital",
+      "name": "Occipital bone",
+      "collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Cranium",
+        "Head"
+      ],
+      "verts": 3757,
+      "tris": 7531,
+      "hidden": false,
+      "dim_m": [
+        0.1193,
+        0.1158,
+        0.1045
+      ]
+    },
+    {
+      "category": "occipital",
+      "name": "Squamous part of occipital bone.j",
+      "collections": [
+        "1: Skeletal system",
+        "Head",
+        "Squamous part of occipital bone"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.0015,
+        0.017,
+        0.0022
+      ]
+    },
+    {
+      "category": "palatine",
+      "name": "Palatine bone.l",
+      "collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "verts": 732,
+      "tris": 1460,
+      "hidden": false,
+      "dim_m": [
+        0.0263,
+        0.0352,
+        0.0402
+      ]
+    },
+    {
+      "category": "palatine",
+      "name": "Palatine bone.r",
+      "collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "verts": 732,
+      "tris": 1460,
+      "hidden": false,
+      "dim_m": [
+        0.0263,
+        0.0352,
+        0.0402
+      ]
+    },
+    {
+      "category": "parietal",
+      "name": "External surface of parietal bone.j",
+      "collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Head"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.0219,
+        0.0,
+        0.016
+      ]
+    },
+    {
+      "category": "parietal",
+      "name": "Internal surface of parietal bone.j",
+      "collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Head"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.03,
+        0.0,
+        0.0236
+      ]
+    },
+    {
+      "category": "parietal",
+      "name": "Mastoid angle of parietal bone.j",
+      "collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Head"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.0,
+        0.0001,
+        0.0107
+      ]
+    },
+    {
+      "category": "parietal",
+      "name": "Occipital angle of parietal bone.j",
+      "collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Head"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.0352,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "category": "parietal",
+      "name": "Occipital border of parietal bone.j",
+      "collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Head"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.0,
+        0.0218,
+        0.018
+      ]
+    },
+    {
+      "category": "parietal",
+      "name": "Parietal bone.l",
+      "collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Cranium",
+        "Head"
+      ],
+      "verts": 3443,
+      "tris": 6886,
+      "hidden": false,
+      "dim_m": [
+        0.0817,
+        0.1433,
+        0.1157
+      ]
+    },
+    {
+      "category": "parietal",
+      "name": "Parietal bone.r",
+      "collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Cranium",
+        "Head"
+      ],
+      "verts": 3386,
+      "tris": 6780,
+      "hidden": false,
+      "dim_m": [
+        0.08,
+        0.1394,
+        0.1156
+      ]
+    },
+    {
+      "category": "parietal",
+      "name": "Sagittal border of parietal bone.j",
+      "collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Head"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.0,
+        0.0,
+        0.0113
+      ]
+    },
+    {
+      "category": "parietal",
+      "name": "Sphenoidal angle of parietal bone.j",
+      "collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Head"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.0,
+        0.0346,
+        0.0
+      ]
+    },
+    {
+      "category": "parietal",
+      "name": "Squamosal border of parietal bone.j",
+      "collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Head"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.0,
+        0.0,
+        0.0215
+      ]
+    },
+    {
+      "category": "sphenoid",
+      "name": "Body of sphenoid bone.j",
+      "collections": [
+        "1: Skeletal system",
+        "Body of sphenoid bone",
+        "Head"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.0001,
+        0.0001,
+        0.0501
+      ]
+    },
+    {
+      "category": "sphenoid",
+      "name": "Limbus of sphenoid.j",
+      "collections": [
+        "1: Skeletal system",
+        "Body of sphenoid bone",
+        "Head"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.0,
+        0.0001,
+        0.0179
+      ]
+    },
+    {
+      "category": "sphenoid",
+      "name": "Sphenoid bone",
+      "collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Cranium",
+        "Head"
+      ],
+      "verts": 3650,
+      "tris": 7308,
+      "hidden": false,
+      "dim_m": [
+        0.1088,
+        0.0532,
+        0.0699
+      ]
+    },
+    {
+      "category": "sphenoid",
+      "name": "Spine of sphenoid bone.j",
+      "collections": [
+        "1: Skeletal system",
+        "Greater wing",
+        "Head"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.0001,
+        0.0143,
+        0.0067
+      ]
+    },
+    {
+      "category": "sphenoid",
+      "name": "Vaginal process of sphenoid bone.j",
+      "collections": [
+        "1: Skeletal system",
+        "Head",
+        "Vaginal process of sphenoid bone"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.0001,
+        0.0003,
+        0.0288
+      ]
+    },
+    {
+      "category": "temporal",
+      "name": "Occipital margin of temporal bone.i",
+      "collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Head"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": true,
+      "dim_m": [
+        0.0,
+        0.0,
+        0.0485
+      ]
+    },
+    {
+      "category": "temporal",
+      "name": "Occipital margin of temporal bone.j",
+      "collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Head"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.0311,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "category": "temporal",
+      "name": "Petrous part of temporal bone.i",
+      "collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Head"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": true,
+      "dim_m": [
+        0.0,
+        0.0,
+        0.0485
+      ]
+    },
+    {
+      "category": "temporal",
+      "name": "Petrous part of temporal bone.j",
+      "collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Head"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.005,
+        0.0,
+        0.0076
+      ]
+    },
+    {
+      "category": "temporal",
+      "name": "Squamous part of temporal bone.i",
+      "collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Head"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": true,
+      "dim_m": [
+        0.0,
+        0.0,
+        0.0485
+      ]
+    },
+    {
+      "category": "temporal",
+      "name": "Squamous part of temporal bone.j",
+      "collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Head"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.0307,
+        0.0,
+        0.0001
+      ]
+    },
+    {
+      "category": "temporal",
+      "name": "Styloid process of temporal bone.i",
+      "collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Head"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": true,
+      "dim_m": [
+        0.0,
+        0.0,
+        0.0529
+      ]
+    },
+    {
+      "category": "temporal",
+      "name": "Styloid process of temporal bone.j",
+      "collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Head"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.0,
+        0.0,
+        0.0031
+      ]
+    },
+    {
+      "category": "temporal",
+      "name": "Temporal bone.l",
+      "collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "verts": 7051,
+      "tris": 14094,
+      "hidden": false,
+      "dim_m": [
+        0.0628,
+        0.0963,
+        0.0744
+      ]
+    },
+    {
+      "category": "temporal",
+      "name": "Temporal bone.r",
+      "collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "verts": 7051,
+      "tris": 14094,
+      "hidden": false,
+      "dim_m": [
+        0.0628,
+        0.0963,
+        0.0744
+      ]
+    },
+    {
+      "category": "temporal",
+      "name": "Tympanic part of temporal bone.i",
+      "collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Head"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": true,
+      "dim_m": [
+        0.0,
+        0.0,
+        0.0485
+      ]
+    },
+    {
+      "category": "temporal",
+      "name": "Tympanic part of temporal bone.j",
+      "collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Head"
+      ],
+      "verts": 2,
+      "tris": 0,
+      "hidden": false,
+      "dim_m": [
+        0.0354,
+        0.0,
+        0.0001
+      ]
+    },
+    {
+      "category": "vomer",
+      "name": "Vomer",
+      "collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "verts": 514,
+      "tris": 1022,
+      "hidden": false,
+      "dim_m": [
+        0.0102,
+        0.0611,
+        0.023
+      ]
+    },
+    {
+      "category": "zygomatic",
+      "name": "Zygomatic bone.l",
+      "collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "verts": 666,
+      "tris": 1328,
+      "hidden": false,
+      "dim_m": [
+        0.0307,
+        0.039,
+        0.0547
+      ]
+    },
+    {
+      "category": "zygomatic",
+      "name": "Zygomatic bone.r",
+      "collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "verts": 666,
+      "tris": 1328,
+      "hidden": false,
+      "dim_m": [
+        0.0307,
+        0.039,
+        0.0547
+      ]
+    }
+  ]
+}

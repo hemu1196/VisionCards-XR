@@ -37,6 +37,14 @@ sysinfo.txt
 crashlytics-build.properties
 
 # =================
+# Large Raw Anatomy Archives & Extracted Source Blends
+# =================
+BlenderAssets/RawModels/Z-Anatomy/
+BlenderAssets/WorkingFiles/*.blend
+BlenderAssets/OptimizedModels/*.blend
+Tests/Logs/
+
+# =================
 # Builds & Packages
 # =================
 *.apk

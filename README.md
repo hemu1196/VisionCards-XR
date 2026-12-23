@@ -64,5 +64,11 @@ We build incrementally, prioritizing a **verified, lightweight graphical prototy
 
 ## Quick Status
 
-- **Environment Ready:** Unity 6.7 LTS (`6000.7.1f1`) with Android SDK/NDK/OpenJDK, Blender `5.3.0`, Git `2.56.1`, Python `3.12`/`3.13`, VS Code `1.151`, VS Community 2026, Meta VR Developer Hub `6.6.1`, Meta Horizon Link `1.115.0`.
-- **OneDrive Warning:** The resolved Windows Desktop resides under `OneDrive\Attachments\OneDrive\Desktop`. Pausing OneDrive sync (or moving `UnityProject/` out of OneDrive later if file-locking occurs) is strongly recommended once Unity builds begin.
+- **Active Project Location:** `D:\AnatoCards-AI-XR\` *(outside OneDrive; original Phase 0 Desktop copy preserved untouched).*
+- **Phase 0 (Completed):** Environment inspection, folder hierarchy, documentation, local Git repository.
+- **Phase 1 (Complete pending final Windows build check):**
+  - Z-Anatomy (`82.72 MB`, CC BY-SA 4.0) + `TA2.csv` downloaded, SHA256-verified, extracted, and inventoried.
+  - Blender `5.3.0` automation (`BlenderAssets/Scripts/prepare_skull.py`) exported `HumanSkull.fbx` (`2.84 MB`, **22 canonical skull bones + 28 permanent teeth = 50 selectable meshes**, `153,300` → `112,824` tris).
+  - Unity `6000.7.1f1` URP project (`UnityProject/`) initialized with modular `_AnatoCards/` scripts, verified TA2/OpenStax JSON metadata, and full `SkullExplorer.unity` scene + interactive HUD.
+  - Automated Unity validation passed **13 / 13 checks** (`Tests/phase1_unity_test_report.json`).
+- **Next Phase:** Phase 2 / Phase 3 — Visual desktop verification, Meta Quest 3 OpenXR + Meta XR SDK setup, Passthrough, and physical A4 Anatomy Card QR workflow.
