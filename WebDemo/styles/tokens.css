@@ -1,0 +1,81 @@
+/* VisionCards XR — Web Experience 2.0 Design Tokens
+ * Refined scientific editorial palette with full Light & Dark theme support.
+ */
+:root {
+  /* Core Palette — Light (Archival Science Museum) */
+  --bg: #f7f6f2;
+  --bg-elevated: #ffffff;
+  --bg-subtle: #efede7;
+  --bg-navy: #0b172a;
+  --bg-navy-soft: #132540;
+  --border: #d9d5ca;
+  --border-strong: #b9b2a1;
+
+  --ink: #121c2c;
+  --ink-secondary: #3d4d63;
+  --ink-muted: #5c6b80;
+  --ink-on-dark: #f2f4f7;
+  --ink-on-dark-muted: #a6b7ce;
+
+  /* Restrained Scientific Accents */
+  --teal: #0e7c7b;
+  --teal-hover: #0b6463;
+  --teal-soft: #e3f1f0;
+  --amber: #b45309;
+  --amber-soft: #fcf1e3;
+  --ok: #166534;
+  --ok-soft: #e4f3e8;
+  --warn: #8a4b08;
+  --warn-soft: #fbf2de;
+  --err: #991b1b;
+  --err-soft: #fde8e8;
+
+  /* Typography */
+  --font-display: 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', Georgia, serif;
+  --font-sans: 'Avenir Next', 'Helvetica Neue', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'SF Mono', Menlo, Consolas, monospace;
+  --font-te: 'Kohinoor Telugu', 'Noto Sans Telugu', sans-serif;
+
+  /* Spacing & Shape */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --shadow-sm: 0 1px 2px rgba(11, 23, 42, 0.05);
+  --shadow-md: 0 10px 28px rgba(11, 23, 42, 0.08);
+  --shadow-lg: 0 22px 48px rgba(11, 23, 42, 0.14);
+  --container-max: 1240px;
+  --header-h: 64px;
+}
+
+[data-theme="dark"] {
+  --bg: #08111f;
+  --bg-elevated: #0f1c30;
+  --bg-subtle: #14243d;
+  --bg-navy: #050b16;
+  --bg-navy-soft: #10203a;
+  --border: #223552;
+  --border-strong: #354e75;
+
+  --ink: #ecf1f7;
+  --ink-secondary: #bcc8d8;
+  --ink-muted: #8ea3be;
+  --ink-on-dark: #f2f4f7;
+  --ink-on-dark-muted: #a6b7ce;
+
+  --teal: #2cb1aa;
+  --teal-hover: #3fc7c0;
+  --teal-soft: rgba(44, 177, 170, 0.16);
+  --amber: #f59e0b;
+  --amber-soft: rgba(245, 158, 11, 0.14);
+  --ok: #4ade80;
+  --ok-soft: rgba(74, 222, 128, 0.14);
+  --warn: #fbbf24;
+  --warn-soft: rgba(251, 191, 36, 0.14);
+  --err: #f87171;
+  --err-soft: rgba(248, 113, 113, 0.15);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 24px 56px rgba(0, 0, 0, 0.5);
+}

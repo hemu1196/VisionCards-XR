@@ -1,268 +1,322 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light" data-lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>VisionCards XR — Interactive Browser Concept Demo</title>
+  <title>VisionCards XR — Interactive Educational Web Experience 2.0</title>
+  <meta name="description" content="VisionCards XR browser-based concept demonstration featuring interactive Earth 3D layers, Skull, Solar System, Heart, and Volcano explorers in English and Telugu." />
   <link rel="icon" type="image/svg+xml" href="assets/branding/app-icon.svg" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/base.css" />
+  <link rel="stylesheet" href="styles/components.css" />
 </head>
 <body>
-  <!-- Honest Scope Disclaimer Banner -->
-  <div class="disclaimer-bar" role="note" aria-label="Concept demonstration notice">
-    <span class="dot" aria-hidden="true"></span>
-    <strong>Browser-Based Concept Demonstration:</strong>
-    This static preview showcases the five finalized cards, bilingual content, animated diagrams, and sample quizzes. It is <em>not</em> the Meta Quest 3 Mixed Reality app and performs <em>no</em> live XR tracking.
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Honest Concept Demo Banner -->
+  <div class="disclaimer-strip" role="note">
+    <strong data-i18n="disclaimerPrefix">Concept Demonstration:</strong>
+    <span data-i18n="disclaimerBody">Interactive browser preview — not the live Meta Quest 3 Mixed Reality app. Card scanning is simulated.</span>
   </div>
 
-  <!-- Navigation -->
+  <!-- Sticky Editorial Header -->
   <header class="site-header">
-    <div class="container nav-inner">
-      <a class="brand" href="#top" aria-label="VisionCards XR Home">
-        <img src="assets/branding/logo-primary.svg" alt="VisionCards XR" height="40" />
+    <div class="container header-inner">
+      <a class="brand-link" href="#top" aria-label="VisionCards XR home">
+        <img src="assets/branding/logo-primary.svg" alt="VisionCards XR" class="logo-for-light" />
+        <img src="assets/branding/logo-dark.svg" alt="VisionCards XR" class="logo-for-dark" />
       </a>
-      <nav class="nav-links" aria-label="Primary navigation">
-        <a href="#cards">Cards</a>
-        <a href="#explorer">Explorer</a>
-        <a href="#quiz">Quiz</a>
-        <a href="#workflow">Workflow</a>
-        <a href="#architecture">Architecture</a>
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+        <a href="#worlds" data-i18n="navWorlds">Worlds</a>
+        <a href="#workflow" data-i18n="navWorkflow">How It Works</a>
+        <a href="#explorer" data-i18n="navExplorer">Explorer</a>
+        <a href="#simulator" data-i18n="navSimulator">Card Demo</a>
+        <a href="#guided" data-i18n="navGuided">Guided</a>
+        <a href="#quiz" data-i18n="navQuiz">Quiz</a>
+        <a href="#assistant" data-i18n="navAssistant">Assistant</a>
       </nav>
-      <div class="nav-actions">
-        <div class="lang-toggle" role="group" aria-label="Content language">
-          <button type="button" class="lang-btn active" data-lang="en">EN</button>
-          <button type="button" class="lang-btn" data-lang="te">తెలుగు</button>
+      <div class="header-controls">
+        <div class="segmented" role="group" aria-label="Language selection">
+          <button type="button" data-lang-btn="en" data-lang="en" class="active" aria-pressed="true">EN</button>
+          <button type="button" data-lang-btn="te" data-lang="te" aria-pressed="false">తెలుగు</button>
         </div>
-        <a class="btn-outline" href="https://github.com/hemu1196/VisionCards-XR" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <button type="button" id="btn-theme-toggle" class="btn btn-ghost btn-sm" data-i18n="themeDark">Dark</button>
+        <button type="button" id="btn-open-present" class="btn btn-primary btn-sm" data-i18n="btnPresent">Present</button>
+        <button type="button" id="btn-mobile-menu" class="btn btn-ghost btn-sm mobile-menu-btn" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">Menu</button>
       </div>
     </div>
   </header>
 
-  <main id="top">
-    <!-- Hero -->
-    <section class="hero">
+  <main id="main-content">
+    <!-- Section A: Interactive Hero -->
+    <section id="top" class="hero">
       <div class="container hero-grid">
-        <div class="hero-copy">
-          <div class="eyebrow">ACADEMIC MULTI-DOMAIN LEARNING · AR / VR / MR CONCEPT</div>
-          <h1>Physical cards transformed into <span>interactive spatial learning.</span></h1>
-          <p class="hero-sub">
-            <strong>VisionCards XR</strong> pairs pocket-sized 85.6 × 54 mm printed cards with bilingual
-            English &amp; Telugu explanations, verified assessments, a RAG-ready knowledge base, and a
-            planned Meta Quest 3 Unity experience.
+        <div>
+          <span class="kicker" data-i18n="heroEyebrow">VISIONCARDS XR · DIGITAL SCIENCE MUSEUM</span>
+          <h1 data-i18n="heroHeadline">Learning beyond the textbook.</h1>
+          <p class="hero-lead" data-i18n="heroSub">
+            Physical 85.6 × 54 mm educational cards connected to interactive scientific visualizations, bilingual English &amp; Telugu explanations, 100 verified assessment questions, and a planned Meta Quest 3 experience.
           </p>
-          <div class="hero-ctas">
-            <a href="#cards" class="btn-primary">Explore Five Cards</a>
-            <a href="#quiz" class="btn-secondary">Take Sample Quiz</a>
+          <div class="hero-actions">
+            <a href="#explorer" class="btn btn-primary" data-i18n="ctaExplore">Start Exploring</a>
+            <a href="#simulator" class="btn btn-accent" data-i18n="ctaCardDemo">Try Card Demo</a>
           </div>
-          <div class="hero-stats" aria-label="Implemented Mac-side assets">
-            <div class="stat"><strong>5</strong><span>Finalized Cards</span></div>
-            <div class="stat"><strong>100</strong><span>Verified Questions</span></div>
-            <div class="stat"><strong>75</strong><span>AI KB FAQs</span></div>
-            <div class="stat"><strong>EN / TE</strong><span>Bilingual Data</span></div>
+          <div class="hero-secondary">
+            <a href="#workflow" data-i18n="ctaHowItWorks">View How It Works</a>
+            <a href="https://github.com/hemu1196/VisionCards-XR" target="_blank" rel="noopener noreferrer" data-i18n="ctaGithub">GitHub Repository</a>
           </div>
+          <div id="hero-switcher" class="hero-switcher" role="group" aria-label="Switch hero scientific topic"></div>
         </div>
-        <div class="hero-visual" aria-label="Interactive Solar System preview canvas">
-          <div class="hero-stage">
-            <div class="hero-stage-bar">
-              <span class="pill-dark">CONCEPT PREVIEW</span>
-              <span class="stage-meta">ISO/IEC 7810 ID-1 · 85.6 × 54 mm</span>
-            </div>
-            <div class="hero-card-stack">
-              <img src="assets/cards/VC-003_earth_front.svg" alt="VC-003 Earth Card" class="stack-card stack-back" />
-              <img src="assets/cards/VC-002_heart_front.svg" alt="VC-002 Heart Card" class="stack-card stack-mid" />
-              <img src="assets/cards/VC-004_solar-system_front.svg" alt="VC-004 Solar System Card" class="stack-card stack-front" />
-            </div>
-            <p class="stage-caption">Card marker zones are replaceable placeholders pending HP Victus / Quest 3 validation.</p>
-          </div>
-        </div>
+        <div id="hero-showcase" class="hero-showcase" aria-live="polite"></div>
       </div>
     </section>
 
-    <!-- Five Interactive Double-Sided Cards -->
-    <section id="cards" class="section">
+    <!-- Section B: Five Scientific Worlds (Varied Editorial Showcase) -->
+    <section id="worlds" class="section section-alt">
       <div class="container">
         <div class="section-head">
           <div>
-            <span class="kicker">TASK C · PHYSICAL CARD DECK</span>
-            <h2>Five Finalized Educational Cards</h2>
-            <p>Select any card to inspect its front and back side in 3D flip preview, or open it directly in the interactive module explorer below.</p>
+            <span class="kicker" data-i18n="worldsKicker">FIVE SCIENTIFIC WORLDS</span>
+            <h2 data-i18n="worldsTitle">Curated multi-domain learning modules</h2>
+            <p data-i18n="worldsSub">Presented in our intentional mixed-domain sequence. Card IDs (VC-001 to VC-005) and data mappings remain unchanged.</p>
           </div>
         </div>
-        <div id="card-grid" class="card-grid" aria-live="polite"></div>
+        <div id="worlds-layout" class="worlds-layout"></div>
       </div>
     </section>
 
-    <!-- Interactive Module Explorer -->
-    <section id="explorer" class="section section-tinted">
+    <!-- Section C: 7-Step Interactive Workflow -->
+    <section id="workflow" class="section">
       <div class="container">
         <div class="section-head">
           <div>
-            <span class="kicker">INTERACTIVE MODULE EXPLORER</span>
-            <h2 id="explorer-title">Human Skull</h2>
-            <p id="explorer-subtitle">Switch modules to explore animated lightweight SVG/Canvas diagrams, components, bilingual explanations, misconceptions, and verified FAQs.</p>
+            <span class="kicker" data-i18n="workflowKicker">HOW VISIONCARDS XR WORKS</span>
+            <h2 data-i18n="workflowTitle">From printed card to interactive understanding</h2>
+            <p data-i18n="workflowSub">Step through the 7-stage learning loop. Headset steps are clearly marked as planned (HP Victus / Meta Quest 3).</p>
           </div>
-          <div id="module-tabs" class="module-tabs" role="tablist" aria-label="Select educational module"></div>
         </div>
+        <div class="workflow-shell">
+          <div id="workflow-list" class="workflow-list" role="tablist" aria-label="7 workflow steps"></div>
+          <div id="workflow-stage" class="workflow-stage" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
 
-        <div class="explorer-grid">
-          <!-- Animated Lightweight Visual Stage -->
-          <div class="visual-panel">
-            <div class="visual-header">
-              <span id="visual-card-id" class="id-badge">VC-001</span>
-              <span id="visual-category" class="cat-text">Anatomy · Osteology</span>
-              <span class="concept-tag">SVG / Canvas Demo</span>
+    <!-- Section D: Dedicated 3-Pane Interactive Science Explorer -->
+    <section id="explorer" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker" data-i18n="explorerKicker">DEDICATED MODULE EXPLORER</span>
+            <h2>Inside Our Scientific Explorer</h2>
+            <p>Inspect Earth's 3D internal layers, Skull front &amp; side anatomy, Solar System orbits, Heart blood circulation, and Volcano's 6-stage eruption timeline.</p>
+          </div>
+        </div>
+        <div id="explorer-shell" class="explorer-shell">
+          <div class="explorer-topbar">
+            <div class="explorer-title-group">
+              <h3 id="explorer-creative-title">Inside Our Earth</h3>
+              <div id="explorer-scientific-sub" class="sub">VC-003 · Earth's Internal Structure</div>
             </div>
-            <div id="visual-stage" class="visual-stage"></div>
-            <div id="visual-controls" class="visual-controls"></div>
-            <p id="visual-caption" class="visual-caption"></p>
+            <div class="explorer-top-actions">
+              <button type="button" id="btn-toggle-labels" class="btn btn-secondary btn-sm" data-i18n="labelsOn">Labels: On</button>
+              <button type="button" id="btn-explorer-guided" class="btn btn-secondary btn-sm" data-i18n="startGuided">Guided Lesson</button>
+              <button type="button" id="btn-explorer-quiz" class="btn btn-secondary btn-sm" data-i18n="navQuiz">Quiz</button>
+              <button type="button" id="btn-explorer-fullscreen" class="btn btn-ghost btn-sm" data-i18n="fullscreen">Fullscreen</button>
+            </div>
           </div>
 
-          <!-- Bilingual Knowledge Panel -->
-          <div class="info-panel">
-            <p id="module-intro" class="module-intro"></p>
-            <div class="info-tabs" role="tablist" aria-label="Module information sections">
-              <button type="button" class="info-tab active" data-tab="components">Components</button>
-              <button type="button" class="info-tab" data-tab="facts">Facts &amp; Examples</button>
-              <button type="button" class="info-tab" data-tab="myths">Myths vs Facts</button>
-              <button type="button" class="info-tab" data-tab="glossary">Glossary</button>
-              <button type="button" class="info-tab" data-tab="faqs">AI KB FAQs</button>
+          <div class="explorer-grid">
+            <!-- Left Pane: Modules & Components -->
+            <aside class="explorer-pane explorer-left" aria-label="Modules and components">
+              <div class="pane-label" data-i18n="explorerModules">Modules</div>
+              <div id="explorer-mod-nav" class="mod-nav-list"></div>
+              <div class="pane-label" data-i18n="explorerComponents">Components</div>
+              <div id="explorer-comp-list" class="comp-list"></div>
+            </aside>
+
+            <!-- Center Pane: Main Interactive Visualization -->
+            <div class="explorer-center">
+              <div id="viz-canvas-wrap" class="viz-canvas-wrap"></div>
+              <p id="viz-scale-note" class="viz-scale-note"></p>
             </div>
-            <div id="info-body" class="info-body" aria-live="polite"></div>
+
+            <!-- Right Pane: Component Details -->
+            <aside class="explorer-pane explorer-right" aria-label="Selected component explanation">
+              <div class="detail-tabs" role="tablist" aria-label="Detail tabs">
+                <button type="button" class="detail-tab active" data-detail-tab="explain" data-i18n="tabExplain">Explanation</button>
+                <button type="button" class="detail-tab" data-detail-tab="facts" data-i18n="tabFacts">Facts &amp; Myths</button>
+                <button type="button" class="detail-tab" data-detail-tab="glossary" data-i18n="tabGlossary">Glossary</button>
+                <button type="button" class="detail-tab" data-detail-tab="sources" data-i18n="tabSources">Sources</button>
+              </div>
+              <div id="explorer-detail-body" aria-live="polite"></div>
+            </aside>
+          </div>
+
+          <!-- Bottom Contextual Controls -->
+          <div id="explorer-controls-mount" class="explorer-controls-bar"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Physical Card Simulator -->
+    <section id="simulator" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker" data-i18n="simKicker">INTERACTIVE PHYSICAL CARD SIMULATOR</span>
+            <h2 data-i18n="simTitle">Virtual Desk &amp; Card Scanner Concept</h2>
+            <p data-i18n="simSub">Drag any card onto the scanner mat — or click 'Select Card' for keyboard &amp; touch accessibility — to inspect the simulated recognition sequence.</p>
+          </div>
+        </div>
+        <div class="sim-banner" role="note">
+          <span aria-hidden="true">⚠</span>
+          <span data-i18n="simBanner">Browser Card Simulation — Not Live Quest 3 Tracking</span>
+        </div>
+        <div class="sim-grid">
+          <div class="virtual-desk">
+            <div class="pane-label">VIRTUAL DESK (UPDATED DISPLAY ORDER)</div>
+            <div id="desk-cards" class="desk-cards"></div>
+          </div>
+          <div id="scanner-mat" class="scanner-mat" aria-live="polite" aria-label="Simulated card scanner drop zone"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Guided Exhibition Learning -->
+    <section id="guided" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker" data-i18n="guidedKicker">GUIDED EXHIBITION LEARNING</span>
+            <h2 data-i18n="guidedTitle">Step-by-step interactive lessons</h2>
+            <p data-i18n="guidedSub">Reuses verified module data directly — no duplicated text — guiding learners from overview through components, animations, and a knowledge check.</p>
+          </div>
+        </div>
+        <div class="guided-shell">
+          <div class="guided-top">
+            <div id="guided-mod-picker" class="ctrl-group"></div>
+            <span id="guided-step-label" class="mono" style="font-size:12px;color:var(--ink-muted)"></span>
+          </div>
+          <div class="guided-progress-track"><div id="guided-progress-fill" class="guided-progress-fill" style="width:14%"></div></div>
+          <div id="guided-body" class="guided-body" aria-live="polite"></div>
+          <div class="guided-foot">
+            <div style="display:flex;gap:8px">
+              <button type="button" id="guided-prev" class="btn btn-secondary btn-sm" data-i18n="prev">Previous</button>
+              <button type="button" id="guided-next" class="btn btn-primary btn-sm" data-i18n="next">Next</button>
+            </div>
+            <div style="display:flex;gap:8px">
+              <button type="button" id="guided-replay-foot" class="btn btn-ghost btn-sm" data-i18n="replay">Replay</button>
+              <button type="button" id="guided-exit" class="btn btn-ghost btn-sm" data-i18n="exit">Exit</button>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Sample Interactive Quiz -->
+    <!-- Section E: Intelligent Learning — Quiz & Offline Knowledge Assistant -->
     <section id="quiz" class="section">
       <div class="container">
         <div class="section-head">
           <div>
-            <span class="kicker">TASK E · 100-QUESTION BANK PREVIEW</span>
-            <h2>Interactive Sample Quiz</h2>
-            <p>Test your knowledge using the exact verified questions stored in <code>LearningContent/</code> — including MCQ, True/False, Identify Structure, Conceptual, and Application items.</p>
+            <span class="kicker" data-i18n="quizKicker">INTERACTIVE ASSESSMENT</span>
+            <h2 data-i18n="quizTitle">100-question verified quiz bank</h2>
+            <p data-i18n="quizSub">Filter by module, difficulty, or retry only questions you previously missed. Progress is saved locally in your browser.</p>
           </div>
         </div>
-
         <div class="quiz-shell">
-          <div class="quiz-controls">
+          <div class="quiz-toolbar">
             <label>
               <span>Module</span>
-              <select id="quiz-module">
-                <option value="all">All 5 Modules (Mixed)</option>
-                <option value="skull">VC-001 · Human Skull</option>
-                <option value="heart">VC-002 · Human Heart</option>
-                <option value="earth">VC-003 · Earth's Internal Structure</option>
-                <option value="solar-system">VC-004 · Solar System</option>
-                <option value="volcano">VC-005 · Volcano</option>
+              <select id="quiz-module-select"></select>
+            </label>
+            <label>
+              <span>Difficulty</span>
+              <select id="quiz-diff-select">
+                <option value="all">All Levels</option>
+                <option value="easy">Easy</option>
+                <option value="medium">Medium</option>
+                <option value="hard">Hard</option>
               </select>
             </label>
             <label>
-              <span>Questions</span>
-              <select id="quiz-count">
+              <span>Count</span>
+              <select id="quiz-count-select">
                 <option value="5" selected>5 Questions</option>
                 <option value="10">10 Questions</option>
-                <option value="20">20 Questions (Full Module)</option>
+                <option value="20">20 Questions</option>
               </select>
             </label>
-            <button type="button" id="quiz-start" class="btn-primary">Start Quiz</button>
+            <button type="button" id="quiz-start-btn" class="btn btn-primary" data-i18n="startQuiz">Start Assessment</button>
+            <button type="button" id="quiz-retry-last-btn" class="btn btn-secondary btn-sm" data-i18n="retryWrong">Retry Incorrect</button>
+            <span id="quiz-best-pill" class="quiz-best-pill"></span>
           </div>
-
-          <div id="quiz-area" class="quiz-area">
-            <p class="quiz-placeholder">Choose a module and click <strong>Start Quiz</strong> to begin.</p>
+          <div id="quiz-stage" aria-live="polite">
+            <p style="color:var(--ink-secondary)">Select options above and click <strong>Start Assessment</strong> to begin.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Proposed Card Workflow -->
-    <section id="workflow" class="section section-tinted">
+    <section id="assistant" class="section section-alt">
       <div class="container">
         <div class="section-head">
           <div>
-            <span class="kicker">PROPOSED END-TO-END WORKFLOW</span>
-            <h2>How VisionCards XR Connects Print to Spatial Learning</h2>
-            <p>Clearly distinguishing what works right now in the browser from what is planned on the HP Victus / Meta Quest 3 system.</p>
+            <span class="kicker" data-i18n="assistantKicker">OFFLINE EDUCATIONAL ASSISTANT</span>
+            <h2 data-i18n="assistantTitle">Search 75 verified bilingual FAQs</h2>
           </div>
         </div>
-        <div class="workflow-grid">
-          <article class="wf-step">
-            <div class="wf-num">01</div>
-            <span class="status-pill done">Implemented</span>
-            <h3>Select Physical Card</h3>
-            <p>Student picks one of the five standardized 85.6 × 54 mm printed cards (<code>VC-001</code>–<code>VC-005</code>) and reads the objectives on the back.</p>
-          </article>
-          <article class="wf-step">
-            <div class="wf-num">02</div>
-            <span class="status-pill planned">Planned · Quest 3</span>
-            <h3>Optical Marker / QR Scan</h3>
-            <p>Meta Quest 3 passthrough camera will detect the replaceable visual marker zone to resolve the unique Card ID. <em>Not yet validated.</em></p>
-          </article>
-          <article class="wf-step">
-            <div class="wf-num">03</div>
-            <span class="status-pill planned">Planned · Victus</span>
-            <h3>Interactive 3D Model</h3>
-            <p>Unity maps logical component IDs (e.g., <code>heart.left-ventricle</code>) to Blender 3D meshes with grab, rotate, and cutaway inspection.</p>
-          </article>
-          <article class="wf-step">
-            <div class="wf-num">04</div>
-            <span class="status-pill ready">KB Ready · No LLM</span>
-            <h3>Grounded Tutor &amp; Quiz</h3>
-            <p>Verified EN/TE explanations and 100 assessment questions support mastery. Future RAG backend will index <code>AIKnowledgeBase/</code>.</p>
-          </article>
+        <div class="assistant-shell">
+          <div class="sim-banner" style="background:var(--teal-soft);color:var(--teal);border-color:var(--teal)">
+            <span data-i18n="assistantBanner">Offline Educational Knowledge Search — Not a live generative AI service.</span>
+          </div>
+          <div class="assistant-search-row">
+            <input type="search" id="assistant-input" class="assistant-input" data-i18n-placeholder="assistantPlaceholder" placeholder="Ask about a layer, bone, planet, chamber, or volcano term..." aria-label="Search verified educational FAQs" />
+            <select id="assistant-mod-filter" class="assistant-input" aria-label="Filter FAQs by module"></select>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px">
+            <div id="assistant-suggestions" class="suggestion-row" style="margin-bottom:0"></div>
+            <span id="assistant-count" class="mono" style="font-size:11.5px;color:var(--ink-muted)"></span>
+          </div>
+          <div id="assistant-results" class="faq-results" aria-live="polite"></div>
         </div>
       </div>
     </section>
 
-    <!-- System Architecture & Tech Stack -->
+    <!-- Section F: Technology & Architecture -->
     <section id="architecture" class="section">
       <div class="container">
         <div class="section-head">
           <div>
-            <span class="kicker">DUAL-SYSTEM ARCHITECTURE</span>
-            <h2>Architecture &amp; Technology Stack</h2>
-            <p>Clean separation between System 2 (MacBook supporting development) and System 1 (HP Victus Unity/Blender XR development).</p>
+            <span class="kicker" data-i18n="archKicker">TECHNOLOGY &amp; ARCHITECTURE</span>
+            <h2 data-i18n="archTitle">Dual-system architecture</h2>
+            <p data-i18n="archSub">Click any architecture block to inspect ownership, current status, and data flow between MacBook and HP Victus.</p>
           </div>
         </div>
-        <div class="arch-grid">
-          <div class="arch-card">
-            <div class="arch-head">
-              <h3>System 2 · MacBook</h3>
-              <span class="status-pill done">Completed Here</span>
-            </div>
-            <ul>
-              <li><strong>Branding &amp; Cards:</strong> SVG, HTML/CSS Print, Headless Chrome PDF/PNG, Python <code>qrcode</code></li>
-              <li><strong>Educational Data:</strong> Bilingual JSON (EN/TE), JSON Schema, 100 verified questions</li>
-              <li><strong>AI Knowledge Base:</strong> RAG-ready Markdown/JSON + 75 FAQs (no API keys stored)</li>
-              <li><strong>Concept Demo:</strong> Static HTML5, CSS3, ES JavaScript, SVG &amp; Canvas 2D</li>
-              <li><strong>QA Suite:</strong> Python 3, <code>pytest</code>, <code>jsonschema</code>, checklists</li>
-            </ul>
+        <div class="arch-interactive">
+          <div id="arch-lanes" class="arch-lanes"></div>
+          <div id="arch-detail" class="arch-detail-pane" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section G: Project Status -->
+    <section id="status" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker" data-i18n="statusKicker">PROJECT IMPLEMENTATION STATUS</span>
+            <h2 data-i18n="statusTitle">Honest progress across both systems</h2>
+            <p data-i18n="statusSub">Completed browser deliverables are clearly separated from planned Unity, Blender, and Quest 3 work.</p>
           </div>
-          <div class="arch-card">
-            <div class="arch-head">
-              <h3>System 1 · HP Victus</h3>
-              <span class="status-pill planned">Planned / Separate</span>
-            </div>
-            <ul>
-              <li><strong>3D Modeling:</strong> Blender educational meshes (<code>BlenderAssets/</code>)</li>
-              <li><strong>XR Engine:</strong> Unity + OpenXR / Meta XR SDK (<code>UnityProject/</code>)</li>
-              <li><strong>Target Device:</strong> Meta Quest 3 Mixed Reality passthrough</li>
-              <li><strong>Data Bridge:</strong> <code>SharedContracts/</code> mapping logical component IDs</li>
-              <li><strong>Validation:</strong> Hardware optical tracking &amp; frame-rate testing</li>
-            </ul>
-          </div>
-          <div class="arch-card">
-            <div class="arch-head">
-              <h3>Future AI Tutor Service</h3>
-              <span class="status-pill ready">KB Prepared</span>
-            </div>
-            <ul>
-              <li><strong>Source Corpus:</strong> Citation-backed <code>AIKnowledgeBase/</code> (61 docs, 75 FAQs)</li>
-              <li><strong>Retrieval:</strong> Metadata-filtered vector search by <code>module_id</code> &amp; <code>component_id</code></li>
-              <li><strong>Grounding:</strong> Strict citation-first answers in English &amp; Telugu</li>
-              <li><strong>Status:</strong> No paid LLM API configured; zero secrets in repository</li>
-            </ul>
-          </div>
+        </div>
+        <div class="status-table-wrap">
+          <table class="status-table">
+            <thead>
+              <tr><th>Workstream</th><th>Status</th><th>Owner</th><th>Notes</th></tr>
+            </thead>
+            <tbody id="status-tbody"></tbody>
+          </table>
         </div>
       </div>
     </section>
@@ -270,20 +324,60 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div class="footer-brand">
-        <img src="assets/branding/logo-dark.svg" alt="VisionCards XR" height="36" />
-        <p>Academic concept demonstration for VisionCards XR. Not a live Mixed Reality build.</p>
+      <div>
+        <img src="assets/branding/logo-dark.svg" alt="VisionCards XR" height="34" style="margin-bottom:6px" />
+        <p style="font-size:12.5px;color:#93abc7" data-i18n="footerNote">VisionCards XR — Academic concept demonstration. Zero API keys, zero live Quest 3 claims.</p>
       </div>
       <div class="footer-links">
-        <a href="https://github.com/hemu1196/VisionCards-XR" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
-        <a href="#cards">Card Deck</a>
-        <a href="#quiz">Sample Quiz</a>
-        <a href="#architecture">Architecture</a>
+        <a href="https://github.com/hemu1196/VisionCards-XR" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="#worlds" data-i18n="navWorlds">Worlds</a>
+        <a href="#explorer" data-i18n="navExplorer">Explorer</a>
+        <a href="#quiz" data-i18n="navQuiz">Quiz</a>
       </div>
     </div>
   </footer>
 
+  <!-- Fullscreen Faculty Presentation Mode Overlay -->
+  <div id="pres-overlay" class="pres-overlay" role="dialog" aria-modal="true" aria-label="Faculty presentation mode" hidden>
+    <div class="pres-top">
+      <img src="assets/branding/logo-dark.svg" alt="VisionCards XR" height="30" />
+      <span id="pres-counter" class="mono" style="font-size:13px;color:#93abc7"></span>
+      <button type="button" id="pres-close" class="btn btn-secondary btn-sm">Exit (Esc)</button>
+    </div>
+    <div id="pres-stage" class="pres-stage"></div>
+    <div class="pres-bottom">
+      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+        <span class="kbd">←</span><span class="kbd">→</span> Navigate
+        <span class="kbd">Space</span> Play / Pause
+        <span class="kbd">R</span> Reset
+        <span class="kbd">Esc</span> Exit
+      </div>
+      <div style="display:flex;gap:8px">
+        <button type="button" id="pres-prev" class="btn btn-secondary btn-sm">← Prev</button>
+        <button type="button" id="pres-next" class="btn btn-accent btn-sm">Next →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Local Offline Scripts (ZERO CDN dependencies) -->
+  <script src="vendor/three.min.js"></script>
   <script src="data/content.js"></script>
-  <script src="app.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/state.js"></script>
+  <script src="js/visualizations/earth.js"></script>
+  <script src="js/visualizations/skull.js"></script>
+  <script src="js/visualizations/solar.js"></script>
+  <script src="js/visualizations/heart.js"></script>
+  <script src="js/visualizations/volcano.js"></script>
+  <script src="js/views/homepage.js"></script>
+  <script src="js/views/explorer.js"></script>
+  <script src="js/views/card-simulator.js"></script>
+  <script src="js/views/guided.js"></script>
+  <script src="js/views/quiz.js"></script>
+  <script src="js/views/assistant.js"></script>
+  <script src="js/views/presentation.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>

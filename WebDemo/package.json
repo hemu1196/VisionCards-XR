@@ -1,13 +1,16 @@
 {
   "name": "visioncards-xr-web-demo",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
-  "description": "Lightweight browser-based concept demonstration for VisionCards XR (no Unity/Blender required).",
+  "description": "VisionCards XR Web Experience 2.0 — lightweight interactive educational concept demo with vendored Three.js r160, SVG, and Canvas 2D visualizations.",
   "scripts": {
     "dev": "python3 -m http.server 8080",
     "start": "python3 -m http.server 8080",
     "sync": "python3 ../EducationalCards/scripts/sync_webdemo_data.py",
     "test": "python3 -m pytest ../Tests/Content -v"
+  },
+  "vendoredDependencies": {
+    "three": "0.160.1 (MIT license, vendored locally at vendor/three.min.js)"
   },
   "license": "UNLICENSED",
   "repository": {
