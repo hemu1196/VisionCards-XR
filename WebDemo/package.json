@@ -1,0 +1,17 @@
+{
+  "name": "visioncards-xr-web-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lightweight browser-based concept demonstration for VisionCards XR (no Unity/Blender required).",
+  "scripts": {
+    "dev": "python3 -m http.server 8080",
+    "start": "python3 -m http.server 8080",
+    "sync": "python3 ../EducationalCards/scripts/sync_webdemo_data.py",
+    "test": "python3 -m pytest ../Tests/Content -v"
+  },
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hemu1196/VisionCards-XR"
+  }
+}
