@@ -94,3 +94,33 @@ Inspected the Windows 11 development machine using non-destructive PowerShell qu
 ### Next Recommended Phase
 - Perform quick manual GUI walkthrough of `Builds/Windows/AnatoCardsAIXR.exe`.
 - Begin **Phase 3 (Meta Quest 3 XR Setup)**: add OpenXR + Meta XR SDK / Interaction SDK / MRUK, configure Android build target & Passthrough, enable pre-baked MeshColliders or proxy colliders, deploy to Quest 3, and profile FPS.
+
+---
+
+## Session 3 — 2026-12-25 (Phase 2: Multi-Model Visualization, Lessons & Offline Assessment)
+
+### Completed Tasks
+1. **Backed Up Phase 1 Build:** Copied verified Phase 1 executable to `D:\AnatoCards-AI-XR\Builds\Windows_Phase1_Backup\`.
+2. **Resolved Unity `6000.7` Collision Warning (Root Cause):** Enabled `preBakeTriangleCollisionMesh: 1` across `HumanSkull.fbx`, `HumanHeart.fbx`, and `HumanBrain.fbx` via `Phase2SceneBuilder.ConfigureFbxWithPrebakedCollision()`. Build warnings dropped from **`1` → `0`**.
+3. **Extracted Heart & Brain from Local Z-Anatomy Archive (`prepare_heart_and_brain.py`):**
+   - `HumanHeart.fbx` (`2.28 MB`, **`18` meshes**, `63,032` tris, `5` materials).
+   - `HumanBrain.fbx` (`2.73 MB`, **`144` meshes**, `329,991` → `103,029` tris, `9` materials; excluded `0.476 m` `Hypothalamus` artifact and `270k`-tri white-matter shell).
+   - Verified **100% metadata mapping** across all 3 models (`50/50` skull, `18/18` heart, `144/144` brain = **`212/212`, `0` unmapped**).
+4. **Built Reusable Multi-Model Architecture:**
+   - Added URP stereo-ready clipping shaders (`AnatomyClippedLit.shader`, `AnatomyClippedTransparent.shader`) + `VisualizationController` using **`MaterialPropertyBlock`** (zero runtime material cloning).
+   - Added `AnatomyContracts.cs` (`IAnatomyCommandSink`), `AnatomyModelLibrary.cs` (single active prefab + `UnloadUnusedAssets`), `MeasurementToolController.cs`, `GuidedExplorationController.cs` (`7` lessons), `AssessmentManager.cs` (`9` offline verified questions), `AnatomyCardCatalog.cs`, `AnatomyAIContracts.cs` (allowlist validator), `AnatomyLabAppController.cs`, and tabbed `AnatomyLabHudController.cs` (`Explore`, `Viz`, `Library`, `Learn`, `Quiz`, `Compare`).
+   - Upgraded `AnatomyLabelController.cs` with thin cyan leader lines and 3-pass vertical de-overlapping.
+5. **Captured Real RTX 4050 URP Screenshots & Fixed Visual Bugs:**
+   - Caught & fixed `AnatomyModelLibrary.SwitchToModel` resetting prefab `180° Y` rotation and pedestal ring z-fighting; re-captured all 7 renders + 256×256 library thumbnails (`Tests/unity_*.png`).
+6. **Generated Printable A4 QR Anatomy Cards (`AnatomyCards/generate_cards.py`):**
+   - Pure-Python ISO/IEC 18004 QR encoder generated `ANATO-SKULL-001`, `ANATO-HEART-001`, and `ANATO-BRAIN-001` A4 cards; **3/3 decoded cleanly via OpenCV `cv2.QRCodeDetector()`**.
+7. **Regression Testing & Updated Windows Build:**
+   - **`17 / 17` automated checks passed** (`Tests/phase2_unity_test_report.json`).
+   - Updated Windows build: **`178.29 MB`**, **`0` Errors / `0` Warnings**, `150.51 s` (`Builds/Windows/AnatoCardsAIXR.exe`).
+
+### Documentation Created / Updated
+- Created `Documentation/ANATOMY_ARCHITECTURE.md`, `Documentation/XR_INTEGRATION_PLAN.md`, `Documentation/AI_INTEGRATION_PLAN.md`, `Documentation/PHASE_2_TEST_REPORT.md`.
+- Updated `README.md`, `PROJECT_ROADMAP.md`, `ASSET_LICENSES.md`, `Documentation/ASSET_INVENTORY.md`, `DEVELOPMENT_LOG.md`.
+
+### Next Recommended Phase
+- **Phase 3 (Meta Quest 3 Standalone XR):** Create `feat/phase3-quest-xr` branch, switch target to Android, install OpenXR + Meta XR SDK / Interaction SDK / MRUK (`v78+`), configure Passthrough & World Space UI, implement `MRUKTrackable` QR scanning (`ANATO-*-001`) with user-confirmed placement fallback, and profile FPS on Quest 3 (`≥ 72 FPS` target).

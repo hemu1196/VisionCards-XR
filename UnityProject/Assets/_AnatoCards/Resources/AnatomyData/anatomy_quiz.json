@@ -1,0 +1,131 @@
+{
+  "version": "1.0.0",
+  "disclaimer": "Offline rule-based educational assessment (not AI-generated). Verified against TA2 & OpenStax A&P 2e.",
+  "questions": [
+    {
+      "id": "Q1",
+      "modelId": "human_skull",
+      "type": "MultipleChoice",
+      "targetStructureId": "SKL_MANDIBLE",
+      "prompt": "Which is the only freely movable bone of the adult human skull?",
+      "options": [
+        "Maxilla",
+        "Mandible",
+        "Zygomatic bone",
+        "Sphenoid bone"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "The mandible articulates at the temporomandibular joint (TMJ) for chewing and speech."
+    },
+    {
+      "id": "Q2",
+      "modelId": "human_skull",
+      "type": "Click3D",
+      "targetStructureId": "SKL_FRONTAL",
+      "prompt": "Click directly on the Frontal bone (forehead bone) on the 3D skull.",
+      "options": [],
+      "correctOptionIndex": 0,
+      "explanation": "The unpaired frontal bone forms the forehead and the superior orbital rims."
+    },
+    {
+      "id": "Q3",
+      "modelId": "human_skull",
+      "type": "IdentifyHighlighted",
+      "targetStructureId": "SKL_OCCIPITAL",
+      "prompt": "Identify the cyan-highlighted cranial bone at the back/base of the skull.",
+      "options": [
+        "Parietal bone",
+        "Temporal bone",
+        "Occipital bone",
+        "Ethmoid bone"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "The occipital bone forms the posterior base of the cranium and surrounds the foramen magnum."
+    },
+    {
+      "id": "Q4",
+      "modelId": "human_skull",
+      "type": "MultipleChoice",
+      "targetStructureId": "SKL_SPHENOID",
+      "prompt": "Which butterfly-shaped bone acts as the keystone uniting the cranium and cradles the pituitary gland?",
+      "options": [
+        "Sphenoid bone",
+        "Vomer",
+        "Lacrimal bone",
+        "Palatine bone"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "The sphenoid bone sits centrally at the skull base and houses the sella turcica."
+    },
+    {
+      "id": "Q5",
+      "modelId": "human_skull",
+      "type": "Click3D",
+      "targetStructureId": "SKL_ZYGOMATIC",
+      "prompt": "Click either Zygomatic bone (cheekbone) on the 3D skull.",
+      "options": [],
+      "correctOptionIndex": 0,
+      "explanation": "Paired zygomatic bones form the lateral prominence of the cheeks and lower-outer orbital rims."
+    },
+    {
+      "id": "Q6",
+      "modelId": "human_heart",
+      "type": "MultipleChoice",
+      "targetStructureId": "HRT_LEFT_VENTRICLE",
+      "prompt": "Which chamber has the thickest muscular wall to pump blood throughout the systemic body?",
+      "options": [
+        "Right atrium",
+        "Left atrium",
+        "Right ventricle",
+        "Left ventricle"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "The left ventricle drives oxygenated blood through the entire systemic circulation."
+    },
+    {
+      "id": "Q7",
+      "modelId": "human_heart",
+      "type": "IdentifyHighlighted",
+      "targetStructureId": "HRT_RIGHT_ATRIUM",
+      "prompt": "Identify the cyan-highlighted receiving chamber of the heart.",
+      "options": [
+        "Right atrium",
+        "Left ventricle",
+        "Pulmonary trunk",
+        "Aortic valve"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "The right atrium collects deoxygenated blood returning from the body."
+    },
+    {
+      "id": "Q8",
+      "modelId": "human_brain",
+      "type": "MultipleChoice",
+      "targetStructureId": "BRN_OCCIPITAL_LOBE",
+      "prompt": "Which cerebral lobe is primarily responsible for visual processing?",
+      "options": [
+        "Frontal lobe",
+        "Parietal lobe",
+        "Temporal lobe",
+        "Occipital lobe"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "The occipital lobe sits posteriorly and houses the primary visual cortex."
+    },
+    {
+      "id": "Q9",
+      "modelId": "human_brain",
+      "type": "IdentifyHighlighted",
+      "targetStructureId": "BRN_CEREBELLUM",
+      "prompt": "Identify the cyan-highlighted region essential for balance and coordinated movement.",
+      "options": [
+        "Brainstem",
+        "Cerebellum",
+        "Frontal lobe",
+        "Ventricles"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "The cerebellum fine-tunes posture, balance, timing, and smooth voluntary movement."
+    }
+  ]
+}

@@ -21,12 +21,15 @@ Incremental milestone plan prioritizing a working graphical prototype before XR 
 - [x] Run automated Unity validation (**13/13 checks passed**).
 - [ ] Manual interactive desktop QA + frame-rate check on HP Victus (user launches `Builds/Windows/AnatoCardsAIXR.exe`).
 
-## Phase 2 — Interactive Anatomy Exploration *(Core Implemented in Phase 1; Polish Remaining)*
-- [x] Modular script architecture (`Core`, `Anatomy`, `Interaction`, `UI`, `Editor`; `XR`, `CardTracking`, `AI` directories reserved).
-- [x] Individual bone selection, cyan highlight, hide, isolate, restore-all, and live bone search.
-- [x] Structured JSON anatomy metadata (`TA2` + OpenStax *A&P 2e*) for all 50 meshes.
-- [x] Toggleable screen-space anatomy labels and reversible exploded view slider (`restoreError = 0.0000000m`).
-- [ ] Polish additional reusable prefabs, ScriptableObject asset wrappers, and visual desktop usability tuning.
+## Phase 2 — Advanced Anatomy Visualization & Multi-Model Lab *(Completed)*
+- [x] Fix Unity `6000.7` pre-baked triangle collision warning on all 3 FBX models (`preBakeTriangleCollisionMesh = 1`).
+- [x] Capture real RTX 4050 Unity URP screenshots (`Tests/unity_*.png`) and visually verify orientation & shading.
+- [x] Extract, optimize, and map **Human Heart** (`18` meshes) and **Human Brain** (`144` meshes) alongside **Human Skull** (`50` meshes) from local Z-Anatomy archive.
+- [x] Implement reusable multi-model architecture (`IAnatomyCommandSink`, `AnatomyModelLibrary`, `MaterialPropertyBlock` + shared URP clipping shaders).
+- [x] Implement Cross-Section (Horizontal/Vertical), Transparency, Color-Coding + Legend, Interactive Measurement, Structure Comparison, and Leader-Line Labels with de-overlapping.
+- [x] Implement Guided Exploration Lessons (`7` lessons) and Offline Rule-Based Assessment (`9` verified questions).
+- [x] Prepare AI action allowlist contracts (`AnatomyAIActionValidator`), Quest 3 XR integration plan, and OpenCV-verified A4 QR anatomy cards (`ANATO-SKULL-001`, `ANATO-HEART-001`, `ANATO-BRAIN-001`).
+- [x] Pass **17 / 17** automated Phase 1 + Phase 2 regression tests and build updated Windows executable (`Builds/Windows/AnatoCardsAIXR.exe`).
 
 ## Phase 3 — Meta Quest 3 Standalone XR Integration
 - [ ] Configure Android build target, OpenXR, Meta XR SDK, Interaction SDK, Passthrough, and MRUK.

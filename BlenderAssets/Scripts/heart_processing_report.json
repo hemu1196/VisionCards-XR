@@ -1,0 +1,69 @@
+{
+  "model": "HumanHeart",
+  "blender_version": "5.3.0",
+  "object_count": 18,
+  "material_count": 5,
+  "original_total_tris": 63032,
+  "final_total_tris": 63032,
+  "decimate_ratio": 1.0,
+  "scale_factor_applied": 1.57741,
+  "raw_dimensions_m": [
+    0.1192,
+    0.1129,
+    0.1205
+  ],
+  "final_bbox_min": [
+    -0.094,
+    -0.0891,
+    -0.095
+  ],
+  "final_bbox_max": [
+    0.094,
+    0.0891,
+    0.095
+  ],
+  "fbx_bytes": 2391676,
+  "skipped_outliers": [],
+  "categories": {
+    "aortic_valve": [
+      "Left coronary leaflet",
+      "Non-coronary leaflet",
+      "Right coronary leaflet"
+    ],
+    "left_atrium": [
+      "Left atrium"
+    ],
+    "left_ventricle": [
+      "Left ventricle"
+    ],
+    "mitral_valve": [
+      "Posterior leaflet of left atrioventricular valve"
+    ],
+    "papillary_muscle_left": [
+      "Inferior papillary muscle of left ventricle"
+    ],
+    "papillary_muscle_right": [
+      "Anterior papillary muscle of right ventricle",
+      "Inferior papillary muscle of right ventricle",
+      "Septal papillary muscle of right ventricle"
+    ],
+    "pulmonary_trunk": [
+      "Pulmonary trunk"
+    ],
+    "pulmonary_valve": [
+      "Anterior semilunar leaflet of pulmonary valve",
+      "Left semilunar leaflet of pulmonary valve",
+      "Right semilunar leaflet of pulmonary valve"
+    ],
+    "right_atrium": [
+      "Right atrium"
+    ],
+    "right_ventricle": [
+      "Right ventricle"
+    ],
+    "tricuspid_valve": [
+      "Inferior leaflet of right atrioventricular valve",
+      "Septal leaflet of right atrioventricular valve"
+    ]
+  }
+}

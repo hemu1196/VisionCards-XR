@@ -21,11 +21,12 @@ namespace AnatoCards.Anatomy
         [TextArea(2, 4)] public string function;
         [TextArea(2, 5)] public string shortExplanation;
         public string reference;
+        public string colorHex;
         public List<string> objectNames = new List<string>();
     }
 
     /// <summary>
-    /// Root JSON container for an anatomical model database (e.g. Human Skull).
+    /// Root JSON container for an anatomical model database (e.g. Human Skull, Heart, Brain).
     /// </summary>
     [Serializable]
     public class AnatomyDatabase
@@ -63,6 +64,28 @@ namespace AnatoCards.Anatomy
                     {
                         map[objName.Trim()] = entry;
                     }
+                }
+            }
+
+            return map;
+        }
+
+        /// <summary>
+        /// Builds a case-insensitive lookup by stable unique structure ID (e.g. SKL_SPHENOID).
+        /// </summary>
+        public Dictionary<string, AnatomyStructureEntry> BuildIdLookup()
+        {
+            var map = new Dictionary<string, AnatomyStructureEntry>(StringComparer.OrdinalIgnoreCase);
+            if (structures == null)
+            {
+                return map;
+            }
+
+            foreach (var entry in structures)
+            {
+                if (entry != null && !string.IsNullOrWhiteSpace(entry.id))
+                {
+                    map[entry.id.Trim()] = entry;
                 }
             }
 

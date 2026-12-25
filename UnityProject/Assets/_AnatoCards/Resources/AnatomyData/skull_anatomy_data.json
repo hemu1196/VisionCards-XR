@@ -1,0 +1,285 @@
+{
+  "modelId": "human_skull",
+  "modelName": "Human Skull",
+  "version": "1.0.0",
+  "license": "CC BY-SA 4.0 (Z-Anatomy, derived from BodyParts3D CC BY-SA 2.1 JP)",
+  "primaryReference": "Terminologia Anatomica 2 (TA2) & OpenStax Anatomy and Physiology 2e, Ch. 7: The Skull (Rice University)",
+  "disclaimer": "Educational visualization only. Not intended for clinical or medical diagnosis.",
+  "structures": [
+    {
+      "id": "SKL_FRONTAL",
+      "ta2Id": "520",
+      "anatomicalName": "Frontal bone",
+      "latinName": "Os frontale",
+      "commonName": "Forehead bone",
+      "category": "Neurocranium",
+      "location": "Anterior superior region of the cranium forming the forehead and superior orbital margins.",
+      "function": "Protects the frontal lobes of the brain, forms the roof of both orbits, and contains the frontal sinuses.",
+      "shortExplanation": "Single unpaired bone forming the forehead, the upper rim of the eye sockets, and the anterior cranial vault.",
+      "reference": "OpenStax A&P 2e, Sec. 7.2 (The Skull); TA2 ID 520",
+      "objectNames": [
+        "Frontal bone"
+      ],
+      "colorHex": "#DDD1B7"
+    },
+    {
+      "id": "SKL_PARIETAL",
+      "ta2Id": "504",
+      "anatomicalName": "Parietal bone",
+      "latinName": "Os parietale",
+      "commonName": "Side/roof cranial bone",
+      "category": "Neurocranium",
+      "location": "Paired bones forming the upper lateral sides and roof of the cranial vault between the frontal and occipital bones.",
+      "function": "Protects the parietal lobes of the cerebral cortex and anchors major cranial sutures (sagittal, coronal, lambdoid, squamous).",
+      "shortExplanation": "Paired curved flat bones that make up most of the top and upper sides of the braincase.",
+      "reference": "OpenStax A&P 2e, Sec. 7.2 (The Skull); TA2 ID 504",
+      "objectNames": [
+        "Parietal bone.l",
+        "Parietal bone.r"
+      ],
+      "colorHex": "#DDD1B7"
+    },
+    {
+      "id": "SKL_TEMPORAL",
+      "ta2Id": "641",
+      "anatomicalName": "Temporal bone",
+      "latinName": "Os temporale",
+      "commonName": "Temple bone",
+      "category": "Neurocranium",
+      "location": "Inferior lateral aspect of the cranium beneath each parietal bone.",
+      "function": "Houses the middle and inner ear structures, forms part of the zygomatic arch, and articulates with the mandible at the temporomandibular joint (TMJ).",
+      "shortExplanation": "Paired complex bones enclosing the ear canal, hearing/balance organs, and the jaw joint socket.",
+      "reference": "OpenStax A&P 2e, Sec. 7.2 (The Skull); TA2 ID 641",
+      "objectNames": [
+        "Temporal bone.l",
+        "Temporal bone.r"
+      ],
+      "colorHex": "#DDD1B7"
+    },
+    {
+      "id": "SKL_OCCIPITAL",
+      "ta2Id": "552",
+      "anatomicalName": "Occipital bone",
+      "latinName": "Os occipitale",
+      "commonName": "Back-of-skull bone",
+      "category": "Neurocranium",
+      "location": "Posterior and inferior base of the cranium.",
+      "function": "Protects the occipital lobes and cerebellum, articulates with the first cervical vertebra (atlas), and surrounds the foramen magnum for spinal cord passage.",
+      "shortExplanation": "Unpaired posterior bone forming the base of the skull with the large opening (foramen magnum) for the brainstem/spinal cord.",
+      "reference": "OpenStax A&P 2e, Sec. 7.2 (The Skull); TA2 ID 552",
+      "objectNames": [
+        "Occipital bone"
+      ],
+      "colorHex": "#DDD1B7"
+    },
+    {
+      "id": "SKL_SPHENOID",
+      "ta2Id": "584",
+      "anatomicalName": "Sphenoid bone",
+      "latinName": "Os sphenoideum",
+      "commonName": "Keystone cranial bone",
+      "category": "Neurocranium",
+      "location": "Central base of the skull wedged between the frontal, temporal, and occipital bones.",
+      "function": "Acts as the keystone bone uniting the cranium, forms part of the orbits and cranial fossae, and houses the pituitary gland in the sella turcica.",
+      "shortExplanation": "Butterfly-shaped central bone articulating with nearly every other cranial bone and cradling the pituitary gland.",
+      "reference": "OpenStax A&P 2e, Sec. 7.2 (The Skull); TA2 ID 584",
+      "objectNames": [
+        "Sphenoid bone"
+      ],
+      "colorHex": "#DDD1B7"
+    },
+    {
+      "id": "SKL_ETHMOID",
+      "ta2Id": "721",
+      "anatomicalName": "Ethmoid bone",
+      "latinName": "Os ethmoideum",
+      "commonName": "Medial orbital/nasal bone",
+      "category": "Neurocranium",
+      "location": "Midline between the orbits, forming the roof and upper walls of the nasal cavity.",
+      "function": "Contributes to the nasal septum, superior/middle nasal conchae, medial orbital walls, and the cribriform plate transmitting olfactory nerves.",
+      "shortExplanation": "Lightweight spongy midline bone separating the nasal cavity from the brain and supporting the sense of smell.",
+      "reference": "OpenStax A&P 2e, Sec. 7.2 (The Skull); TA2 ID 721",
+      "objectNames": [
+        "Ethmoid bone"
+      ],
+      "colorHex": "#DDD1B7"
+    },
+    {
+      "id": "SKL_NASAL",
+      "ta2Id": "748",
+      "anatomicalName": "Nasal bone",
+      "latinName": "Os nasale",
+      "commonName": "Bridge of the nose bone",
+      "category": "Viscerocranium",
+      "location": "Paired small oblong bones meeting at the midline superior to the nasal opening.",
+      "function": "Forms the bony upper bridge of the nose and supports the nasal cartilages.",
+      "shortExplanation": "Small paired rectangular bones forming the upper bony bridge of the nose.",
+      "reference": "OpenStax A&P 2e, Sec. 7.2 (The Skull); TA2 ID 748",
+      "objectNames": [
+        "Nasal bone.l",
+        "Nasal bone.r"
+      ],
+      "colorHex": "#DDD1B7"
+    },
+    {
+      "id": "SKL_ZYGOMATIC",
+      "ta2Id": "818",
+      "anatomicalName": "Zygomatic bone",
+      "latinName": "Os zygomaticum",
+      "commonName": "Cheekbone",
+      "category": "Viscerocranium",
+      "location": "Paired bones forming the lateral cheeks and lower-lateral orbital rims.",
+      "function": "Forms the prominence of the cheek, contributes to the orbit, and links the maxilla and temporal bone via the zygomatic arch.",
+      "shortExplanation": "Paired facial bones commonly known as the cheekbones, framing the outer lower eye sockets.",
+      "reference": "OpenStax A&P 2e, Sec. 7.2 (The Skull); TA2 ID 818",
+      "objectNames": [
+        "Zygomatic bone.l",
+        "Zygomatic bone.r"
+      ],
+      "colorHex": "#DDD1B7"
+    },
+    {
+      "id": "SKL_MAXILLA",
+      "ta2Id": "756",
+      "anatomicalName": "Maxilla",
+      "latinName": "Maxilla",
+      "commonName": "Upper jawbone",
+      "category": "Viscerocranium",
+      "location": "Central facial skeleton between the orbits and the upper teeth.",
+      "function": "Forms the upper jaw, anterior hard palate, floor of the orbits, and lateral walls of the nasal cavity; anchors all upper teeth.",
+      "shortExplanation": "Paired bones fusing at the midline to create the upper jaw, hard palate, and lower orbital rims.",
+      "reference": "OpenStax A&P 2e, Sec. 7.2 (The Skull); TA2 ID 756",
+      "objectNames": [
+        "Maxilla.l",
+        "Maxilla.r"
+      ],
+      "colorHex": "#DDD1B7"
+    },
+    {
+      "id": "SKL_MANDIBLE",
+      "ta2Id": "835",
+      "anatomicalName": "Mandible",
+      "latinName": "Mandibula",
+      "commonName": "Lower jawbone",
+      "category": "Viscerocranium",
+      "location": "Inferior facial skeleton articulating with the temporal bones.",
+      "function": "Forms the lower jaw, anchors the lower teeth, and enables chewing and speech as the only freely movable bone of the skull.",
+      "shortExplanation": "The largest, strongest, and only movable bone of the adult skull (forming the lower jaw and TMJ).",
+      "reference": "OpenStax A&P 2e, Sec. 7.2 (The Skull); TA2 ID 835",
+      "objectNames": [
+        "Mandible"
+      ],
+      "colorHex": "#DDD1B7"
+    },
+    {
+      "id": "SKL_LACRIMAL",
+      "ta2Id": "744",
+      "anatomicalName": "Lacrimal bone",
+      "latinName": "Os lacrimale",
+      "commonName": "Inner orbit tear bone",
+      "category": "Viscerocranium",
+      "location": "Small thin paired bones on the anterior medial wall of each orbit.",
+      "function": "Forms part of the medial orbital wall and houses the nasolacrimal fossa guiding tear drainage into the nasal cavity.",
+      "shortExplanation": "The smallest, most fragile facial bones, sitting near the inner corner of the eye socket beside the tear duct.",
+      "reference": "OpenStax A&P 2e, Sec. 7.2 (The Skull); TA2 ID 744",
+      "objectNames": [
+        "Lacrimal bone.l",
+        "Lacrimal bone.r"
+      ],
+      "colorHex": "#DDD1B7"
+    },
+    {
+      "id": "SKL_PALATINE",
+      "ta2Id": "798",
+      "anatomicalName": "Palatine bone",
+      "latinName": "Os palatinum",
+      "commonName": "Posterior hard palate bone",
+      "category": "Viscerocranium",
+      "location": "Paired L-shaped bones positioned behind the maxilla forming the posterior hard palate.",
+      "function": "Forms the rear portion of the roof of the mouth (hard palate), lateral nasal wall, and a tiny part of the orbital floor.",
+      "shortExplanation": "Paired L-shaped internal facial bones completing the back of the hard palate and floor of the nasal cavity.",
+      "reference": "OpenStax A&P 2e, Sec. 7.2 (The Skull); TA2 ID 798",
+      "objectNames": [
+        "Palatine bone.l",
+        "Palatine bone.r"
+      ],
+      "colorHex": "#DDD1B7"
+    },
+    {
+      "id": "SKL_VOMER",
+      "ta2Id": "751",
+      "anatomicalName": "Vomer",
+      "latinName": "Vomer",
+      "commonName": "Lower nasal septum bone",
+      "category": "Viscerocranium",
+      "location": "Thin triangular midline bone within the inferior nasal cavity.",
+      "function": "Forms the inferior posterior portion of the bony nasal septum dividing the left and right nasal passages.",
+      "shortExplanation": "Single plow-shaped midline bone forming the lower rear half of the nasal septum.",
+      "reference": "OpenStax A&P 2e, Sec. 7.2 (The Skull); TA2 ID 751",
+      "objectNames": [
+        "Vomer"
+      ],
+      "colorHex": "#DDD1B7"
+    },
+    {
+      "id": "SKL_INF_CONCHA",
+      "ta2Id": "3151",
+      "anatomicalName": "Inferior nasal concha",
+      "latinName": "Concha inferior nasi",
+      "commonName": "Lower nasal scroll bone",
+      "category": "Viscerocranium",
+      "location": "Paired curved bones extending along the lower lateral walls of the nasal cavity.",
+      "function": "Increases nasal surface area to warm, humidify, and swirl inhaled air while filtering airborne particles.",
+      "shortExplanation": "Paired scroll-shaped standalone bones inside the lower nasal cavity that condition inspired air.",
+      "reference": "OpenStax A&P 2e, Sec. 7.2 (The Skull); TA2 ID 3151",
+      "objectNames": [
+        "Inferior nasal concha bone.l",
+        "Inferior nasal concha bone.r"
+      ],
+      "colorHex": "#DDD1B7"
+    },
+    {
+      "id": "SKL_TEETH",
+      "ta2Id": "901",
+      "anatomicalName": "Permanent teeth",
+      "latinName": "Dentes",
+      "commonName": "Teeth (28 included; third molars omitted)",
+      "category": "Teeth",
+      "location": "Anchored within the alveolar processes of the maxilla (upper arch) and mandible (lower arch).",
+      "function": "Mechanical breakdown of food via cutting (incisors), tearing (canines), and grinding (premolars and molars).",
+      "shortExplanation": "Calcified dental structures embedded in the upper and lower jaws. This model includes 28 permanent teeth (incisors, canines, premolars, and 1st/2nd molars); third (wisdom) molars are not present.",
+      "reference": "OpenStax A&P 2e, Sec. 23.3 (The Mouth, Pharynx, and Esophagus); TA2 ID 901",
+      "objectNames": [
+        "Upper medial incisor.l",
+        "Upper medial incisor.r",
+        "Upper lateral incisor.l",
+        "Upper lateral incisor.r",
+        "Upper canine.l",
+        "Upper canine.r",
+        "Upper first premolar.l",
+        "Upper first premolar.r",
+        "Upper second premolar.l",
+        "Upper second premolar.r",
+        "Upper first molar tooth.l",
+        "Upper first molar tooth.r",
+        "Upper second molar tooth.l",
+        "Upper second molar tooth.r",
+        "Lower medial incisor.l",
+        "Lower medial incisor.r",
+        "Lower lateral incisor.l",
+        "Lower lateral incisor.r",
+        "Lower canine.l",
+        "Lower canine.r",
+        "Lower first premolar.l",
+        "Lower first premolar.r",
+        "Lower second premolar.l",
+        "Lower second premolar.r",
+        "Lower first molar tooth.l",
+        "Lower first molar tooth.r",
+        "Lower second molar tooth.l",
+        "Lower second molar tooth.r"
+      ],
+      "colorHex": "#F2EEE0"
+    }
+  ]
+}

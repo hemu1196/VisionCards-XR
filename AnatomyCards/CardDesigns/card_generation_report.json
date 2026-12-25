@@ -1,0 +1,20 @@
+[
+  {
+    "cardId": "ANATO-SKULL-001",
+    "qrPath": "D:\\AnatoCards-AI-XR\\AnatomyCards\\QR-Codes\\ANATO-SKULL-001.png",
+    "cardPath": "D:\\AnatoCards-AI-XR\\AnatomyCards\\PrintableCards\\ANATO-SKULL-001_A4.png",
+    "qrVerified": true
+  },
+  {
+    "cardId": "ANATO-HEART-001",
+    "qrPath": "D:\\AnatoCards-AI-XR\\AnatomyCards\\QR-Codes\\ANATO-HEART-001.png",
+    "cardPath": "D:\\AnatoCards-AI-XR\\AnatomyCards\\PrintableCards\\ANATO-HEART-001_A4.png",
+    "qrVerified": true
+  },
+  {
+    "cardId": "ANATO-BRAIN-001",
+    "qrPath": "D:\\AnatoCards-AI-XR\\AnatomyCards\\QR-Codes\\ANATO-BRAIN-001.png",
+    "cardPath": "D:\\AnatoCards-AI-XR\\AnatomyCards\\PrintableCards\\ANATO-BRAIN-001_A4.png",
+    "qrVerified": true
+  }
+]

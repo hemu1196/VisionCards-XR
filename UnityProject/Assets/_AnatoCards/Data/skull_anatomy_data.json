@@ -17,7 +17,10 @@
       "function": "Protects the frontal lobes of the brain, forms the roof of both orbits, and contains the frontal sinuses.",
       "shortExplanation": "Single unpaired bone forming the forehead, the upper rim of the eye sockets, and the anterior cranial vault.",
       "reference": "OpenStax A&P 2e, Sec. 7.2 (The Skull); TA2 ID 520",
-      "objectNames": ["Frontal bone"]
+      "objectNames": [
+        "Frontal bone"
+      ],
+      "colorHex": "#DDD1B7"
     },
     {
       "id": "SKL_PARIETAL",
@@ -30,7 +33,11 @@
       "function": "Protects the parietal lobes of the cerebral cortex and anchors major cranial sutures (sagittal, coronal, lambdoid, squamous).",
       "shortExplanation": "Paired curved flat bones that make up most of the top and upper sides of the braincase.",
       "reference": "OpenStax A&P 2e, Sec. 7.2 (The Skull); TA2 ID 504",
-      "objectNames": ["Parietal bone.l", "Parietal bone.r"]
+      "objectNames": [
+        "Parietal bone.l",
+        "Parietal bone.r"
+      ],
+      "colorHex": "#DDD1B7"
     },
     {
       "id": "SKL_TEMPORAL",
@@ -43,7 +50,11 @@
       "function": "Houses the middle and inner ear structures, forms part of the zygomatic arch, and articulates with the mandible at the temporomandibular joint (TMJ).",
       "shortExplanation": "Paired complex bones enclosing the ear canal, hearing/balance organs, and the jaw joint socket.",
       "reference": "OpenStax A&P 2e, Sec. 7.2 (The Skull); TA2 ID 641",
-      "objectNames": ["Temporal bone.l", "Temporal bone.r"]
+      "objectNames": [
+        "Temporal bone.l",
+        "Temporal bone.r"
+      ],
+      "colorHex": "#DDD1B7"
     },
     {
       "id": "SKL_OCCIPITAL",
@@ -56,7 +67,10 @@
       "function": "Protects the occipital lobes and cerebellum, articulates with the first cervical vertebra (atlas), and surrounds the foramen magnum for spinal cord passage.",
       "shortExplanation": "Unpaired posterior bone forming the base of the skull with the large opening (foramen magnum) for the brainstem/spinal cord.",
       "reference": "OpenStax A&P 2e, Sec. 7.2 (The Skull); TA2 ID 552",
-      "objectNames": ["Occipital bone"]
+      "objectNames": [
+        "Occipital bone"
+      ],
+      "colorHex": "#DDD1B7"
     },
     {
       "id": "SKL_SPHENOID",
@@ -69,7 +83,10 @@
       "function": "Acts as the keystone bone uniting the cranium, forms part of the orbits and cranial fossae, and houses the pituitary gland in the sella turcica.",
       "shortExplanation": "Butterfly-shaped central bone articulating with nearly every other cranial bone and cradling the pituitary gland.",
       "reference": "OpenStax A&P 2e, Sec. 7.2 (The Skull); TA2 ID 584",
-      "objectNames": ["Sphenoid bone"]
+      "objectNames": [
+        "Sphenoid bone"
+      ],
+      "colorHex": "#DDD1B7"
     },
     {
       "id": "SKL_ETHMOID",
@@ -82,7 +99,10 @@
       "function": "Contributes to the nasal septum, superior/middle nasal conchae, medial orbital walls, and the cribriform plate transmitting olfactory nerves.",
       "shortExplanation": "Lightweight spongy midline bone separating the nasal cavity from the brain and supporting the sense of smell.",
       "reference": "OpenStax A&P 2e, Sec. 7.2 (The Skull); TA2 ID 721",
-      "objectNames": ["Ethmoid bone"]
+      "objectNames": [
+        "Ethmoid bone"
+      ],
+      "colorHex": "#DDD1B7"
     },
     {
       "id": "SKL_NASAL",
@@ -95,7 +115,11 @@
       "function": "Forms the bony upper bridge of the nose and supports the nasal cartilages.",
       "shortExplanation": "Small paired rectangular bones forming the upper bony bridge of the nose.",
       "reference": "OpenStax A&P 2e, Sec. 7.2 (The Skull); TA2 ID 748",
-      "objectNames": ["Nasal bone.l", "Nasal bone.r"]
+      "objectNames": [
+        "Nasal bone.l",
+        "Nasal bone.r"
+      ],
+      "colorHex": "#DDD1B7"
     },
     {
       "id": "SKL_ZYGOMATIC",
@@ -108,7 +132,11 @@
       "function": "Forms the prominence of the cheek, contributes to the orbit, and links the maxilla and temporal bone via the zygomatic arch.",
       "shortExplanation": "Paired facial bones commonly known as the cheekbones, framing the outer lower eye sockets.",
       "reference": "OpenStax A&P 2e, Sec. 7.2 (The Skull); TA2 ID 818",
-      "objectNames": ["Zygomatic bone.l", "Zygomatic bone.r"]
+      "objectNames": [
+        "Zygomatic bone.l",
+        "Zygomatic bone.r"
+      ],
+      "colorHex": "#DDD1B7"
     },
     {
       "id": "SKL_MAXILLA",
@@ -121,7 +149,11 @@
       "function": "Forms the upper jaw, anterior hard palate, floor of the orbits, and lateral walls of the nasal cavity; anchors all upper teeth.",
       "shortExplanation": "Paired bones fusing at the midline to create the upper jaw, hard palate, and lower orbital rims.",
       "reference": "OpenStax A&P 2e, Sec. 7.2 (The Skull); TA2 ID 756",
-      "objectNames": ["Maxilla.l", "Maxilla.r"]
+      "objectNames": [
+        "Maxilla.l",
+        "Maxilla.r"
+      ],
+      "colorHex": "#DDD1B7"
     },
     {
       "id": "SKL_MANDIBLE",
@@ -134,7 +166,10 @@
       "function": "Forms the lower jaw, anchors the lower teeth, and enables chewing and speech as the only freely movable bone of the skull.",
       "shortExplanation": "The largest, strongest, and only movable bone of the adult skull (forming the lower jaw and TMJ).",
       "reference": "OpenStax A&P 2e, Sec. 7.2 (The Skull); TA2 ID 835",
-      "objectNames": ["Mandible"]
+      "objectNames": [
+        "Mandible"
+      ],
+      "colorHex": "#DDD1B7"
     },
     {
       "id": "SKL_LACRIMAL",
@@ -147,7 +182,11 @@
       "function": "Forms part of the medial orbital wall and houses the nasolacrimal fossa guiding tear drainage into the nasal cavity.",
       "shortExplanation": "The smallest, most fragile facial bones, sitting near the inner corner of the eye socket beside the tear duct.",
       "reference": "OpenStax A&P 2e, Sec. 7.2 (The Skull); TA2 ID 744",
-      "objectNames": ["Lacrimal bone.l", "Lacrimal bone.r"]
+      "objectNames": [
+        "Lacrimal bone.l",
+        "Lacrimal bone.r"
+      ],
+      "colorHex": "#DDD1B7"
     },
     {
       "id": "SKL_PALATINE",
@@ -160,7 +199,11 @@
       "function": "Forms the rear portion of the roof of the mouth (hard palate), lateral nasal wall, and a tiny part of the orbital floor.",
       "shortExplanation": "Paired L-shaped internal facial bones completing the back of the hard palate and floor of the nasal cavity.",
       "reference": "OpenStax A&P 2e, Sec. 7.2 (The Skull); TA2 ID 798",
-      "objectNames": ["Palatine bone.l", "Palatine bone.r"]
+      "objectNames": [
+        "Palatine bone.l",
+        "Palatine bone.r"
+      ],
+      "colorHex": "#DDD1B7"
     },
     {
       "id": "SKL_VOMER",
@@ -173,7 +216,10 @@
       "function": "Forms the inferior posterior portion of the bony nasal septum dividing the left and right nasal passages.",
       "shortExplanation": "Single plow-shaped midline bone forming the lower rear half of the nasal septum.",
       "reference": "OpenStax A&P 2e, Sec. 7.2 (The Skull); TA2 ID 751",
-      "objectNames": ["Vomer"]
+      "objectNames": [
+        "Vomer"
+      ],
+      "colorHex": "#DDD1B7"
     },
     {
       "id": "SKL_INF_CONCHA",
@@ -186,7 +232,11 @@
       "function": "Increases nasal surface area to warm, humidify, and swirl inhaled air while filtering airborne particles.",
       "shortExplanation": "Paired scroll-shaped standalone bones inside the lower nasal cavity that condition inspired air.",
       "reference": "OpenStax A&P 2e, Sec. 7.2 (The Skull); TA2 ID 3151",
-      "objectNames": ["Inferior nasal concha bone.l", "Inferior nasal concha bone.r"]
+      "objectNames": [
+        "Inferior nasal concha bone.l",
+        "Inferior nasal concha bone.r"
+      ],
+      "colorHex": "#DDD1B7"
     },
     {
       "id": "SKL_TEETH",
@@ -200,21 +250,36 @@
       "shortExplanation": "Calcified dental structures embedded in the upper and lower jaws. This model includes 28 permanent teeth (incisors, canines, premolars, and 1st/2nd molars); third (wisdom) molars are not present.",
       "reference": "OpenStax A&P 2e, Sec. 23.3 (The Mouth, Pharynx, and Esophagus); TA2 ID 901",
       "objectNames": [
-        "Upper medial incisor.l", "Upper medial incisor.r",
-        "Upper lateral incisor.l", "Upper lateral incisor.r",
-        "Upper canine.l", "Upper canine.r",
-        "Upper first premolar.l", "Upper first premolar.r",
-        "Upper second premolar.l", "Upper second premolar.r",
-        "Upper first molar tooth.l", "Upper first molar tooth.r",
-        "Upper second molar tooth.l", "Upper second molar tooth.r",
-        "Lower medial incisor.l", "Lower medial incisor.r",
-        "Lower lateral incisor.l", "Lower lateral incisor.r",
-        "Lower canine.l", "Lower canine.r",
-        "Lower first premolar.l", "Lower first premolar.r",
-        "Lower second premolar.l", "Lower second premolar.r",
-        "Lower first molar tooth.l", "Lower first molar tooth.r",
-        "Lower second molar tooth.l", "Lower second molar tooth.r"
-      ]
+        "Upper medial incisor.l",
+        "Upper medial incisor.r",
+        "Upper lateral incisor.l",
+        "Upper lateral incisor.r",
+        "Upper canine.l",
+        "Upper canine.r",
+        "Upper first premolar.l",
+        "Upper first premolar.r",
+        "Upper second premolar.l",
+        "Upper second premolar.r",
+        "Upper first molar tooth.l",
+        "Upper first molar tooth.r",
+        "Upper second molar tooth.l",
+        "Upper second molar tooth.r",
+        "Lower medial incisor.l",
+        "Lower medial incisor.r",
+        "Lower lateral incisor.l",
+        "Lower lateral incisor.r",
+        "Lower canine.l",
+        "Lower canine.r",
+        "Lower first premolar.l",
+        "Lower first premolar.r",
+        "Lower second premolar.l",
+        "Lower second premolar.r",
+        "Lower first molar tooth.l",
+        "Lower first molar tooth.r",
+        "Lower second molar tooth.l",
+        "Lower second molar tooth.r"
+      ],
+      "colorHex": "#F2EEE0"
     }
   ]
 }

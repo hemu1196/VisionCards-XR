@@ -15,6 +15,8 @@ namespace AnatoCards.Interaction
         [SerializeField] private Camera targetCamera;
         [SerializeField] private AnatomyModelController modelController;
         [SerializeField] private OrbitCameraController orbitCamera;
+        [SerializeField] private VisualizationController visualizationController;
+        [SerializeField] private MeasurementToolController measurementTool;
         [SerializeField] private Material highlightMaterial;
 
         private BonePart _selectedBone;
@@ -23,17 +25,22 @@ namespace AnatoCards.Interaction
 
         public BonePart SelectedBone => _selectedBone;
         public event Action<BonePart> OnBoneSelected;
+        public event Action<BonePart, Vector3> OnSurfaceClicked;
 
         public void Configure(
             Camera cam,
             AnatomyModelController model,
             OrbitCameraController orbit,
-            Material highlightMat)
+            Material highlightMat,
+            VisualizationController viz = null,
+            MeasurementToolController meas = null)
         {
             targetCamera = cam;
             modelController = model;
             orbitCamera = orbit;
             highlightMaterial = highlightMat;
+            visualizationController = viz;
+            measurementTool = meas;
         }
 
         private void Update()
@@ -75,12 +82,23 @@ namespace AnatoCards.Interaction
             {
                 if (modelController.TryGetPartByCollider(hit.collider, out var part))
                 {
+                    if (measurementTool != null && measurementTool.IsActive)
+                    {
+                        measurementTool.RecordPoint(hit.point);
+                        OnSurfaceClicked?.Invoke(part, hit.point);
+                        return;
+                    }
+
                     SelectBone(part);
+                    OnSurfaceClicked?.Invoke(part, hit.point);
                     return;
                 }
             }
 
-            ClearSelection();
+            if (measurementTool == null || !measurementTool.IsActive)
+            {
+                ClearSelection();
+            }
         }
 
         public void SelectBone(BonePart part)
@@ -90,12 +108,18 @@ namespace AnatoCards.Interaction
                 return;
             }
 
-            RestoreSelectedMaterial();
             _selectedBone = part;
-
-            if (_selectedBone != null && _selectedBone.Renderer != null && highlightMaterial != null)
+            if (visualizationController != null)
             {
-                _selectedBone.Renderer.sharedMaterial = highlightMaterial;
+                visualizationController.SetSelectedPart(_selectedBone);
+            }
+            else
+            {
+                RestoreSelectedMaterial();
+                if (_selectedBone != null && _selectedBone.Renderer != null && highlightMaterial != null)
+                {
+                    _selectedBone.Renderer.sharedMaterial = highlightMaterial;
+                }
             }
 
             OnBoneSelected?.Invoke(_selectedBone);
@@ -108,8 +132,12 @@ namespace AnatoCards.Interaction
                 return;
             }
 
-            RestoreSelectedMaterial();
+            if (visualizationController == null)
+            {
+                RestoreSelectedMaterial();
+            }
             _selectedBone = null;
+            visualizationController?.SetSelectedPart(null);
             OnBoneSelected?.Invoke(null);
         }
 

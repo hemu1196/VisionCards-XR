@@ -1,0 +1,59 @@
+{
+  "version": "1.0.0",
+  "models": [
+    {
+      "modelId": "human_skull",
+      "displayName": "Human Skull",
+      "category": "Skeletal System",
+      "introduction": "Interactive adult human cranium and facial skeleton comprising 22 canonical skull bones and 28 permanent teeth.",
+      "resourcePrefabPath": "AnatomyModels/HumanSkull",
+      "dataResourcePath": "AnatomyData/skull_anatomy_data",
+      "previewResourcePath": "Previews/preview_skull",
+      "cardId": "ANATO-SKULL-001",
+      "defaultLessonId": "skull_intro",
+      "expectedMeshCount": 50,
+      "license": "CC BY-SA 4.0 (Z-Anatomy / BodyParts3D)",
+      "structureHighlights": [
+        "22 canonical skull bones",
+        "28 permanent teeth",
+        "Internal sphenoid & ethmoid"
+      ]
+    },
+    {
+      "modelId": "human_heart",
+      "displayName": "Human Heart",
+      "category": "Cardiovascular System",
+      "introduction": "Four-chambered cardiac anatomy extract including atria, ventricles, pulmonary trunk, valve leaflets, and papillary muscles.",
+      "resourcePrefabPath": "AnatomyModels/HumanHeart",
+      "dataResourcePath": "AnatomyData/heart_anatomy_data",
+      "previewResourcePath": "Previews/preview_heart",
+      "cardId": "ANATO-HEART-001",
+      "defaultLessonId": "heart_chambers",
+      "expectedMeshCount": 18,
+      "license": "CC BY-SA 4.0 (Z-Anatomy / BodyParts3D)",
+      "structureHighlights": [
+        "4 cardiac chambers",
+        "4 heart valves",
+        "Papillary muscles"
+      ]
+    },
+    {
+      "modelId": "human_brain",
+      "displayName": "Human Brain",
+      "category": "Nervous System",
+      "introduction": "Detailed cortical gyri, lobes, cerebellum, brainstem, corpus callosum, deep nuclei, and CSF ventricles.",
+      "resourcePrefabPath": "AnatomyModels/HumanBrain",
+      "dataResourcePath": "AnatomyData/brain_anatomy_data",
+      "previewResourcePath": "Previews/preview_brain",
+      "cardId": "ANATO-BRAIN-001",
+      "defaultLessonId": "brain_regions",
+      "expectedMeshCount": 144,
+      "license": "CC BY-SA 4.0 (Z-Anatomy / BodyParts3D)",
+      "structureHighlights": [
+        "4 cerebral lobes",
+        "Cerebellum & Brainstem",
+        "Ventricles & Deep nuclei"
+      ]
+    }
+  ]
+}

@@ -13,8 +13,13 @@ namespace AnatoCards.Interaction
         [SerializeField] private AnatomyModelController modelController;
         [SerializeField] private float maxOffsetMeters = 0.085f;
         [Range(0f, 1f)] [SerializeField] private float currentFactor;
+        [SerializeField] private float smoothSpeed = 8f;
+
+        private float _targetFactor;
+        private bool _isAnimating;
 
         public float CurrentFactor => currentFactor;
+        public float TargetFactor => _targetFactor;
         public float MaxOffsetMeters => maxOffsetMeters;
         public event Action<float> OnExplosionChanged;
 
@@ -23,11 +28,40 @@ namespace AnatoCards.Interaction
             modelController = model;
             maxOffsetMeters = Mathf.Max(0.01f, maxOffset);
             currentFactor = 0f;
+            _targetFactor = 0f;
+            _isAnimating = false;
         }
 
         public void SetExplosionFactor(float factor)
         {
-            currentFactor = Mathf.Clamp01(factor);
+            _targetFactor = Mathf.Clamp01(factor);
+            currentFactor = _targetFactor;
+            _isAnimating = false;
+            ApplyFactor(currentFactor);
+        }
+
+        public void AnimateToFactor(float factor)
+        {
+            _targetFactor = Mathf.Clamp01(factor);
+            _isAnimating = Mathf.Abs(_targetFactor - currentFactor) > 0.001f;
+            if (!_isAnimating) ApplyFactor(_targetFactor);
+        }
+
+        private void Update()
+        {
+            if (!_isAnimating) return;
+            currentFactor = Mathf.MoveTowards(currentFactor, _targetFactor, Time.unscaledDeltaTime * (smoothSpeed * 0.25f));
+            ApplyFactor(currentFactor);
+            if (Mathf.Abs(currentFactor - _targetFactor) <= 0.0005f)
+            {
+                currentFactor = _targetFactor;
+                ApplyFactor(currentFactor);
+                _isAnimating = false;
+            }
+        }
+
+        private void ApplyFactor(float f)
+        {
             if (modelController == null)
             {
                 return;
@@ -42,18 +76,18 @@ namespace AnatoCards.Interaction
                     continue;
                 }
 
-                // Slightly larger displacement for lower jaw and peripheral facial bones improves visual clarity.
                 float multiplier = 1f;
                 if (p.Metadata != null)
                 {
                     if (p.Metadata.id == "SKL_MANDIBLE") multiplier = 1.25f;
                     else if (p.Metadata.category == "Teeth") multiplier = 1.35f;
+                    else if (p.Metadata.category == "Valves") multiplier = 1.15f;
                 }
 
-                p.Transform.localPosition = p.OriginalLocalPosition + p.ExplodeDirectionLocal * (maxOffsetMeters * multiplier * currentFactor);
+                p.Transform.localPosition = p.OriginalLocalPosition + p.ExplodeDirectionLocal * (maxOffsetMeters * multiplier * f);
             }
 
-            OnExplosionChanged?.Invoke(currentFactor);
+            OnExplosionChanged?.Invoke(f);
         }
 
         public void RestoreAssembled()

@@ -283,6 +283,32 @@ namespace AnatoCards.Anatomy
             }
         }
 
+        public List<BonePart> GetPartsByStructureId(string structureId)
+        {
+            var results = new List<BonePart>();
+            if (string.IsNullOrWhiteSpace(structureId)) return results;
+            string target = structureId.Trim();
+            for (int i = 0; i < _parts.Count; i++)
+            {
+                var p = _parts[i];
+                if (p.Metadata != null && string.Equals(p.Metadata.id, target, StringComparison.OrdinalIgnoreCase))
+                {
+                    results.Add(p);
+                }
+            }
+            return results;
+        }
+
+        public void ClearCachedParts()
+        {
+            _parts.Clear();
+            _partsByName.Clear();
+            _partsByCollider.Clear();
+            Database = null;
+            UnmappedBoneCount = 0;
+            _initialized = false;
+        }
+
         public List<BonePart> SearchBones(string query)
         {
             var results = new List<BonePart>();

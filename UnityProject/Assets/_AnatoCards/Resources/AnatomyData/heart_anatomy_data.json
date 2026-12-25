@@ -1,0 +1,193 @@
+{
+  "modelId": "human_heart",
+  "modelName": "Human Heart",
+  "version": "1.0.0",
+  "license": "CC BY-SA 4.0 (Z-Anatomy, derived from BodyParts3D CC BY-SA 2.1 JP)",
+  "primaryReference": "Terminologia Anatomica 2 (TA2) & OpenStax Anatomy and Physiology 2e, Ch. 19: The Cardiovascular System: The Heart",
+  "disclaimer": "Educational visualization only. Not intended for clinical diagnosis. Great vessels such as the aorta and venae cavae are not included in this static chamber/valve extract.",
+  "structures": [
+    {
+      "id": "HRT_RIGHT_ATRIUM",
+      "ta2Id": "4022",
+      "anatomicalName": "Right atrium",
+      "latinName": "Atrium dextrum",
+      "commonName": "Right upper chamber",
+      "category": "Right Heart",
+      "colorHex": "#963E4D",
+      "location": "Superior right side of the heart receiving systemic venous blood.",
+      "function": "Collects deoxygenated blood from the body and delivers it through the tricuspid valve into the right ventricle.",
+      "shortExplanation": "Upper right receiving chamber handling oxygen-poor blood returning from the systemic circulation.",
+      "reference": "OpenStax A&P 2e, Sec. 19.1; TA2 ID 4022",
+      "objectNames": [
+        "Right atrium"
+      ]
+    },
+    {
+      "id": "HRT_LEFT_ATRIUM",
+      "ta2Id": "4054",
+      "anatomicalName": "Left atrium",
+      "latinName": "Atrium sinistrum",
+      "commonName": "Left upper chamber",
+      "category": "Left Heart",
+      "colorHex": "#B83036",
+      "location": "Posterior superior left side of the heart.",
+      "function": "Receives oxygenated blood from the pulmonary veins and empties it into the left ventricle via the mitral valve.",
+      "shortExplanation": "Upper left receiving chamber collecting oxygen-rich blood returning from the lungs.",
+      "reference": "OpenStax A&P 2e, Sec. 19.1; TA2 ID 4054",
+      "objectNames": [
+        "Left atrium"
+      ]
+    },
+    {
+      "id": "HRT_RIGHT_VENTRICLE",
+      "ta2Id": "4038",
+      "anatomicalName": "Right ventricle",
+      "latinName": "Ventriculus dexter",
+      "commonName": "Right lower pumping chamber",
+      "category": "Right Heart",
+      "colorHex": "#8A3646",
+      "location": "Anterior inferior right portion of the heart.",
+      "function": "Pumps deoxygenated blood through the pulmonary semilunar valve into the pulmonary trunk toward the lungs.",
+      "shortExplanation": "Lower right chamber that ejects blood along the lower-pressure pulmonary circuit to the lungs.",
+      "reference": "OpenStax A&P 2e, Sec. 19.1; TA2 ID 4038",
+      "objectNames": [
+        "Right ventricle"
+      ]
+    },
+    {
+      "id": "HRT_LEFT_VENTRICLE",
+      "ta2Id": "4062",
+      "anatomicalName": "Left ventricle",
+      "latinName": "Ventriculus sinister",
+      "commonName": "Left lower pumping chamber",
+      "category": "Left Heart",
+      "colorHex": "#B32B30",
+      "location": "Inferior left side forming the apex of the heart.",
+      "function": "Pumps oxygenated blood through the aortic valve into the systemic aorta; has the thickest myocardium.",
+      "shortExplanation": "The strongest, thickest-walled chamber of the heart driving oxygenated blood throughout the entire body.",
+      "reference": "OpenStax A&P 2e, Sec. 19.1; TA2 ID 4062",
+      "objectNames": [
+        "Left ventricle"
+      ]
+    },
+    {
+      "id": "HRT_PULMONARY_TRUNK",
+      "ta2Id": "4075",
+      "anatomicalName": "Pulmonary trunk",
+      "latinName": "Truncus pulmonalis",
+      "commonName": "Main pulmonary artery stem",
+      "category": "Great Vessels",
+      "colorHex": "#5670AD",
+      "location": "Arises superiorly from the right ventricle.",
+      "function": "Carries deoxygenated blood from the right ventricle before bifurcating into left and right pulmonary arteries.",
+      "shortExplanation": "Large outflow vessel conveying oxygen-poor blood away from the right ventricle toward the lungs.",
+      "reference": "OpenStax A&P 2e, Sec. 19.1; TA2 ID 4075",
+      "objectNames": [
+        "Pulmonary trunk"
+      ]
+    },
+    {
+      "id": "HRT_TRICUSPID_VALVE",
+      "ta2Id": "4031",
+      "anatomicalName": "Right AV (tricuspid) valve",
+      "latinName": "Valva atrioventricularis dextra",
+      "commonName": "Tricuspid valve (partial extract)",
+      "category": "Valves",
+      "colorHex": "#E2CFBA",
+      "location": "Between the right atrium and right ventricle.",
+      "function": "Prevents backflow of blood into the right atrium during right ventricular contraction.",
+      "shortExplanation": "One-way valve guarding the right AV opening (note: anterior leaflet omitted in source extract).",
+      "reference": "OpenStax A&P 2e, Sec. 19.1; TA2 ID 4031",
+      "objectNames": [
+        "Inferior leaflet of right atrioventricular valve",
+        "Septal leaflet of right atrioventricular valve"
+      ]
+    },
+    {
+      "id": "HRT_MITRAL_VALVE",
+      "ta2Id": "4059",
+      "anatomicalName": "Left AV (mitral) valve",
+      "latinName": "Valva atrioventricularis sinistra",
+      "commonName": "Mitral valve (partial extract)",
+      "category": "Valves",
+      "colorHex": "#E2CFBA",
+      "location": "Between the left atrium and left ventricle.",
+      "function": "Prevents backflow of oxygenated blood into the left atrium during left ventricular systole.",
+      "shortExplanation": "High-pressure one-way valve separating the left atrium and left ventricle (posterior leaflet present in extract).",
+      "reference": "OpenStax A&P 2e, Sec. 19.1; TA2 ID 4059",
+      "objectNames": [
+        "Posterior leaflet of left atrioventricular valve"
+      ]
+    },
+    {
+      "id": "HRT_PULMONARY_VALVE",
+      "ta2Id": "4049",
+      "anatomicalName": "Pulmonary valve",
+      "latinName": "Valva trunci pulmonalis",
+      "commonName": "Pulmonary semilunar valve",
+      "category": "Valves",
+      "colorHex": "#E5D3BE",
+      "location": "At the exit of the right ventricle into the pulmonary trunk.",
+      "function": "Prevents blood from flowing back into the right ventricle during ventricular relaxation.",
+      "shortExplanation": "Three-cusp semilunar valve regulating blood exit into the pulmonary trunk.",
+      "reference": "OpenStax A&P 2e, Sec. 19.1; TA2 ID 4049",
+      "objectNames": [
+        "Anterior semilunar leaflet of pulmonary valve",
+        "Left semilunar leaflet of pulmonary valve",
+        "Right semilunar leaflet of pulmonary valve"
+      ]
+    },
+    {
+      "id": "HRT_AORTIC_VALVE",
+      "ta2Id": "4071",
+      "anatomicalName": "Aortic valve",
+      "latinName": "Valva aortae",
+      "commonName": "Aortic semilunar valve",
+      "category": "Valves",
+      "colorHex": "#E5D3BE",
+      "location": "At the outflow tract of the left ventricle.",
+      "function": "Ensures unidirectional flow into the aorta and prevents regurgitation into the left ventricle.",
+      "shortExplanation": "Three-leaflet semilunar valve (left/right coronary and non-coronary cusps) at the left ventricular exit.",
+      "reference": "OpenStax A&P 2e, Sec. 19.1; TA2 ID 4071",
+      "objectNames": [
+        "Left coronary leaflet",
+        "Non-coronary leaflet",
+        "Right coronary leaflet"
+      ]
+    },
+    {
+      "id": "HRT_PAPILLARY_LEFT",
+      "ta2Id": "4068",
+      "anatomicalName": "Left ventricular papillary muscle",
+      "latinName": "Musculus papillaris ventriculi sinistri",
+      "commonName": "Valve anchor muscle (left)",
+      "category": "Cardiac Muscle",
+      "colorHex": "#872A30",
+      "location": "Projecting from the inner wall of the left ventricle.",
+      "function": "Tenses chordae tendineae during contraction to prevent mitral valve leaflets from prolapsing.",
+      "shortExplanation": "Specialized muscular pillar anchoring the left AV valve leaflets during systole.",
+      "reference": "OpenStax A&P 2e, Sec. 19.1",
+      "objectNames": [
+        "Inferior papillary muscle of left ventricle"
+      ]
+    },
+    {
+      "id": "HRT_PAPILLARY_RIGHT",
+      "ta2Id": "4045",
+      "anatomicalName": "Right ventricular papillary muscles",
+      "latinName": "Musculi papillares ventriculi dextri",
+      "commonName": "Valve anchor muscles (right)",
+      "category": "Cardiac Muscle",
+      "colorHex": "#872A30",
+      "location": "Projecting from the inner walls of the right ventricle.",
+      "function": "Prevents inversion of the tricuspid valve leaflets into the right atrium during contraction.",
+      "shortExplanation": "Anterior, inferior, and septal muscular pillars stabilizing the right AV valve.",
+      "reference": "OpenStax A&P 2e, Sec. 19.1",
+      "objectNames": [
+        "Anterior papillary muscle of right ventricle",
+        "Inferior papillary muscle of right ventricle",
+        "Septal papillary muscle of right ventricle"
+      ]
+    }
+  ]
+}

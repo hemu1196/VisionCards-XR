@@ -1,0 +1,3110 @@
+{
+  "heart_count": 26,
+  "heart_total_tris": 63768,
+  "heart": [
+    {
+      "name": "Inferior leaflet of right atrioventricular valve",
+      "tris": 9852,
+      "cols": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "dim": [
+        0.0366,
+        0.0326,
+        0.0285
+      ]
+    },
+    {
+      "name": "Septal leaflet of right atrioventricular valve",
+      "tris": 9040,
+      "cols": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "dim": [
+        0.0372,
+        0.025,
+        0.0241
+      ]
+    },
+    {
+      "name": "Posterior leaflet of left atrioventricular valve",
+      "tris": 7640,
+      "cols": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "dim": [
+        0.051,
+        0.0392,
+        0.0332
+      ]
+    },
+    {
+      "name": "Right atrium",
+      "tris": 5641,
+      "cols": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "dim": [
+        0.045,
+        0.0997,
+        0.0745
+      ]
+    },
+    {
+      "name": "Right ventricle",
+      "tris": 5533,
+      "cols": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "dim": [
+        0.083,
+        0.0928,
+        0.0671
+      ]
+    },
+    {
+      "name": "Left ventricle",
+      "tris": 5532,
+      "cols": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "dim": [
+        0.08,
+        0.0901,
+        0.0876
+      ]
+    },
+    {
+      "name": "Left atrium",
+      "tris": 5105,
+      "cols": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "dim": [
+        0.0894,
+        0.0752,
+        0.0863
+      ]
+    },
+    {
+      "name": "Right semilunar leaflet of pulmonary valve",
+      "tris": 2735,
+      "cols": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "dim": [
+        0.0195,
+        0.0249,
+        0.0178
+      ]
+    },
+    {
+      "name": "Anterior semilunar leaflet of pulmonary valve",
+      "tris": 2546,
+      "cols": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "dim": [
+        0.0185,
+        0.0208,
+        0.0172
+      ]
+    },
+    {
+      "name": "Left semilunar leaflet of pulmonary valve",
+      "tris": 1992,
+      "cols": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "dim": [
+        0.0178,
+        0.0152,
+        0.0171
+      ]
+    },
+    {
+      "name": "Inferior papillary muscle of left ventricle",
+      "tris": 1560,
+      "cols": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "dim": [
+        0.0295,
+        0.0437,
+        0.0311
+      ]
+    },
+    {
+      "name": "Anterior papillary muscle of right ventricle",
+      "tris": 1544,
+      "cols": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "dim": [
+        0.0364,
+        0.0223,
+        0.0303
+      ]
+    },
+    {
+      "name": "Inferior papillary muscle of right ventricle",
+      "tris": 1090,
+      "cols": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "dim": [
+        0.0306,
+        0.0296,
+        0.0149
+      ]
+    },
+    {
+      "name": "Right coronary leaflet",
+      "tris": 918,
+      "cols": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "dim": [
+        0.0195,
+        0.0139,
+        0.0179
+      ]
+    },
+    {
+      "name": "Left coronary leaflet",
+      "tris": 914,
+      "cols": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "dim": [
+        0.0155,
+        0.0203,
+        0.0142
+      ]
+    },
+    {
+      "name": "Septal papillary muscle of right ventricle",
+      "tris": 844,
+      "cols": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "dim": [
+        0.0201,
+        0.0159,
+        0.0278
+      ]
+    },
+    {
+      "name": "Non-coronary leaflet",
+      "tris": 316,
+      "cols": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "dim": [
+        0.0176,
+        0.0191,
+        0.0171
+      ]
+    },
+    {
+      "name": "Pulmonary trunk",
+      "tris": 230,
+      "cols": [
+        "5: Cardiovascular system",
+        "Pulmonary arteries",
+        "Trunk"
+      ],
+      "dim": [
+        0.0312,
+        0.0378,
+        0.0329
+      ]
+    },
+    {
+      "name": "Lobule of auricle.l",
+      "tris": 219,
+      "cols": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Head"
+      ],
+      "dim": [
+        0.0235,
+        0.0211,
+        0.0161
+      ]
+    },
+    {
+      "name": "Lobule of auricle.r",
+      "tris": 219,
+      "cols": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Head"
+      ],
+      "dim": [
+        0.0235,
+        0.0211,
+        0.0161
+      ]
+    },
+    {
+      "name": "Concha of auricle.l",
+      "tris": 64,
+      "cols": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Concha of auricle",
+        "Head"
+      ],
+      "dim": [
+        0.0122,
+        0.0104,
+        0.0159
+      ]
+    },
+    {
+      "name": "Concha of auricle.r",
+      "tris": 64,
+      "cols": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Concha of auricle",
+        "Head"
+      ],
+      "dim": [
+        0.0122,
+        0.0104,
+        0.0159
+      ]
+    },
+    {
+      "name": "Anterior notch of auricle.l",
+      "tris": 49,
+      "cols": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Head"
+      ],
+      "dim": [
+        0.0065,
+        0.0138,
+        0.0143
+      ]
+    },
+    {
+      "name": "Anterior notch of auricle.r",
+      "tris": 49,
+      "cols": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Head"
+      ],
+      "dim": [
+        0.0065,
+        0.0138,
+        0.0143
+      ]
+    },
+    {
+      "name": "Apex of auricle.l",
+      "tris": 36,
+      "cols": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Head"
+      ],
+      "dim": [
+        0.0049,
+        0.0056,
+        0.0038
+      ]
+    },
+    {
+      "name": "Apex of auricle.r",
+      "tris": 36,
+      "cols": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Head"
+      ],
+      "dim": [
+        0.0049,
+        0.0056,
+        0.0038
+      ]
+    }
+  ],
+  "brain_count": 158,
+  "brain_total_tris": 610991,
+  "brain": [
+    {
+      "name": "White matter of telencephalon.l",
+      "tris": 135288,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Head",
+        "Left cerebral hemisphere",
+        "Telencephalon",
+        "White matter of telencephalon"
+      ],
+      "dim": [
+        0.0635,
+        0.1749,
+        0.1095
+      ]
+    },
+    {
+      "name": "White matter of telencephalon.r",
+      "tris": 135288,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Head",
+        "Right cerebal hemisphere",
+        "Telencephalon",
+        "White matter of telencephalon"
+      ],
+      "dim": [
+        0.0635,
+        0.1749,
+        0.1095
+      ]
+    },
+    {
+      "name": "Hippocampal commissure",
+      "tris": 10213,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Commissural fibres of telencephalon",
+        "Head",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0476,
+        0.03,
+        0.0197
+      ]
+    },
+    {
+      "name": "Pons.l",
+      "tris": 10171,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Head",
+        "Pons"
+      ],
+      "dim": [
+        0.0206,
+        0.0334,
+        0.0278
+      ]
+    },
+    {
+      "name": "Pons.r",
+      "tris": 10171,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Head",
+        "Pons"
+      ],
+      "dim": [
+        0.0206,
+        0.0334,
+        0.0278
+      ]
+    },
+    {
+      "name": "Biventral lobule.l",
+      "tris": 8902,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Cerebellum",
+        "Head"
+      ],
+      "dim": [
+        0.0345,
+        0.02,
+        0.0355
+      ]
+    },
+    {
+      "name": "Biventral lobule.r",
+      "tris": 8902,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Cerebellum",
+        "Head"
+      ],
+      "dim": [
+        0.0345,
+        0.02,
+        0.0355
+      ]
+    },
+    {
+      "name": "Superior semilunar lobule.l",
+      "tris": 8688,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Cerebellum",
+        "Head"
+      ],
+      "dim": [
+        0.049,
+        0.0193,
+        0.0585
+      ]
+    },
+    {
+      "name": "Superior semilunar lobule.r",
+      "tris": 8688,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Cerebellum",
+        "Head"
+      ],
+      "dim": [
+        0.049,
+        0.0193,
+        0.0585
+      ]
+    },
+    {
+      "name": "Superior cerebellar peduncle.l",
+      "tris": 8474,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Cerebellum",
+        "Head"
+      ],
+      "dim": [
+        0.0137,
+        0.0213,
+        0.03
+      ]
+    },
+    {
+      "name": "Superior cerebellar peduncle.r",
+      "tris": 8474,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Cerebellum",
+        "Head"
+      ],
+      "dim": [
+        0.0137,
+        0.0213,
+        0.03
+      ]
+    },
+    {
+      "name": "Inferior semilunar lobule.l",
+      "tris": 7787,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Cerebellum",
+        "Head"
+      ],
+      "dim": [
+        0.0475,
+        0.0285,
+        0.0582
+      ]
+    },
+    {
+      "name": "Inferior semilunar lobule.r",
+      "tris": 7787,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Cerebellum",
+        "Head"
+      ],
+      "dim": [
+        0.0475,
+        0.0285,
+        0.0582
+      ]
+    },
+    {
+      "name": "Gracile lobule.l",
+      "tris": 6961,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Cerebellum",
+        "Head"
+      ],
+      "dim": [
+        0.0348,
+        0.0194,
+        0.0366
+      ]
+    },
+    {
+      "name": "Gracile lobule.r",
+      "tris": 6961,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Cerebellum",
+        "Head"
+      ],
+      "dim": [
+        0.0348,
+        0.0194,
+        0.0366
+      ]
+    },
+    {
+      "name": "Anterior quadrangular lobule.l",
+      "tris": 6520,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Cerebellum",
+        "Head"
+      ],
+      "dim": [
+        0.0305,
+        0.0251,
+        0.0348
+      ]
+    },
+    {
+      "name": "Anterior quadrangular lobule.r",
+      "tris": 6520,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Cerebellum",
+        "Head"
+      ],
+      "dim": [
+        0.0305,
+        0.0251,
+        0.0348
+      ]
+    },
+    {
+      "name": "Midbrain.l",
+      "tris": 6092,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Head",
+        "Midbrain"
+      ],
+      "dim": [
+        0.0143,
+        0.0285,
+        0.0165
+      ]
+    },
+    {
+      "name": "Midbrain.r",
+      "tris": 6092,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Head",
+        "Midbrain"
+      ],
+      "dim": [
+        0.0143,
+        0.0285,
+        0.0165
+      ]
+    },
+    {
+      "name": "Medulla oblongata.l",
+      "tris": 6080,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Head",
+        "Medulla oblongata"
+      ],
+      "dim": [
+        0.013,
+        0.0322,
+        0.0401
+      ]
+    },
+    {
+      "name": "Medulla oblongata.r",
+      "tris": 6080,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Head"
+      ],
+      "dim": [
+        0.013,
+        0.0322,
+        0.0401
+      ]
+    },
+    {
+      "name": "Fourth ventricle",
+      "tris": 5798,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Fourth ventricle",
+        "Head"
+      ],
+      "dim": [
+        0.0274,
+        0.0227,
+        0.0366
+      ]
+    },
+    {
+      "name": "Globus pallidus.l",
+      "tris": 5276,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Globus pallidus",
+        "Head",
+        "Left cerebral hemisphere",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0162,
+        0.0284,
+        0.0168
+      ]
+    },
+    {
+      "name": "Globus pallidus.r",
+      "tris": 5276,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Globus pallidus",
+        "Head",
+        "Right cerebal hemisphere",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0162,
+        0.0284,
+        0.0168
+      ]
+    },
+    {
+      "name": "Base of peduncle.l",
+      "tris": 5046,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebellum",
+        "Head",
+        "Superior cerebellar peduncle"
+      ],
+      "dim": [
+        0.0188,
+        0.0223,
+        0.0163
+      ]
+    },
+    {
+      "name": "Base of peduncle.r",
+      "tris": 5046,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebellum",
+        "Head",
+        "Superior cerebellar peduncle"
+      ],
+      "dim": [
+        0.0188,
+        0.0223,
+        0.0163
+      ]
+    },
+    {
+      "name": "Third ventricle",
+      "tris": 4315,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Diencephalon",
+        "Head",
+        "Third ventricle"
+      ],
+      "dim": [
+        0.0076,
+        0.0389,
+        0.0224
+      ]
+    },
+    {
+      "name": "Hypothalamus",
+      "tris": 4258,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Diencephalon",
+        "Head",
+        "Hypothalamus"
+      ],
+      "dim": [
+        0.0196,
+        0.024,
+        0.4758
+      ]
+    },
+    {
+      "name": "Corpus callosum",
+      "tris": 3996,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Corpus callosum",
+        "Head",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.05,
+        0.0888,
+        0.0377
+      ]
+    },
+    {
+      "name": "Superior frontal gyrus.l",
+      "tris": 3735,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Frontal lobe",
+        "Head",
+        "Left cerebral hemisphere",
+        "Neo-cortex",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0281,
+        0.1146,
+        0.0711
+      ]
+    },
+    {
+      "name": "Superior frontal gyrus.r",
+      "tris": 3735,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Frontal lobe",
+        "Head",
+        "Neo-cortex",
+        "Right cerebal hemisphere",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0281,
+        0.1146,
+        0.0711
+      ]
+    },
+    {
+      "name": "Flocculus.l",
+      "tris": 3660,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Cerebellum",
+        "Head"
+      ],
+      "dim": [
+        0.0184,
+        0.0075,
+        0.0177
+      ]
+    },
+    {
+      "name": "Flocculus.r",
+      "tris": 3660,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Cerebellum",
+        "Head"
+      ],
+      "dim": [
+        0.0184,
+        0.0075,
+        0.0177
+      ]
+    },
+    {
+      "name": "Tonsil of cerebellum.l",
+      "tris": 3638,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Cerebellum",
+        "Head"
+      ],
+      "dim": [
+        0.0218,
+        0.0205,
+        0.0224
+      ]
+    },
+    {
+      "name": "Tonsil of cerebellum.r",
+      "tris": 3638,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Cerebellum",
+        "Head"
+      ],
+      "dim": [
+        0.0218,
+        0.0205,
+        0.0224
+      ]
+    },
+    {
+      "name": "Posterior quadrangular lobule.l",
+      "tris": 3618,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Cerebellum",
+        "Head"
+      ],
+      "dim": [
+        0.0423,
+        0.0233,
+        0.0451
+      ]
+    },
+    {
+      "name": "Posterior quadrangular lobule.r",
+      "tris": 3618,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Cerebellum",
+        "Head"
+      ],
+      "dim": [
+        0.0423,
+        0.0233,
+        0.0451
+      ]
+    },
+    {
+      "name": "Wing of central lobule.l",
+      "tris": 3144,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Cerebellum",
+        "Head"
+      ],
+      "dim": [
+        0.0173,
+        0.0129,
+        0.0206
+      ]
+    },
+    {
+      "name": "Wing of central lobule.r",
+      "tris": 3144,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Cerebellum",
+        "Head"
+      ],
+      "dim": [
+        0.0173,
+        0.0129,
+        0.0206
+      ]
+    },
+    {
+      "name": "Lateral ventricle.l",
+      "tris": 2898,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Head",
+        "Lateral ventricle",
+        "Left cerebral hemisphere",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0374,
+        0.1059,
+        0.0472
+      ]
+    },
+    {
+      "name": "Lateral ventricle.r",
+      "tris": 2898,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Head",
+        "Lateral ventricle",
+        "Right cerebal hemisphere",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0374,
+        0.1059,
+        0.0472
+      ]
+    },
+    {
+      "name": "Caudate nucleus.l",
+      "tris": 2570,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Caudate nucleus",
+        "Central nervous system",
+        "Cerebrum",
+        "Head",
+        "Left cerebral hemisphere",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0309,
+        0.0617,
+        0.036
+      ]
+    },
+    {
+      "name": "Caudate nucleus.r",
+      "tris": 2570,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Caudate nucleus",
+        "Central nervous system",
+        "Cerebrum",
+        "Head",
+        "Right cerebal hemisphere",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0309,
+        0.0617,
+        0.036
+      ]
+    },
+    {
+      "name": "Septum pellucidum",
+      "tris": 2388,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Head",
+        "Septum pellucidum",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0204,
+        0.0607,
+        0.0222
+      ]
+    },
+    {
+      "name": "Culmen",
+      "tris": 2378,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Cerebellum",
+        "Head"
+      ],
+      "dim": [
+        0.0104,
+        0.0239,
+        0.0193
+      ]
+    },
+    {
+      "name": "Peduncle of flocculus.l",
+      "tris": 2368,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Cerebellum",
+        "Head"
+      ],
+      "dim": [
+        0.0333,
+        0.0087,
+        0.0237
+      ]
+    },
+    {
+      "name": "Peduncle of flocculus.r",
+      "tris": 2368,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Cerebellum",
+        "Head"
+      ],
+      "dim": [
+        0.0333,
+        0.0087,
+        0.0237
+      ]
+    },
+    {
+      "name": "Middle frontal gyrus.l",
+      "tris": 2277,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Frontal lobe",
+        "Head",
+        "Left cerebral hemisphere",
+        "Neo-cortex",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0393,
+        0.091,
+        0.0615
+      ]
+    },
+    {
+      "name": "Middle frontal gyrus.r",
+      "tris": 2277,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Frontal lobe",
+        "Head",
+        "Neo-cortex",
+        "Right cerebal hemisphere",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0393,
+        0.091,
+        0.0615
+      ]
+    },
+    {
+      "name": "Uvula of vermis",
+      "tris": 2176,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Cerebellum",
+        "Head"
+      ],
+      "dim": [
+        0.0128,
+        0.0163,
+        0.0158
+      ]
+    },
+    {
+      "name": "Fornix.l",
+      "tris": 2158,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Fornix",
+        "Head",
+        "Left cerebral hemisphere",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0305,
+        0.0432,
+        0.031
+      ]
+    },
+    {
+      "name": "Fornix.r",
+      "tris": 2158,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Fornix",
+        "Head",
+        "Right cerebal hemisphere",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0305,
+        0.0432,
+        0.031
+      ]
+    },
+    {
+      "name": "Lentiform nucleus.l",
+      "tris": 2144,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Head",
+        "Internal capsule",
+        "Left cerebral hemisphere",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0222,
+        0.0523,
+        0.0321
+      ]
+    },
+    {
+      "name": "Lentiform nucleus.r",
+      "tris": 2144,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Head",
+        "Internal capsule",
+        "Right cerebal hemisphere",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0222,
+        0.0523,
+        0.0321
+      ]
+    },
+    {
+      "name": "Declive",
+      "tris": 2125,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Cerebellum",
+        "Head"
+      ],
+      "dim": [
+        0.0121,
+        0.0176,
+        0.0191
+      ]
+    },
+    {
+      "name": "Lingual gyrus.l",
+      "tris": 1658,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Head",
+        "Left cerebral hemisphere",
+        "Neo-cortex",
+        "Occipital lobe",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0338,
+        0.0609,
+        0.0314
+      ]
+    },
+    {
+      "name": "Lingual gyrus.r",
+      "tris": 1658,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Head",
+        "Neo-cortex",
+        "Occipital lobe",
+        "Right cerebal hemisphere",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0338,
+        0.0609,
+        0.0314
+      ]
+    },
+    {
+      "name": "Precentral gyrus.l",
+      "tris": 1532,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Frontal lobe",
+        "Head",
+        "Left cerebral hemisphere",
+        "Neo-cortex",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0486,
+        0.0556,
+        0.0613
+      ]
+    },
+    {
+      "name": "Precentral gyrus.r",
+      "tris": 1532,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Frontal lobe",
+        "Head",
+        "Neo-cortex",
+        "Right cerebal hemisphere",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0486,
+        0.0556,
+        0.0613
+      ]
+    },
+    {
+      "name": "Orbital gyri.l",
+      "tris": 1512,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Frontal lobe",
+        "Head",
+        "Left cerebral hemisphere",
+        "Neo-cortex",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0487,
+        0.0614,
+        0.0272
+      ]
+    },
+    {
+      "name": "Orbital gyri.r",
+      "tris": 1512,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Frontal lobe",
+        "Head",
+        "Neo-cortex",
+        "Right cerebal hemisphere",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0487,
+        0.0614,
+        0.0272
+      ]
+    },
+    {
+      "name": "Angular gyrus.l",
+      "tris": 1511,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Head",
+        "Inferior parietal lobe",
+        "Left cerebral hemisphere",
+        "Neo-cortex",
+        "Parietal lobe",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0432,
+        0.0518,
+        0.0473
+      ]
+    },
+    {
+      "name": "Angular gyrus.r",
+      "tris": 1511,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Head",
+        "Inferior parietal lobe",
+        "Neo-cortex",
+        "Parietal lobe",
+        "Right cerebal hemisphere",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0432,
+        0.0518,
+        0.0473
+      ]
+    },
+    {
+      "name": "Inferior temporal gyrus.l",
+      "tris": 1498,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Head",
+        "Left cerebral hemisphere",
+        "Neo-cortex",
+        "Telencephalon",
+        "Temporal lobe"
+      ],
+      "dim": [
+        0.0256,
+        0.0897,
+        0.0441
+      ]
+    },
+    {
+      "name": "Inferior temporal gyrus.r",
+      "tris": 1498,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Head",
+        "Neo-cortex",
+        "Right cerebal hemisphere",
+        "Telencephalon",
+        "Temporal lobe"
+      ],
+      "dim": [
+        0.0256,
+        0.0897,
+        0.0441
+      ]
+    },
+    {
+      "name": "Middle temporal gyrus.l",
+      "tris": 1312,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Head",
+        "Left cerebral hemisphere",
+        "Neo-cortex",
+        "Telencephalon",
+        "Temporal lobe"
+      ],
+      "dim": [
+        0.0281,
+        0.1004,
+        0.0453
+      ]
+    },
+    {
+      "name": "Middle temporal gyrus.r",
+      "tris": 1312,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Head",
+        "Neo-cortex",
+        "Right cerebal hemisphere",
+        "Telencephalon",
+        "Temporal lobe"
+      ],
+      "dim": [
+        0.0281,
+        0.1004,
+        0.0453
+      ]
+    },
+    {
+      "name": "Precuneus.l",
+      "tris": 1300,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Head",
+        "Left cerebral hemisphere",
+        "Neo-cortex",
+        "Parietal lobe",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0165,
+        0.0539,
+        0.0678
+      ]
+    },
+    {
+      "name": "Precuneus.r",
+      "tris": 1300,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Head",
+        "Neo-cortex",
+        "Parietal lobe",
+        "Right cerebal hemisphere",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0165,
+        0.0539,
+        0.0678
+      ]
+    },
+    {
+      "name": "Superior parietal lobule.l",
+      "tris": 1199,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Head",
+        "Left cerebral hemisphere",
+        "Neo-cortex",
+        "Parietal lobe",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0363,
+        0.0449,
+        0.0418
+      ]
+    },
+    {
+      "name": "Superior parietal lobule.r",
+      "tris": 1199,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Head",
+        "Neo-cortex",
+        "Parietal lobe",
+        "Right cerebal hemisphere",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0363,
+        0.0449,
+        0.0418
+      ]
+    },
+    {
+      "name": "Pyramis of vermis",
+      "tris": 1182,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Cerebellum",
+        "Head"
+      ],
+      "dim": [
+        0.0126,
+        0.0166,
+        0.0157
+      ]
+    },
+    {
+      "name": "Tuber of vermis",
+      "tris": 1178,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Cerebellum",
+        "Head"
+      ],
+      "dim": [
+        0.0151,
+        0.0126,
+        0.019
+      ]
+    },
+    {
+      "name": "Postcentral gyrus.l",
+      "tris": 1153,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Head",
+        "Left cerebral hemisphere",
+        "Neo-cortex",
+        "Parietal lobe",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0528,
+        0.0515,
+        0.0558
+      ]
+    },
+    {
+      "name": "Postcentral gyrus.r",
+      "tris": 1153,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Head",
+        "Neo-cortex",
+        "Parietal lobe",
+        "Right cerebal hemisphere",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0528,
+        0.0515,
+        0.0558
+      ]
+    },
+    {
+      "name": "Putamen.l",
+      "tris": 1150,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Dorsal striatum",
+        "Head",
+        "Left cerebral hemisphere",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0177,
+        0.0416,
+        0.0252
+      ]
+    },
+    {
+      "name": "Putamen.r",
+      "tris": 1150,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Dorsal striatum",
+        "Head",
+        "Right cerebal hemisphere",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0177,
+        0.0416,
+        0.0252
+      ]
+    },
+    {
+      "name": "Superior temporal gyrus (Lateral part).l",
+      "tris": 1072,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Head",
+        "Left cerebral hemisphere",
+        "Neo-cortex",
+        "Superior temporal gyrus",
+        "Telencephalon",
+        "Temporal lobe"
+      ],
+      "dim": [
+        0.0254,
+        0.0823,
+        0.0429
+      ]
+    },
+    {
+      "name": "Superior temporal gyrus (Lateral part).r",
+      "tris": 1072,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Head",
+        "Neo-cortex",
+        "Right cerebal hemisphere",
+        "Superior temporal gyrus",
+        "Telencephalon",
+        "Temporal lobe"
+      ],
+      "dim": [
+        0.0254,
+        0.0823,
+        0.0429
+      ]
+    },
+    {
+      "name": "Lingula of cerebellum",
+      "tris": 1028,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Cerebellum",
+        "Head"
+      ],
+      "dim": [
+        0.0102,
+        0.0108,
+        0.0161
+      ]
+    },
+    {
+      "name": "Hippocampus.l",
+      "tris": 1020,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Head",
+        "Hippocampus",
+        "Left cerebral hemisphere",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0194,
+        0.0416,
+        0.0213
+      ]
+    },
+    {
+      "name": "Hippocampus.r",
+      "tris": 1020,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Head",
+        "Hippocampus",
+        "Right cerebal hemisphere",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0194,
+        0.0416,
+        0.0213
+      ]
+    },
+    {
+      "name": "Nodule of vermis",
+      "tris": 1012,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Cerebellum",
+        "Head"
+      ],
+      "dim": [
+        0.0105,
+        0.0118,
+        0.0085
+      ]
+    },
+    {
+      "name": "Central lobule",
+      "tris": 1006,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Cerebellum",
+        "Head"
+      ],
+      "dim": [
+        0.0077,
+        0.0158,
+        0.0171
+      ]
+    },
+    {
+      "name": "Olive.l",
+      "tris": 960,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Head",
+        "Medulla oblongata"
+      ],
+      "dim": [
+        0.0077,
+        0.0103,
+        0.0139
+      ]
+    },
+    {
+      "name": "Olive.r",
+      "tris": 960,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Head",
+        "Medulla oblongata"
+      ],
+      "dim": [
+        0.0077,
+        0.0103,
+        0.0139
+      ]
+    },
+    {
+      "name": "Pyramid of medulla oblongata.l",
+      "tris": 960,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Head",
+        "Medulla oblongata"
+      ],
+      "dim": [
+        0.0067,
+        0.007,
+        0.0155
+      ]
+    },
+    {
+      "name": "Pyramid of medulla oblongata.r",
+      "tris": 960,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Head",
+        "Medulla oblongata"
+      ],
+      "dim": [
+        0.0067,
+        0.007,
+        0.0155
+      ]
+    },
+    {
+      "name": "Cuneus.l",
+      "tris": 946,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Head",
+        "Left cerebral hemisphere",
+        "Neo-cortex",
+        "Occipital lobe",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0195,
+        0.0494,
+        0.0321
+      ]
+    },
+    {
+      "name": "Cuneus.r",
+      "tris": 946,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Head",
+        "Neo-cortex",
+        "Occipital lobe",
+        "Right cerebal hemisphere",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0195,
+        0.0494,
+        0.0321
+      ]
+    },
+    {
+      "name": "Optic chiasm.l",
+      "tris": 890,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Diencephalon",
+        "Head"
+      ],
+      "dim": [
+        0.0071,
+        0.01,
+        0.0079
+      ]
+    },
+    {
+      "name": "Optic chiasm.r",
+      "tris": 890,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Diencephalon",
+        "Head"
+      ],
+      "dim": [
+        0.0071,
+        0.01,
+        0.0079
+      ]
+    },
+    {
+      "name": "Lateral occipitotemporal gyrus.l",
+      "tris": 866,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Head",
+        "Left cerebral hemisphere",
+        "Neo-cortex",
+        "Occipitotemporal gyri",
+        "Telencephalon",
+        "Temporal lobe"
+      ],
+      "dim": [
+        0.0258,
+        0.0623,
+        0.022
+      ]
+    },
+    {
+      "name": "Lateral occipitotemporal gyrus.r",
+      "tris": 866,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Head",
+        "Neo-cortex",
+        "Occipitotemporal gyri",
+        "Right cerebal hemisphere",
+        "Telencephalon",
+        "Temporal lobe"
+      ],
+      "dim": [
+        0.0258,
+        0.0623,
+        0.022
+      ]
+    },
+    {
+      "name": "Medial occipitotemporal gyrus (Parahippocampal*).l",
+      "tris": 858,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Head",
+        "Left cerebral hemisphere",
+        "Neo-cortex",
+        "Occipitotemporal gyri",
+        "Telencephalon",
+        "Temporal lobe"
+      ],
+      "dim": [
+        0.0315,
+        0.0588,
+        0.0397
+      ]
+    },
+    {
+      "name": "Medial occipitotemporal gyrus (Parahippocampal*).r",
+      "tris": 858,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Head",
+        "Neo-cortex",
+        "Occipitotemporal gyri",
+        "Right cerebal hemisphere",
+        "Telencephalon",
+        "Temporal lobe"
+      ],
+      "dim": [
+        0.0315,
+        0.0588,
+        0.0397
+      ]
+    },
+    {
+      "name": "Lateral occipital gyrus (Middle occipital gyrus*).l",
+      "tris": 854,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Head",
+        "Left cerebral hemisphere",
+        "Neo-cortex",
+        "Occipital lobe",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.03,
+        0.0277,
+        0.045
+      ]
+    },
+    {
+      "name": "Lateral occipital gyrus (Middle occipital gyrus*).r",
+      "tris": 854,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Head",
+        "Neo-cortex",
+        "Occipital lobe",
+        "Right cerebal hemisphere",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.03,
+        0.0277,
+        0.045
+      ]
+    },
+    {
+      "name": "Stria medullaris thalami.l",
+      "tris": 842,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Diencephalon",
+        "Head",
+        "White matter of diencephalon"
+      ],
+      "dim": [
+        0.0037,
+        0.0357,
+        0.0151
+      ]
+    },
+    {
+      "name": "Stria medullaris thalami.r",
+      "tris": 842,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Diencephalon",
+        "Head",
+        "White matter of diencephalon"
+      ],
+      "dim": [
+        0.0037,
+        0.0357,
+        0.0151
+      ]
+    },
+    {
+      "name": "Posterior commissure",
+      "tris": 824,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Diencephalon",
+        "Head",
+        "White matter of diencephalon"
+      ],
+      "dim": [
+        0.0151,
+        0.0049,
+        0.0027
+      ]
+    },
+    {
+      "name": "Folium of vermis",
+      "tris": 812,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Cerebellum",
+        "Head"
+      ],
+      "dim": [
+        0.0133,
+        0.0061,
+        0.0172
+      ]
+    },
+    {
+      "name": "Anterior commissure",
+      "tris": 808,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Anterior commissure",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Head",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0238,
+        0.0045,
+        0.0025
+      ]
+    },
+    {
+      "name": "Orbital sulci (H-shaped orbital sulci*).l",
+      "tris": 762,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Frontal lobe",
+        "Head",
+        "Left cerebral hemisphere",
+        "Neo-cortex",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0285,
+        0.0415,
+        0.0192
+      ]
+    },
+    {
+      "name": "Orbital sulci (H-shaped orbital sulci*).r",
+      "tris": 762,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Frontal lobe",
+        "Head",
+        "Neo-cortex",
+        "Right cerebal hemisphere",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0285,
+        0.0415,
+        0.0192
+      ]
+    },
+    {
+      "name": "Thalamus.l",
+      "tris": 758,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Diencephalon",
+        "Head",
+        "Thalamus"
+      ],
+      "dim": [
+        0.0227,
+        0.0354,
+        0.0229
+      ]
+    },
+    {
+      "name": "Thalamus.r",
+      "tris": 758,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Diencephalon",
+        "Head",
+        "Thalamus"
+      ],
+      "dim": [
+        0.0227,
+        0.0354,
+        0.0229
+      ]
+    },
+    {
+      "name": "Stria terminalis.l",
+      "tris": 746,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Head",
+        "Left cerebral hemisphere",
+        "Telencephalon",
+        "White matter of telencephalon"
+      ],
+      "dim": [
+        0.0534,
+        0.0423,
+        0.0299
+      ]
+    },
+    {
+      "name": "Stria terminalis.r",
+      "tris": 746,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Head",
+        "Right cerebal hemisphere",
+        "Telencephalon",
+        "White matter of telencephalon"
+      ],
+      "dim": [
+        0.0534,
+        0.0423,
+        0.0299
+      ]
+    },
+    {
+      "name": "Insula (Subcentral gyrus and ant. and post. sulci*).l",
+      "tris": 740,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Head",
+        "Insula",
+        "Left cerebral hemisphere",
+        "Neo-cortex",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0281,
+        0.0376,
+        0.0221
+      ]
+    },
+    {
+      "name": "Insula (Subcentral gyrus and ant. and post. sulci*).r",
+      "tris": 740,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Head",
+        "Insula",
+        "Neo-cortex",
+        "Right cerebal hemisphere",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0281,
+        0.0376,
+        0.0221
+      ]
+    },
+    {
+      "name": "Opercular part of inferior frontal gyrus.l",
+      "tris": 740,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Frontal lobe",
+        "Head",
+        "Inferior frontal gyrus",
+        "Left cerebral hemisphere",
+        "Neo-cortex",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0226,
+        0.0398,
+        0.0393
+      ]
+    },
+    {
+      "name": "Opercular part of inferior frontal gyrus.r",
+      "tris": 740,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Frontal lobe",
+        "Head",
+        "Inferior frontal gyrus",
+        "Neo-cortex",
+        "Right cerebal hemisphere",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0226,
+        0.0398,
+        0.0393
+      ]
+    },
+    {
+      "name": "Adenohypophysis",
+      "tris": 680,
+      "cols": [
+        "8: Visceral systems",
+        "Endocrine glands"
+      ],
+      "dim": [
+        0.0119,
+        0.0081,
+        0.0121
+      ]
+    },
+    {
+      "name": "Superior occipital gyri.l",
+      "tris": 670,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Head",
+        "Left cerebral hemisphere",
+        "Neo-cortex",
+        "Occipital lobe",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0295,
+        0.0238,
+        0.0397
+      ]
+    },
+    {
+      "name": "Superior occipital gyri.r",
+      "tris": 670,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Head",
+        "Neo-cortex",
+        "Occipital lobe",
+        "Right cerebal hemisphere",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0295,
+        0.0238,
+        0.0397
+      ]
+    },
+    {
+      "name": "Pineal gland",
+      "tris": 634,
+      "cols": [
+        "8: Visceral systems",
+        "Endocrine glands"
+      ],
+      "dim": [
+        0.0064,
+        0.0111,
+        0.0074
+      ]
+    },
+    {
+      "name": "Lateral geniculate body.l",
+      "tris": 604,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Diencephalon",
+        "Head"
+      ],
+      "dim": [
+        0.0082,
+        0.0114,
+        0.0062
+      ]
+    },
+    {
+      "name": "Lateral geniculate body.r",
+      "tris": 604,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Diencephalon",
+        "Head"
+      ],
+      "dim": [
+        0.0082,
+        0.0114,
+        0.0062
+      ]
+    },
+    {
+      "name": "Neurohypophysis",
+      "tris": 592,
+      "cols": [
+        "8: Visceral systems",
+        "Endocrine glands"
+      ],
+      "dim": [
+        0.0117,
+        0.0058,
+        0.0121
+      ]
+    },
+    {
+      "name": "Temporal plane.l",
+      "tris": 556,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Head",
+        "Left cerebral hemisphere",
+        "Neo-cortex",
+        "Superior temporal gyrus",
+        "Telencephalon",
+        "Temporal lobe"
+      ],
+      "dim": [
+        0.0206,
+        0.0438,
+        0.0274
+      ]
+    },
+    {
+      "name": "Temporal plane.r",
+      "tris": 556,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Head",
+        "Neo-cortex",
+        "Right cerebal hemisphere",
+        "Superior temporal gyrus",
+        "Telencephalon",
+        "Temporal lobe"
+      ],
+      "dim": [
+        0.0206,
+        0.0438,
+        0.0274
+      ]
+    },
+    {
+      "name": "Septal nuclei",
+      "tris": 548,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Basal forebrain",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Head",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0027,
+        0.0071,
+        0.0115
+      ]
+    },
+    {
+      "name": "Aqueduct of midbrain",
+      "tris": 508,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central mesencephalic structures",
+        "Central nervous system",
+        "Head"
+      ],
+      "dim": [
+        0.0029,
+        0.0063,
+        0.0171
+      ]
+    },
+    {
+      "name": "Straight gyrus (Gyrus rectus).l",
+      "tris": 508,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Frontal lobe",
+        "Head",
+        "Left cerebral hemisphere",
+        "Neo-cortex",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.012,
+        0.0638,
+        0.0248
+      ]
+    },
+    {
+      "name": "Straight gyrus (Gyrus rectus).r",
+      "tris": 508,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Frontal lobe",
+        "Head",
+        "Neo-cortex",
+        "Right cerebal hemisphere",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.012,
+        0.0638,
+        0.0248
+      ]
+    },
+    {
+      "name": "Triangular part of inferior frontal gyrus.l",
+      "tris": 504,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Frontal lobe",
+        "Head",
+        "Inferior frontal gyrus",
+        "Left cerebral hemisphere",
+        "Neo-cortex",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0205,
+        0.0224,
+        0.0353
+      ]
+    },
+    {
+      "name": "Triangular part of inferior frontal gyrus.r",
+      "tris": 504,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Frontal lobe",
+        "Head",
+        "Inferior frontal gyrus",
+        "Neo-cortex",
+        "Right cerebal hemisphere",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0205,
+        0.0224,
+        0.0353
+      ]
+    },
+    {
+      "name": "Lat_Fis-post.l",
+      "tris": 480,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Head",
+        "Interlobular sulci",
+        "Left cerebral hemisphere",
+        "Neo-cortex",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0246,
+        0.0236,
+        0.023
+      ]
+    },
+    {
+      "name": "Lat_Fis-post.r",
+      "tris": 480,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Head",
+        "Interlobular sulci",
+        "Neo-cortex",
+        "Right cerebal hemisphere",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0246,
+        0.0236,
+        0.023
+      ]
+    },
+    {
+      "name": "Inferior colliculus.l",
+      "tris": 464,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Head",
+        "Inferior colliculus"
+      ],
+      "dim": [
+        0.0141,
+        0.0082,
+        0.0141
+      ]
+    },
+    {
+      "name": "Inferior colliculus.r",
+      "tris": 464,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Head",
+        "Inferior colliculus"
+      ],
+      "dim": [
+        0.0141,
+        0.0082,
+        0.0141
+      ]
+    },
+    {
+      "name": "Superior colliculus.l",
+      "tris": 458,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Head",
+        "Superior colliculus"
+      ],
+      "dim": [
+        0.017,
+        0.0065,
+        0.0064
+      ]
+    },
+    {
+      "name": "Superior colliculus.r",
+      "tris": 458,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Head",
+        "Superior colliculus"
+      ],
+      "dim": [
+        0.017,
+        0.0065,
+        0.0064
+      ]
+    },
+    {
+      "name": "Amygdaloid body.l",
+      "tris": 384,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Amygdaloid body",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Head",
+        "Left cerebral hemisphere",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0165,
+        0.0178,
+        0.0124
+      ]
+    },
+    {
+      "name": "Amygdaloid body.r",
+      "tris": 384,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Amygdaloid body",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Head",
+        "Right cerebal hemisphere",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0165,
+        0.0178,
+        0.0124
+      ]
+    },
+    {
+      "name": "Habenula",
+      "tris": 384,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Diencephalon",
+        "Habenula",
+        "Head"
+      ],
+      "dim": [
+        0.0073,
+        0.0049,
+        0.004
+      ]
+    },
+    {
+      "name": "Vestibular nuclei.l",
+      "tris": 376,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Head",
+        "Vestibular nuclei"
+      ],
+      "dim": [
+        0.0069,
+        0.0046,
+        0.0138
+      ]
+    },
+    {
+      "name": "Vestibular nuclei.r",
+      "tris": 376,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Head",
+        "Vestibular nuclei"
+      ],
+      "dim": [
+        0.0069,
+        0.0046,
+        0.0138
+      ]
+    },
+    {
+      "name": "Cingulate gyrus (Posteroventral part*).l",
+      "tris": 298,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Fornicate gyrus",
+        "Head",
+        "Left cerebral hemisphere",
+        "Limbic lobe",
+        "Neo-cortex",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0163,
+        0.0204,
+        0.0258
+      ]
+    },
+    {
+      "name": "Cingulate gyrus (Posteroventral part*).r",
+      "tris": 298,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Fornicate gyrus",
+        "Head",
+        "Limbic lobe",
+        "Neo-cortex",
+        "Right cerebal hemisphere",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0163,
+        0.0204,
+        0.0258
+      ]
+    },
+    {
+      "name": "Transverse temporal gyri.l",
+      "tris": 234,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Head",
+        "Left cerebral hemisphere",
+        "Neo-cortex",
+        "Superior temporal gyrus",
+        "Telencephalon",
+        "Temporal lobe"
+      ],
+      "dim": [
+        0.0213,
+        0.0254,
+        0.0144
+      ]
+    },
+    {
+      "name": "Transverse temporal gyri.r",
+      "tris": 234,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Head",
+        "Neo-cortex",
+        "Right cerebal hemisphere",
+        "Superior temporal gyrus",
+        "Telencephalon",
+        "Temporal lobe"
+      ],
+      "dim": [
+        0.0213,
+        0.0254,
+        0.0144
+      ]
+    },
+    {
+      "name": "Mamillary body.l",
+      "tris": 220,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Diencephalon",
+        "Head"
+      ],
+      "dim": [
+        0.0038,
+        0.0044,
+        0.0049
+      ]
+    },
+    {
+      "name": "Mamillary body.r",
+      "tris": 220,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Diencephalon",
+        "Head"
+      ],
+      "dim": [
+        0.0038,
+        0.0044,
+        0.0049
+      ]
+    },
+    {
+      "name": "Medial geniculate body.l",
+      "tris": 198,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Diencephalon",
+        "Head"
+      ],
+      "dim": [
+        0.0063,
+        0.0069,
+        0.0074
+      ]
+    },
+    {
+      "name": "Medial geniculate body.r",
+      "tris": 198,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Diencephalon",
+        "Head"
+      ],
+      "dim": [
+        0.0063,
+        0.0069,
+        0.0074
+      ]
+    },
+    {
+      "name": "Lat_Fis-ant-Vertical.l",
+      "tris": 194,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Frontal lobe",
+        "Head",
+        "Left cerebral hemisphere",
+        "Neo-cortex",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0153,
+        0.0107,
+        0.0131
+      ]
+    },
+    {
+      "name": "Lat_Fis-ant-Vertical.r",
+      "tris": 194,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Frontal lobe",
+        "Head",
+        "Neo-cortex",
+        "Right cerebal hemisphere",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0153,
+        0.0107,
+        0.0131
+      ]
+    },
+    {
+      "name": "Orbital part of  inferior frontal gyrus.l",
+      "tris": 186,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Frontal lobe",
+        "Head",
+        "Inferior frontal gyrus",
+        "Left cerebral hemisphere",
+        "Neo-cortex",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0173,
+        0.0231,
+        0.0152
+      ]
+    },
+    {
+      "name": "Orbital part of  inferior frontal gyrus.r",
+      "tris": 186,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Frontal lobe",
+        "Head",
+        "Inferior frontal gyrus",
+        "Neo-cortex",
+        "Right cerebal hemisphere",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0173,
+        0.0231,
+        0.0152
+      ]
+    },
+    {
+      "name": "Lat_Fis-ant-Horizont.l",
+      "tris": 174,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Frontal lobe",
+        "Head",
+        "Left cerebral hemisphere",
+        "Neo-cortex",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0177,
+        0.0113,
+        0.0112
+      ]
+    },
+    {
+      "name": "Lat_Fis-ant-Horizont.r",
+      "tris": 174,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Frontal lobe",
+        "Head",
+        "Neo-cortex",
+        "Right cerebal hemisphere",
+        "Telencephalon"
+      ],
+      "dim": [
+        0.0177,
+        0.0113,
+        0.0112
+      ]
+    },
+    {
+      "name": "Red nucleus.l",
+      "tris": 160,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Grey matter of tegmentum of midbrain",
+        "Head"
+      ],
+      "dim": [
+        0.0053,
+        0.0071,
+        0.0132
+      ]
+    },
+    {
+      "name": "Red nucleus.r",
+      "tris": 160,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Grey matter of tegmentum of midbrain",
+        "Head"
+      ],
+      "dim": [
+        0.0053,
+        0.0071,
+        0.0132
+      ]
+    },
+    {
+      "name": "Anterior cochlear nucleus.l",
+      "tris": 48,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Grey matter of medulla oblongata",
+        "Head"
+      ],
+      "dim": [
+        0.002,
+        0.003,
+        0.0025
+      ]
+    },
+    {
+      "name": "Superior salivatory nucleus.l",
+      "tris": 48,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Grey matter of pontine tegmentum",
+        "Head"
+      ],
+      "dim": [
+        0.0014,
+        0.0014,
+        0.002
+      ]
+    },
+    {
+      "name": "Superior salivatory nucleus.r",
+      "tris": 48,
+      "cols": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Grey matter of pontine tegmentum",
+        "Head"
+      ],
+      "dim": [
+        0.0014,
+        0.0014,
+        0.002
+      ]
+    }
+  ]
+}

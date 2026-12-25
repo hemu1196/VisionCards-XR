@@ -66,9 +66,11 @@ We build incrementally, prioritizing a **verified, lightweight graphical prototy
 
 - **Active Project Location:** `D:\AnatoCards-AI-XR\` *(outside OneDrive; original Phase 0 Desktop copy preserved untouched).*
 - **Phase 0 (Completed):** Environment inspection, folder hierarchy, documentation, local Git repository.
-- **Phase 1 (Complete pending final Windows build check):**
-  - Z-Anatomy (`82.72 MB`, CC BY-SA 4.0) + `TA2.csv` downloaded, SHA256-verified, extracted, and inventoried.
-  - Blender `5.3.0` automation (`BlenderAssets/Scripts/prepare_skull.py`) exported `HumanSkull.fbx` (`2.84 MB`, **22 canonical skull bones + 28 permanent teeth = 50 selectable meshes**, `153,300` → `112,824` tris).
-  - Unity `6000.7.1f1` URP project (`UnityProject/`) initialized with modular `_AnatoCards/` scripts, verified TA2/OpenStax JSON metadata, and full `SkullExplorer.unity` scene + interactive HUD.
-  - Automated Unity validation passed **13 / 13 checks** (`Tests/phase1_unity_test_report.json`).
-- **Next Phase:** Phase 2 / Phase 3 — Visual desktop verification, Meta Quest 3 OpenXR + Meta XR SDK setup, Passthrough, and physical A4 Anatomy Card QR workflow.
+- **Phase 1 (Completed — commit `b94131e`):** Unity `6000.7.1f1` URP project, Z-Anatomy download, Blender skull pipeline (`50` meshes), initial `SkullExplorer` prototype, `13/13` tests, Windows backup build preserved at `Builds/Windows_Phase1_Backup/`.
+- **Phase 2 (Completed):**
+  - Fixed Unity `6000.7` **pre-baked triangle collision** warning across all 3 FBX models (`preBakeTriangleCollisionMesh: 1`).
+  - Added **Human Heart** (`18` meshes, `63,032` tris, `2.28 MB` FBX) and **Human Brain** (`144` meshes, `103,029` tris, `2.73 MB` FBX) alongside **Human Skull** (`50` meshes, `112,824` tris, `2.84 MB` FBX) — **100% metadata-mapped (`212/212` meshes, `0` unmapped)**.
+  - Added URP stereo-ready clipping shaders (`AnatomyClippedLit`, `AnatomyClippedTransparent`) + `MaterialPropertyBlock` visualization (**Cross-Section**, **Transparency**, **Natural / Color-Coded + Legend**), **Interactive Measurement** (model-based estimate), **Guided Lessons**, **Structure Comparison**, **Model Library**, and **Offline Rule-Based Assessment**.
+  - Added `IAnatomyCommandSink`, `AnatomyAIActionValidator` allowlist, physical card registry (`ANATO-SKULL-001`, `ANATO-HEART-001`, `ANATO-BRAIN-001`), and OpenCV-verified A4 printable QR cards (`AnatomyCards/PrintableCards/`).
+  - Captured **real RTX 4050 Unity URP screenshots** (`Tests/unity_*.png`) and passed **17 / 17 regression tests** (`Tests/phase2_unity_test_report.json`).
+- **Next Phase:** Phase 3 — Meta Quest 3 OpenXR + Meta XR SDK / Interaction SDK / MRUK integration and on-device profiling (`≥ 72 FPS` target).
