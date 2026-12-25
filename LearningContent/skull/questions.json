@@ -1,0 +1,268 @@
+{
+  "schema_version": "1.0.0-draft",
+  "module_id": "skull",
+  "card_id": "VC-001",
+  "total_questions": 20,
+  "questions": [
+    {
+      "question_id": "VC-001-Q01",
+      "module_id": "skull",
+      "difficulty": "easy",
+      "question_type": "multiple_choice",
+      "question": "How many bones typically make up the adult human skull (excluding middle-ear ossicles)?",
+      "options": ["14", "18", "22", "28"],
+      "correct_answer": "22",
+      "explanation": "The adult skull contains 8 cranial bones and 14 facial bones, totaling 22 bones.",
+      "related_component_id": "skull.cranium",
+      "reference_source": "OpenStax Anatomy & Physiology 2e, 7.2"
+    },
+    {
+      "question_id": "VC-001-Q02",
+      "module_id": "skull",
+      "difficulty": "easy",
+      "question_type": "multiple_choice",
+      "question": "Which bone is the only freely movable bone of the adult human skull?",
+      "options": ["Maxilla", "Mandible", "Frontal bone", "Zygomatic bone"],
+      "correct_answer": "Mandible",
+      "explanation": "The mandible (lower jaw) hinges at the temporomandibular joint (TMJ), allowing chewing and speech.",
+      "related_component_id": "skull.mandible",
+      "reference_source": "OpenStax Anatomy & Physiology 2e, 7.2"
+    },
+    {
+      "question_id": "VC-001-Q03",
+      "module_id": "skull",
+      "difficulty": "easy",
+      "question_type": "multiple_choice",
+      "question": "How many cranial bones directly enclose and protect the brain?",
+      "options": ["6", "8", "12", "14"],
+      "correct_answer": "8",
+      "explanation": "The neurocranium consists of 8 bones: frontal, occipital, sphenoid, ethmoid, two parietal, and two temporal bones.",
+      "related_component_id": "skull.cranium",
+      "reference_source": "OpenStax Anatomy & Physiology 2e, 7.2"
+    },
+    {
+      "question_id": "VC-001-Q04",
+      "module_id": "skull",
+      "difficulty": "medium",
+      "question_type": "multiple_choice",
+      "question": "The coronal suture joins the frontal bone with which pair of bones?",
+      "options": ["Temporal bones", "Parietal bones", "Zygomatic bones", "Nasal bones"],
+      "correct_answer": "Parietal bones",
+      "explanation": "The coronal suture spans the top of the skull transversely between the frontal bone and both parietal bones.",
+      "related_component_id": "skull.coronal-suture",
+      "reference_source": "OpenStax Anatomy & Physiology 2e, 7.2"
+    },
+    {
+      "question_id": "VC-001-Q05",
+      "module_id": "skull",
+      "difficulty": "medium",
+      "question_type": "multiple_choice",
+      "question": "Which opening at the base of the skull allows the spinal cord to exit?",
+      "options": ["Piriform aperture", "Frontal sinus", "Foramen magnum", "External acoustic meatus"],
+      "correct_answer": "Foramen magnum",
+      "explanation": "The foramen magnum is the large opening in the occipital bone connecting the brain to the spinal cord.",
+      "related_component_id": "skull.cranium",
+      "reference_source": "NCBI StatPearls: Anatomy, Skull"
+    },
+    {
+      "question_id": "VC-001-Q06",
+      "module_id": "skull",
+      "difficulty": "hard",
+      "question_type": "multiple_choice",
+      "question": "How many bones contribute walls to form each bony eye socket (orbit)?",
+      "options": ["2", "4", "7", "10"],
+      "correct_answer": "7",
+      "explanation": "Each cone-shaped orbit is formed by seven cranial and facial bones including the frontal, zygomatic, and maxillary bones.",
+      "related_component_id": "skull.orbits",
+      "reference_source": "OpenStax Anatomy & Physiology 2e, 7.2"
+    },
+    {
+      "question_id": "VC-001-Q07",
+      "module_id": "skull",
+      "difficulty": "easy",
+      "question_type": "true_false",
+      "question": "True or False: The adult human skull is a single solid bone.",
+      "options": ["True", "False"],
+      "correct_answer": "False",
+      "explanation": "It consists of 22 individual bones tightly joined by fibrous sutures (except the movable mandible).",
+      "related_component_id": "skull.coronal-suture",
+      "reference_source": "OpenStax Anatomy & Physiology 2e, 7.2"
+    },
+    {
+      "question_id": "VC-001-Q08",
+      "module_id": "skull",
+      "difficulty": "easy",
+      "question_type": "true_false",
+      "question": "True or False: Teeth are classified as part of the skull's bones.",
+      "options": ["True", "False"],
+      "correct_answer": "False",
+      "explanation": "Teeth are mineralized structures anchored inside jaw sockets, not true bones; they cannot self-heal fractures.",
+      "related_component_id": "skull.maxilla",
+      "reference_source": "OpenStax Anatomy & Physiology 2e, 7.2"
+    },
+    {
+      "question_id": "VC-001-Q09",
+      "module_id": "skull",
+      "difficulty": "medium",
+      "question_type": "true_false",
+      "question": "True or False: During chewing, both the maxilla and mandible move equally.",
+      "options": ["True", "False"],
+      "correct_answer": "False",
+      "explanation": "The maxilla is fused to the skull; only the mandible moves at the TMJ.",
+      "related_component_id": "skull.mandible",
+      "reference_source": "OpenStax Anatomy & Physiology 2e, 7.2"
+    },
+    {
+      "question_id": "VC-001-Q10",
+      "module_id": "skull",
+      "difficulty": "medium",
+      "question_type": "true_false",
+      "question": "True or False: Paranasal sinuses make the skull lighter and help resonate the voice.",
+      "options": ["True", "False"],
+      "correct_answer": "True",
+      "explanation": "Air-filled sinuses reduce anterior skull weight and contribute to vocal resonance.",
+      "related_component_id": "skull.frontal-bone",
+      "reference_source": "OpenStax Anatomy & Physiology 2e, 7.2"
+    },
+    {
+      "question_id": "VC-001-Q11",
+      "module_id": "skull",
+      "difficulty": "easy",
+      "question_type": "identify_structure",
+      "question": "Identify the structure: the broad bone forming the forehead and upper rim of the eye sockets.",
+      "options": ["Frontal bone", "Mandible", "Zygomatic bone", "Maxilla"],
+      "correct_answer": "Frontal bone",
+      "explanation": "The frontal bone forms the forehead and protects the frontal lobes of the brain.",
+      "related_component_id": "skull.frontal-bone",
+      "reference_source": "OpenStax Anatomy & Physiology 2e, 7.2"
+    },
+    {
+      "question_id": "VC-001-Q12",
+      "module_id": "skull",
+      "difficulty": "easy",
+      "question_type": "identify_structure",
+      "question": "Identify the structure: the paired facial bone creating the prominent curve of the cheek.",
+      "options": ["Nasal bone", "Zygomatic bone", "Maxilla", "Coronal suture"],
+      "correct_answer": "Zygomatic bone",
+      "explanation": "The zygomatic bone forms the cheekbone and bridges to the temporal bone via the zygomatic arch.",
+      "related_component_id": "skull.zygomatic-bone",
+      "reference_source": "OpenStax Anatomy & Physiology 2e, 7.2"
+    },
+    {
+      "question_id": "VC-001-Q13",
+      "module_id": "skull",
+      "difficulty": "medium",
+      "question_type": "identify_structure",
+      "question": "Identify the structure: the fused upper jaw bone that forms the hard palate and holds upper teeth.",
+      "options": ["Mandible", "Maxilla", "Orbits", "Frontal bone"],
+      "correct_answer": "Maxilla",
+      "explanation": "The maxilla forms the anterior hard palate, floor of the nasal cavity, and sockets for the upper teeth.",
+      "related_component_id": "skull.maxilla",
+      "reference_source": "OpenStax Anatomy & Physiology 2e, 7.2"
+    },
+    {
+      "question_id": "VC-001-Q14",
+      "module_id": "skull",
+      "difficulty": "medium",
+      "question_type": "identify_structure",
+      "question": "Identify the structure: the central facial opening split by the nasal septum that conditions inhaled air.",
+      "options": ["Nasal cavity", "Orbits", "Coronal suture", "Cranium"],
+      "correct_answer": "Nasal cavity",
+      "explanation": "The nasal cavity warms, humidifies, and filters inhaled air and houses olfactory receptors.",
+      "related_component_id": "skull.nasal-cavity",
+      "reference_source": "OpenStax Anatomy & Physiology 2e, 7.2"
+    },
+    {
+      "question_id": "VC-001-Q15",
+      "module_id": "skull",
+      "difficulty": "medium",
+      "question_type": "conceptual",
+      "question": "Why are soft fontanelles beneficial in a newborn's skull?",
+      "options": [
+        "They let the baby chew solid food sooner",
+        "They allow slight bone overlap during birth and rapid brain growth",
+        "They replace the need for cranial bones permanently",
+        "They store extra teeth before eruption"
+      ],
+      "correct_answer": "They allow slight bone overlap during birth and rapid brain growth",
+      "explanation": "Fontanelles provide flexibility during delivery and accommodate rapid early brain expansion.",
+      "related_component_id": "skull.coronal-suture",
+      "reference_source": "NCBI StatPearls: Anatomy, Skull"
+    },
+    {
+      "question_id": "VC-001-Q16",
+      "module_id": "skull",
+      "difficulty": "hard",
+      "question_type": "conceptual",
+      "question": "Why is the zigzag shape of adult cranial sutures structurally stronger than a straight seam?",
+      "options": [
+        "It increases bone marrow production",
+        "It interlocks adjacent bones to resist shearing forces",
+        "It lets the brain expand during adulthood",
+        "It keeps the head hollow for vision"
+      ],
+      "correct_answer": "It interlocks adjacent bones to resist shearing forces",
+      "explanation": "Interlocking jagged edges distribute mechanical stress across a wider contact line, improving impact resistance.",
+      "related_component_id": "skull.coronal-suture",
+      "reference_source": "OpenStax Anatomy & Physiology 2e, 7.2"
+    },
+    {
+      "question_id": "VC-001-Q17",
+      "module_id": "skull",
+      "difficulty": "hard",
+      "question_type": "conceptual",
+      "question": "How do the orbits protect the eyes from a flat object striking the face?",
+      "options": [
+        "The eyeballs are fused directly to the frontal bone",
+        "The surrounding bony rims absorb impact before it reaches the soft eyeball",
+        "The nasal septum blocks all light from entering",
+        "The mandible swings upward to cover the eyes"
+      ],
+      "correct_answer": "The surrounding bony rims absorb impact before it reaches the soft eyeball",
+      "explanation": "Raised orbital rims (frontal and zygomatic margins) take the brunt of blunt impacts, shielding the globe.",
+      "related_component_id": "skull.orbits",
+      "reference_source": "NCBI StatPearls: Anatomy, Skull"
+    },
+    {
+      "question_id": "VC-001-Q18",
+      "module_id": "skull",
+      "difficulty": "easy",
+      "question_type": "application",
+      "question": "A cyclist wears a hard-shell helmet. Which part of the human skull performs the most similar protective function?",
+      "options": ["Mandible", "Cranium", "Nasal cavity", "Maxilla"],
+      "correct_answer": "Cranium",
+      "explanation": "Like a helmet, the domed cranium distributes impact force around the delicate brain.",
+      "related_component_id": "skull.cranium",
+      "reference_source": "OpenStax Anatomy & Physiology 2e, 7.2"
+    },
+    {
+      "question_id": "VC-001-Q19",
+      "module_id": "skull",
+      "difficulty": "medium",
+      "question_type": "application",
+      "question": "A patient feels clicking and pain just in front of their ear when chewing. Which joint is most likely involved?",
+      "options": ["Coronal suture", "Nasal septum", "Temporomandibular joint (TMJ)", "Hard palate"],
+      "correct_answer": "Temporomandibular joint (TMJ)",
+      "explanation": "The TMJ links the movable mandible to the temporal bone right in front of the ear.",
+      "related_component_id": "skull.mandible",
+      "reference_source": "NCBI StatPearls: Anatomy, Skull"
+    },
+    {
+      "question_id": "VC-001-Q20",
+      "module_id": "skull",
+      "difficulty": "medium",
+      "question_type": "application",
+      "question": "Why does your voice sound deeper or 'stuffy' when you have a cold blocking your sinuses?",
+      "options": [
+        "The frontal bone temporarily expands",
+        "Mucus fills the air cavities, changing vocal resonance",
+        "The mandible loses its hinge",
+        "The zygomatic arch stops vibrating the eardrum"
+      ],
+      "correct_answer": "Mucus fills the air cavities, changing vocal resonance",
+      "explanation": "Blocked paranasal sinuses reduce air-filled resonance chambers, altering how your voice sounds.",
+      "related_component_id": "skull.frontal-bone",
+      "reference_source": "OpenStax Anatomy & Physiology 2e, 7.2"
+    }
+  ]
+}

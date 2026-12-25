@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/hemu1196/VisionCards-XR/LearningContent/schema/questions.schema.json",
+  "title": "VisionCards XR Question Bank (Draft Mac Reference)",
+  "type": "object",
+  "required": ["schema_version", "module_id", "card_id", "total_questions", "questions"],
+  "properties": {
+    "schema_version": { "type": "string" },
+    "module_id": {
+      "type": "string",
+      "enum": ["skull", "heart", "earth", "solar-system", "volcano"]
+    },
+    "card_id": {
+      "type": "string",
+      "enum": ["VC-001", "VC-002", "VC-003", "VC-004", "VC-005"]
+    },
+    "total_questions": { "type": "integer", "const": 20 },
+    "questions": {
+      "type": "array",
+      "minItems": 20,
+      "maxItems": 20,
+      "items": {
+        "type": "object",
+        "required": [
+          "question_id",
+          "module_id",
+          "difficulty",
+          "question_type",
+          "question",
+          "options",
+          "correct_answer",
+          "explanation",
+          "related_component_id",
+          "reference_source"
+        ],
+        "properties": {
+          "question_id": { "type": "string", "pattern": "^VC-00[1-5]-Q(0[1-9]|1[0-9]|20)$" },
+          "module_id": {
+            "type": "string",
+            "enum": ["skull", "heart", "earth", "solar-system", "volcano"]
+          },
+          "difficulty": { "type": "string", "enum": ["easy", "medium", "hard"] },
+          "question_type": {
+            "type": "string",
+            "enum": [
+              "multiple_choice",
+              "true_false",
+              "identify_structure",
+              "conceptual",
+              "application"
+            ]
+          },
+          "question": { "type": "string", "minLength": 10 },
+          "options": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 4,
+            "items": { "type": "string" }
+          },
+          "correct_answer": { "type": "string" },
+          "explanation": { "type": "string", "minLength": 15 },
+          "related_component_id": {
+            "type": ["string", "null"],
+            "pattern": "^[a-z0-9-]+\\.[a-z0-9-]+$"
+          },
+          "reference_source": { "type": "string", "minLength": 5 }
+        }
+      }
+    }
+  }
+}

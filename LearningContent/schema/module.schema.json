@@ -1,0 +1,152 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/hemu1196/VisionCards-XR/LearningContent/schema/module.schema.json",
+  "title": "VisionCards XR Educational Module (Draft Mac Reference)",
+  "description": "Structured bilingual (English & Telugu) educational module content using logical component IDs decoupled from Unity object references.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "module_id",
+    "card_id",
+    "title",
+    "title_te",
+    "category",
+    "difficulty_range",
+    "introduction",
+    "learning_objectives",
+    "components",
+    "important_facts",
+    "real_world_examples",
+    "common_misconceptions",
+    "glossary",
+    "references"
+  ],
+  "properties": {
+    "schema_version": { "type": "string" },
+    "module_id": {
+      "type": "string",
+      "enum": ["skull", "heart", "earth", "solar-system", "volcano"]
+    },
+    "card_id": {
+      "type": "string",
+      "enum": ["VC-001", "VC-002", "VC-003", "VC-004", "VC-005"]
+    },
+    "title": { "type": "string", "minLength": 2 },
+    "title_te": { "type": "string", "minLength": 2 },
+    "category": { "type": "string" },
+    "difficulty_range": { "type": "string" },
+    "unity_asset_mapping_status": { "type": "string" },
+    "introduction": {
+      "type": "object",
+      "required": ["en", "te"],
+      "properties": {
+        "en": { "type": "string", "minLength": 30 },
+        "te": { "type": "string", "minLength": 15 }
+      }
+    },
+    "learning_objectives": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "required": ["en", "te"],
+        "properties": {
+          "en": { "type": "string" },
+          "te": { "type": "string" }
+        }
+      }
+    },
+    "components": {
+      "type": "array",
+      "minItems": 5,
+      "items": {
+        "type": "object",
+        "required": ["component_id", "name", "name_te", "description", "function"],
+        "properties": {
+          "component_id": { "type": "string", "pattern": "^[a-z0-9-]+\\.[a-z0-9-]+$" },
+          "name": { "type": "string" },
+          "name_te": { "type": "string" },
+          "description": {
+            "type": "object",
+            "required": ["en", "te"],
+            "properties": {
+              "en": { "type": "string" },
+              "te": { "type": "string" }
+            }
+          },
+          "function": {
+            "type": "object",
+            "required": ["en", "te"],
+            "properties": {
+              "en": { "type": "string" },
+              "te": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "important_facts": {
+      "type": "array",
+      "minItems": 4,
+      "items": {
+        "type": "object",
+        "required": ["en", "te"],
+        "properties": { "en": { "type": "string" }, "te": { "type": "string" } }
+      }
+    },
+    "real_world_examples": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "required": ["title", "en", "te"],
+        "properties": {
+          "title": { "type": "string" },
+          "en": { "type": "string" },
+          "te": { "type": "string" }
+        }
+      }
+    },
+    "common_misconceptions": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "required": ["myth", "correction_en", "correction_te"],
+        "properties": {
+          "myth": { "type": "string" },
+          "correction_en": { "type": "string" },
+          "correction_te": { "type": "string" }
+        }
+      }
+    },
+    "glossary": {
+      "type": "array",
+      "minItems": 5,
+      "items": {
+        "type": "object",
+        "required": ["term", "term_te", "definition_en", "definition_te"],
+        "properties": {
+          "term": { "type": "string" },
+          "term_te": { "type": "string" },
+          "definition_en": { "type": "string" },
+          "definition_te": { "type": "string" }
+        }
+      }
+    },
+    "references": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["title", "publisher", "url", "license_or_access"],
+        "properties": {
+          "title": { "type": "string" },
+          "publisher": { "type": "string" },
+          "url": { "type": "string", "format": "uri" },
+          "license_or_access": { "type": "string" }
+        }
+      }
+    }
+  }
+}

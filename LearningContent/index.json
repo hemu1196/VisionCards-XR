@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0.0-draft",
+  "project": "VisionCards XR",
+  "total_modules": 5,
+  "total_questions": 100,
+  "languages": ["en", "te"],
+  "unity_asset_mapping_status": "logical_ids_only_pending_victus_blender_mapping",
+  "modules": [
+    {
+      "card_id": "VC-001",
+      "module_id": "skull",
+      "title": "Human Skull",
+      "title_te": "మానవ పుర్రె",
+      "category": "Anatomy · Osteology",
+      "module_file": "LearningContent/skull/module.json",
+      "questions_file": "LearningContent/skull/questions.json",
+      "question_count": 20
+    },
+    {
+      "card_id": "VC-002",
+      "module_id": "heart",
+      "title": "Human Heart",
+      "title_te": "మానవ గుండె",
+      "category": "Anatomy · Cardiology",
+      "module_file": "LearningContent/heart/module.json",
+      "questions_file": "LearningContent/heart/questions.json",
+      "question_count": 20
+    },
+    {
+      "card_id": "VC-003",
+      "module_id": "earth",
+      "title": "Earth's Internal Structure",
+      "title_te": "భూమి అంతర్గత నిర్మాణం",
+      "category": "Earth Science · Geophysics",
+      "module_file": "LearningContent/earth/module.json",
+      "questions_file": "LearningContent/earth/questions.json",
+      "question_count": 20
+    },
+    {
+      "card_id": "VC-004",
+      "module_id": "solar-system",
+      "title": "Solar System",
+      "title_te": "సౌర కుటుంబం",
+      "category": "Astronomy · Astrophysics",
+      "module_file": "LearningContent/solar-system/module.json",
+      "questions_file": "LearningContent/solar-system/questions.json",
+      "question_count": 20
+    },
+    {
+      "card_id": "VC-005",
+      "module_id": "volcano",
+      "title": "Volcano",
+      "title_te": "అగ్నిపర్వతం",
+      "category": "Geology · Volcanology",
+      "module_file": "LearningContent/volcano/module.json",
+      "questions_file": "LearningContent/volcano/questions.json",
+      "question_count": 20
+    }
+  ]
+}
