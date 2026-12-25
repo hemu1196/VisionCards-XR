@@ -1,0 +1,9 @@
+{
+    "timestamp": "2026-12-23T17:27:29.6503577Z",
+    "result": "Succeeded",
+    "outputPath": "D:/AnatoCards-AI-XR/Builds/Windows/AnatoCardsAIXR.exe",
+    "totalSizeBytes": 180971310,
+    "totalErrors": 0,
+    "totalWarnings": 1,
+    "buildTimeSeconds": 404.25572869999996
+}

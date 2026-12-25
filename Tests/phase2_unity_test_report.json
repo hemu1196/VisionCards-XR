@@ -1,0 +1,94 @@
+{
+    "timestamp": "2026-12-25T13:17:39.9889228Z",
+    "unityVersion": "6000.7.1f1",
+    "allPassed": true,
+    "passedCount": 17,
+    "totalCount": 17,
+    "checks": [
+        {
+            "name": "SceneOpensAndHasAppController",
+            "passed": true,
+            "detail": "scene=SkullExplorer, app=True"
+        },
+        {
+            "name": "PreBakedMeshCollisionEnabled",
+            "passed": true,
+            "detail": "3/3 FBX models have preBakeTriangleCollisionMesh=1"
+        },
+        {
+            "name": "SkullLoads50Meshes0Unmapped",
+            "passed": true,
+            "detail": "count=50, unmapped=0"
+        },
+        {
+            "name": "SkullCollidersIntact",
+            "passed": true,
+            "detail": "missingColliders=0"
+        },
+        {
+            "name": "ExplodedViewReversible",
+            "passed": true,
+            "detail": "disp=0.1148m, restoreErr=0.0000000m"
+        },
+        {
+            "name": "HideIsolateRestore",
+            "passed": true,
+            "detail": "hide=49, iso=1, restore=50"
+        },
+        {
+            "name": "CrossSectionControls",
+            "passed": true,
+            "detail": "Horizontal set & reset cleanly"
+        },
+        {
+            "name": "TransparencyAndMaterialRestore",
+            "passed": true,
+            "detail": "Activated 0.28 opacity & restored cleanly"
+        },
+        {
+            "name": "ColorCodedVisualizationAndLegend",
+            "passed": true,
+            "detail": "legendCategories=3"
+        },
+        {
+            "name": "GuidedLessonProgression",
+            "passed": true,
+            "detail": "steps=0->1->0->stopped"
+        },
+        {
+            "name": "ModelSwitchingAndCleanup",
+            "passed": true,
+            "detail": "heart=18(unmapped=0), brain=144(unmapped=0), skull=50"
+        },
+        {
+            "name": "StructureIdLookup",
+            "passed": true,
+            "detail": "SKL_MANDIBLE resolved and highlighted"
+        },
+        {
+            "name": "AIActionAllowlistValidation",
+            "passed": true,
+            "detail": "Rejected arbitrary action; allowed SetLabelsVisible"
+        },
+        {
+            "name": "OfflineAssessmentScoring",
+            "passed": true,
+            "detail": "correct=1/2 attempted"
+        },
+        {
+            "name": "CardToModelMapping",
+            "passed": true,
+            "detail": "All 3 card IDs mapped cleanly"
+        },
+        {
+            "name": "InvalidDataHandling",
+            "passed": true,
+            "detail": "Unknown model & corrupt JSON rejected cleanly"
+        },
+        {
+            "name": "ResourceCleanup",
+            "passed": true,
+            "detail": "Active instance destroyed cleanly"
+        }
+    ]
+}

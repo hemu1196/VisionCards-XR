@@ -1,0 +1,1018 @@
+{
+  "blender_version": "5.3.0",
+  "source_file": "D:\\AnatoCards-AI-XR\\BlenderAssets\\OptimizedModels\\HumanSkull_Optimized.blend",
+  "working_blend": "D:/AnatoCards-AI-XR/BlenderAssets/WorkingFiles/HumanSkull.blend",
+  "working_blend_bytes": 62234696,
+  "optimized_blend": "D:/AnatoCards-AI-XR/BlenderAssets/OptimizedModels/HumanSkull_Optimized.blend",
+  "optimized_blend_bytes": 59934756,
+  "export_fbx": "D:/AnatoCards-AI-XR/BlenderAssets/Exports/HumanSkull.fbx",
+  "export_fbx_bytes": 2974204,
+  "object_count": 50,
+  "mesh_count": 50,
+  "material_count": 3,
+  "original_total_tris": 153300,
+  "working_total_tris": 153300,
+  "final_total_tris": 112824,
+  "decimate_ratio_applied": 0.7175,
+  "scale_factor_applied": 1.0,
+  "raw_dimensions_m": [
+    0.14868,
+    0.20365,
+    0.20916
+  ],
+  "final_bbox_min_blender": [
+    -0.07434,
+    -0.10182,
+    -0.10458
+  ],
+  "final_bbox_max_blender": [
+    0.07434,
+    0.10182,
+    0.10458
+  ],
+  "categories_present": {
+    "ethmoid": [
+      "Ethmoid bone"
+    ],
+    "frontal": [
+      "Frontal bone"
+    ],
+    "inferior_nasal_concha": [
+      "Inferior nasal concha bone.l",
+      "Inferior nasal concha bone.r"
+    ],
+    "lacrimal": [
+      "Lacrimal bone.l",
+      "Lacrimal bone.r"
+    ],
+    "mandible": [
+      "Mandible"
+    ],
+    "maxilla": [
+      "Maxilla.l",
+      "Maxilla.r"
+    ],
+    "nasal": [
+      "Nasal bone.l",
+      "Nasal bone.r"
+    ],
+    "occipital": [
+      "Occipital bone"
+    ],
+    "palatine": [
+      "Palatine bone.l",
+      "Palatine bone.r"
+    ],
+    "parietal": [
+      "Parietal bone.l",
+      "Parietal bone.r"
+    ],
+    "sphenoid": [
+      "Sphenoid bone"
+    ],
+    "teeth": [
+      "Lower canine.l",
+      "Lower canine.r",
+      "Lower first molar tooth.l",
+      "Lower first molar tooth.r",
+      "Lower first premolar.l",
+      "Lower first premolar.r",
+      "Lower lateral incisor.l",
+      "Lower lateral incisor.r",
+      "Lower medial incisor.l",
+      "Lower medial incisor.r",
+      "Lower second molar tooth.l",
+      "Lower second molar tooth.r",
+      "Lower second premolar.l",
+      "Lower second premolar.r",
+      "Upper canine.l",
+      "Upper canine.r",
+      "Upper first molar tooth.l",
+      "Upper first molar tooth.r",
+      "Upper first premolar.l",
+      "Upper first premolar.r",
+      "Upper lateral incisor.l",
+      "Upper lateral incisor.r",
+      "Upper medial incisor.l",
+      "Upper medial incisor.r",
+      "Upper second molar tooth.l",
+      "Upper second molar tooth.r",
+      "Upper second premolar.l",
+      "Upper second premolar.r"
+    ],
+    "temporal": [
+      "Temporal bone.l",
+      "Temporal bone.r"
+    ],
+    "vomer": [
+      "Vomer"
+    ],
+    "zygomatic": [
+      "Zygomatic bone.l",
+      "Zygomatic bone.r"
+    ]
+  },
+  "missing_target_structures": [],
+  "bones": [
+    {
+      "name": "Ethmoid bone",
+      "category": "ethmoid",
+      "orig_tris": 4215,
+      "verts": 2108,
+      "final_tris": 3023,
+      "final_verts": 1512,
+      "world_center_blender": [
+        5e-05,
+        -0.05523,
+        -0.01528
+      ],
+      "dimensions_m": [
+        0.03748,
+        0.04454,
+        0.03943
+      ]
+    },
+    {
+      "name": "Frontal bone",
+      "category": "frontal",
+      "orig_tris": 7776,
+      "verts": 3902,
+      "final_tris": 5578,
+      "final_verts": 2803,
+      "world_center_blender": [
+        5e-05,
+        -0.05411,
+        0.04503
+      ],
+      "dimensions_m": [
+        0.12238,
+        0.06907,
+        0.10659
+      ]
+    },
+    {
+      "name": "Inferior nasal concha bone.l",
+      "category": "inferior_nasal_concha",
+      "orig_tris": 476,
+      "verts": 238,
+      "final_tris": 476,
+      "final_verts": 238,
+      "world_center_blender": [
+        0.0097,
+        -0.05966,
+        -0.03751
+      ],
+      "dimensions_m": [
+        0.01046,
+        0.03464,
+        0.02252
+      ]
+    },
+    {
+      "name": "Inferior nasal concha bone.r",
+      "category": "inferior_nasal_concha",
+      "orig_tris": 476,
+      "verts": 238,
+      "final_tris": 476,
+      "final_verts": 238,
+      "world_center_blender": [
+        -0.0096,
+        -0.05966,
+        -0.03751
+      ],
+      "dimensions_m": [
+        0.01046,
+        0.03464,
+        0.02252
+      ]
+    },
+    {
+      "name": "Lacrimal bone.l",
+      "category": "lacrimal",
+      "orig_tris": 588,
+      "verts": 296,
+      "final_tris": 588,
+      "final_verts": 296,
+      "world_center_blender": [
+        0.01185,
+        -0.07043,
+        -0.01521
+      ],
+      "dimensions_m": [
+        0.01065,
+        0.01471,
+        0.0251
+      ]
+    },
+    {
+      "name": "Lacrimal bone.r",
+      "category": "lacrimal",
+      "orig_tris": 588,
+      "verts": 296,
+      "final_tris": 588,
+      "final_verts": 296,
+      "world_center_blender": [
+        -0.01174,
+        -0.07043,
+        -0.01521
+      ],
+      "dimensions_m": [
+        0.01065,
+        0.01471,
+        0.0251
+      ]
+    },
+    {
+      "name": "Mandible",
+      "category": "mandible",
+      "orig_tris": 18838,
+      "verts": 9388,
+      "final_tris": 13516,
+      "final_verts": 6727,
+      "world_center_blender": [
+        5e-05,
+        -0.04431,
+        -0.0634
+      ],
+      "dimensions_m": [
+        0.10333,
+        0.08191,
+        0.08235
+      ]
+    },
+    {
+      "name": "Maxilla.l",
+      "category": "maxilla",
+      "orig_tris": 4798,
+      "verts": 2399,
+      "final_tris": 3442,
+      "final_verts": 1721,
+      "world_center_blender": [
+        0.02296,
+        -0.06852,
+        -0.02954
+      ],
+      "dimensions_m": [
+        0.04628,
+        0.05383,
+        0.06779
+      ]
+    },
+    {
+      "name": "Maxilla.r",
+      "category": "maxilla",
+      "orig_tris": 4798,
+      "verts": 2399,
+      "final_tris": 3442,
+      "final_verts": 1721,
+      "world_center_blender": [
+        -0.02286,
+        -0.06852,
+        -0.02954
+      ],
+      "dimensions_m": [
+        0.04628,
+        0.05383,
+        0.06779
+      ]
+    },
+    {
+      "name": "Nasal bone.l",
+      "category": "nasal",
+      "orig_tris": 292,
+      "verts": 148,
+      "final_tris": 292,
+      "final_verts": 148,
+      "world_center_blender": [
+        0.00425,
+        -0.09136,
+        -0.01148
+      ],
+      "dimensions_m": [
+        0.0084,
+        0.02094,
+        0.03137
+      ]
+    },
+    {
+      "name": "Nasal bone.r",
+      "category": "nasal",
+      "orig_tris": 292,
+      "verts": 148,
+      "final_tris": 292,
+      "final_verts": 148,
+      "world_center_blender": [
+        -0.00415,
+        -0.09136,
+        -0.01148
+      ],
+      "dimensions_m": [
+        0.0084,
+        0.02094,
+        0.03137
+      ]
+    },
+    {
+      "name": "Occipital bone",
+      "category": "occipital",
+      "orig_tris": 7531,
+      "verts": 3757,
+      "final_tris": 5403,
+      "final_verts": 2693,
+      "world_center_blender": [
+        5e-05,
+        0.0439,
+        0.00209
+      ],
+      "dimensions_m": [
+        0.11937,
+        0.11585,
+        0.10446
+      ]
+    },
+    {
+      "name": "Palatine bone.l",
+      "category": "palatine",
+      "orig_tris": 1460,
+      "verts": 732,
+      "final_tris": 1046,
+      "final_verts": 525,
+      "world_center_blender": [
+        0.01396,
+        -0.04394,
+        -0.03682
+      ],
+      "dimensions_m": [
+        0.02625,
+        0.03522,
+        0.04015
+      ]
+    },
+    {
+      "name": "Palatine bone.r",
+      "category": "palatine",
+      "orig_tris": 1460,
+      "verts": 732,
+      "final_tris": 1046,
+      "final_verts": 525,
+      "world_center_blender": [
+        -0.01386,
+        -0.04394,
+        -0.03682
+      ],
+      "dimensions_m": [
+        0.02625,
+        0.03522,
+        0.04015
+      ]
+    },
+    {
+      "name": "Parietal bone.l",
+      "category": "parietal",
+      "orig_tris": 6886,
+      "verts": 3443,
+      "final_tris": 4940,
+      "final_verts": 2470,
+      "world_center_blender": [
+        0.03348,
+        0.02736,
+        0.04665
+      ],
+      "dimensions_m": [
+        0.08171,
+        0.1433,
+        0.11565
+      ]
+    },
+    {
+      "name": "Parietal bone.r",
+      "category": "parietal",
+      "orig_tris": 6780,
+      "verts": 3386,
+      "final_tris": 4864,
+      "final_verts": 2428,
+      "world_center_blender": [
+        -0.03433,
+        0.02907,
+        0.04676
+      ],
+      "dimensions_m": [
+        0.08001,
+        0.13932,
+        0.11564
+      ]
+    },
+    {
+      "name": "Sphenoid bone",
+      "category": "sphenoid",
+      "orig_tris": 7308,
+      "verts": 3650,
+      "final_tris": 5242,
+      "final_verts": 2616,
+      "world_center_blender": [
+        5e-05,
+        -0.0304,
+        -0.01559
+      ],
+      "dimensions_m": [
+        0.10884,
+        0.05319,
+        0.06991
+      ]
+    },
+    {
+      "name": "Lower canine.l",
+      "category": "teeth",
+      "orig_tris": 1276,
+      "verts": 640,
+      "final_tris": 914,
+      "final_verts": 459,
+      "world_center_blender": [
+        0.0129,
+        -0.07787,
+        -0.08614
+      ],
+      "dimensions_m": [
+        0.00771,
+        0.0152,
+        0.02618
+      ]
+    },
+    {
+      "name": "Lower canine.r",
+      "category": "teeth",
+      "orig_tris": 1276,
+      "verts": 640,
+      "final_tris": 914,
+      "final_verts": 459,
+      "world_center_blender": [
+        -0.01279,
+        -0.07787,
+        -0.08614
+      ],
+      "dimensions_m": [
+        0.00771,
+        0.0152,
+        0.02618
+      ]
+    },
+    {
+      "name": "Lower first molar tooth.l",
+      "category": "teeth",
+      "orig_tris": 4508,
+      "verts": 2260,
+      "final_tris": 3234,
+      "final_verts": 1623,
+      "world_center_blender": [
+        0.02286,
+        -0.05884,
+        -0.07783
+      ],
+      "dimensions_m": [
+        0.01207,
+        0.01476,
+        0.01924
+      ]
+    },
+    {
+      "name": "Lower first molar tooth.r",
+      "category": "teeth",
+      "orig_tris": 4508,
+      "verts": 2260,
+      "final_tris": 3234,
+      "final_verts": 1623,
+      "world_center_blender": [
+        -0.02275,
+        -0.05884,
+        -0.07783
+      ],
+      "dimensions_m": [
+        0.01207,
+        0.01476,
+        0.01924
+      ]
+    },
+    {
+      "name": "Lower first premolar.l",
+      "category": "teeth",
+      "orig_tris": 1222,
+      "verts": 613,
+      "final_tris": 876,
+      "final_verts": 440,
+      "world_center_blender": [
+        0.01692,
+        -0.07242,
+        -0.0834
+      ],
+      "dimensions_m": [
+        0.00778,
+        0.01382,
+        0.02197
+      ]
+    },
+    {
+      "name": "Lower first premolar.r",
+      "category": "teeth",
+      "orig_tris": 1222,
+      "verts": 613,
+      "final_tris": 876,
+      "final_verts": 440,
+      "world_center_blender": [
+        -0.01682,
+        -0.07242,
+        -0.0834
+      ],
+      "dimensions_m": [
+        0.00778,
+        0.01382,
+        0.02197
+      ]
+    },
+    {
+      "name": "Lower lateral incisor.l",
+      "category": "teeth",
+      "orig_tris": 1040,
+      "verts": 522,
+      "final_tris": 1040,
+      "final_verts": 522,
+      "world_center_blender": [
+        0.00812,
+        -0.08112,
+        -0.08572
+      ],
+      "dimensions_m": [
+        0.00769,
+        0.01645,
+        0.02452
+      ]
+    },
+    {
+      "name": "Lower lateral incisor.r",
+      "category": "teeth",
+      "orig_tris": 1040,
+      "verts": 522,
+      "final_tris": 1040,
+      "final_verts": 522,
+      "world_center_blender": [
+        -0.00801,
+        -0.08112,
+        -0.08572
+      ],
+      "dimensions_m": [
+        0.00769,
+        0.01645,
+        0.02452
+      ]
+    },
+    {
+      "name": "Lower medial incisor.l",
+      "category": "teeth",
+      "orig_tris": 984,
+      "verts": 494,
+      "final_tris": 984,
+      "final_verts": 494,
+      "world_center_blender": [
+        0.00327,
+        -0.08117,
+        -0.08582
+      ],
+      "dimensions_m": [
+        0.00612,
+        0.01791,
+        0.02472
+      ]
+    },
+    {
+      "name": "Lower medial incisor.r",
+      "category": "teeth",
+      "orig_tris": 984,
+      "verts": 494,
+      "final_tris": 984,
+      "final_verts": 494,
+      "world_center_blender": [
+        -0.00317,
+        -0.08117,
+        -0.08582
+      ],
+      "dimensions_m": [
+        0.00612,
+        0.01791,
+        0.02472
+      ]
+    },
+    {
+      "name": "Lower second molar tooth.l",
+      "category": "teeth",
+      "orig_tris": 1676,
+      "verts": 840,
+      "final_tris": 1202,
+      "final_verts": 603,
+      "world_center_blender": [
+        0.02628,
+        -0.04725,
+        -0.07316
+      ],
+      "dimensions_m": [
+        0.01181,
+        0.01616,
+        0.01824
+      ]
+    },
+    {
+      "name": "Lower second molar tooth.r",
+      "category": "teeth",
+      "orig_tris": 1676,
+      "verts": 840,
+      "final_tris": 1202,
+      "final_verts": 603,
+      "world_center_blender": [
+        -0.02618,
+        -0.04725,
+        -0.07316
+      ],
+      "dimensions_m": [
+        0.01181,
+        0.01616,
+        0.01824
+      ]
+    },
+    {
+      "name": "Lower second premolar.l",
+      "category": "teeth",
+      "orig_tris": 1180,
+      "verts": 592,
+      "final_tris": 1180,
+      "final_verts": 592,
+      "world_center_blender": [
+        0.01998,
+        -0.06611,
+        -0.08247
+      ],
+      "dimensions_m": [
+        0.00795,
+        0.01301,
+        0.02281
+      ]
+    },
+    {
+      "name": "Lower second premolar.r",
+      "category": "teeth",
+      "orig_tris": 1180,
+      "verts": 592,
+      "final_tris": 1180,
+      "final_verts": 592,
+      "world_center_blender": [
+        -0.01988,
+        -0.06611,
+        -0.08247
+      ],
+      "dimensions_m": [
+        0.00795,
+        0.01301,
+        0.02281
+      ]
+    },
+    {
+      "name": "Upper canine.l",
+      "category": "teeth",
+      "orig_tris": 1470,
+      "verts": 737,
+      "final_tris": 1054,
+      "final_verts": 529,
+      "world_center_blender": [
+        0.01713,
+        -0.08296,
+        -0.05846
+      ],
+      "dimensions_m": [
+        0.00906,
+        0.00911,
+        0.03061
+      ]
+    },
+    {
+      "name": "Upper canine.r",
+      "category": "teeth",
+      "orig_tris": 1470,
+      "verts": 737,
+      "final_tris": 1054,
+      "final_verts": 529,
+      "world_center_blender": [
+        -0.01702,
+        -0.08296,
+        -0.05846
+      ],
+      "dimensions_m": [
+        0.00906,
+        0.00911,
+        0.03061
+      ]
+    },
+    {
+      "name": "Upper first molar tooth.l",
+      "category": "teeth",
+      "orig_tris": 2176,
+      "verts": 1090,
+      "final_tris": 1560,
+      "final_verts": 782,
+      "world_center_blender": [
+        0.02421,
+        -0.06069,
+        -0.05718
+      ],
+      "dimensions_m": [
+        0.01133,
+        0.01126,
+        0.02397
+      ]
+    },
+    {
+      "name": "Upper first molar tooth.r",
+      "category": "teeth",
+      "orig_tris": 2176,
+      "verts": 1090,
+      "final_tris": 1560,
+      "final_verts": 782,
+      "world_center_blender": [
+        -0.0241,
+        -0.06069,
+        -0.05718
+      ],
+      "dimensions_m": [
+        0.01133,
+        0.01126,
+        0.02397
+      ]
+    },
+    {
+      "name": "Upper first premolar.l",
+      "category": "teeth",
+      "orig_tris": 1684,
+      "verts": 844,
+      "final_tris": 1208,
+      "final_verts": 606,
+      "world_center_blender": [
+        0.02011,
+        -0.07539,
+        -0.05829
+      ],
+      "dimensions_m": [
+        0.00932,
+        0.00786,
+        0.02773
+      ]
+    },
+    {
+      "name": "Upper first premolar.r",
+      "category": "teeth",
+      "orig_tris": 1684,
+      "verts": 844,
+      "final_tris": 1208,
+      "final_verts": 606,
+      "world_center_blender": [
+        -0.02,
+        -0.07539,
+        -0.05829
+      ],
+      "dimensions_m": [
+        0.00932,
+        0.00786,
+        0.02773
+      ]
+    },
+    {
+      "name": "Upper lateral incisor.l",
+      "category": "teeth",
+      "orig_tris": 1454,
+      "verts": 729,
+      "final_tris": 1042,
+      "final_verts": 523,
+      "world_center_blender": [
+        0.01124,
+        -0.08618,
+        -0.06118
+      ],
+      "dimensions_m": [
+        0.00936,
+        0.01103,
+        0.0282
+      ]
+    },
+    {
+      "name": "Upper lateral incisor.r",
+      "category": "teeth",
+      "orig_tris": 1454,
+      "verts": 729,
+      "final_tris": 1042,
+      "final_verts": 523,
+      "world_center_blender": [
+        -0.01114,
+        -0.08618,
+        -0.06118
+      ],
+      "dimensions_m": [
+        0.00936,
+        0.01103,
+        0.0282
+      ]
+    },
+    {
+      "name": "Upper medial incisor.l",
+      "category": "teeth",
+      "orig_tris": 1368,
+      "verts": 686,
+      "final_tris": 980,
+      "final_verts": 492,
+      "world_center_blender": [
+        0.00451,
+        -0.08846,
+        -0.06171
+      ],
+      "dimensions_m": [
+        0.00879,
+        0.0126,
+        0.02575
+      ]
+    },
+    {
+      "name": "Upper medial incisor.r",
+      "category": "teeth",
+      "orig_tris": 1368,
+      "verts": 686,
+      "final_tris": 980,
+      "final_verts": 492,
+      "world_center_blender": [
+        -0.0044,
+        -0.08846,
+        -0.06171
+      ],
+      "dimensions_m": [
+        0.00879,
+        0.0126,
+        0.02575
+      ]
+    },
+    {
+      "name": "Upper second molar tooth.l",
+      "category": "teeth",
+      "orig_tris": 1844,
+      "verts": 924,
+      "final_tris": 1322,
+      "final_verts": 663,
+      "world_center_blender": [
+        0.02373,
+        -0.05224,
+        -0.05462
+      ],
+      "dimensions_m": [
+        0.01165,
+        0.00959,
+        0.02213
+      ]
+    },
+    {
+      "name": "Upper second molar tooth.r",
+      "category": "teeth",
+      "orig_tris": 1844,
+      "verts": 924,
+      "final_tris": 1322,
+      "final_verts": 663,
+      "world_center_blender": [
+        -0.02363,
+        -0.05224,
+        -0.05462
+      ],
+      "dimensions_m": [
+        0.01165,
+        0.00959,
+        0.02213
+      ]
+    },
+    {
+      "name": "Upper second premolar.l",
+      "category": "teeth",
+      "orig_tris": 1554,
+      "verts": 779,
+      "final_tris": 1114,
+      "final_verts": 559,
+      "world_center_blender": [
+        0.02313,
+        -0.0694,
+        -0.05853
+      ],
+      "dimensions_m": [
+        0.00909,
+        0.00743,
+        0.02532
+      ]
+    },
+    {
+      "name": "Upper second premolar.r",
+      "category": "teeth",
+      "orig_tris": 1554,
+      "verts": 779,
+      "final_tris": 1114,
+      "final_verts": 559,
+      "world_center_blender": [
+        -0.02302,
+        -0.0694,
+        -0.05853
+      ],
+      "dimensions_m": [
+        0.00909,
+        0.00743,
+        0.02532
+      ]
+    },
+    {
+      "name": "Temporal bone.l",
+      "category": "temporal",
+      "orig_tris": 14094,
+      "verts": 7051,
+      "final_tris": 10112,
+      "final_verts": 5060,
+      "world_center_blender": [
+        0.04109,
+        0.00184,
+        -0.01494
+      ],
+      "dimensions_m": [
+        0.06277,
+        0.09636,
+        0.07442
+      ]
+    },
+    {
+      "name": "Temporal bone.r",
+      "category": "temporal",
+      "orig_tris": 14094,
+      "verts": 7051,
+      "final_tris": 10112,
+      "final_verts": 5060,
+      "world_center_blender": [
+        -0.04098,
+        0.00184,
+        -0.01494
+      ],
+      "dimensions_m": [
+        0.06277,
+        0.09636,
+        0.07442
+      ]
+    },
+    {
+      "name": "Vomer",
+      "category": "vomer",
+      "orig_tris": 1022,
+      "verts": 514,
+      "final_tris": 1022,
+      "final_verts": 514,
+      "world_center_blender": [
+        5e-05,
+        -0.05308,
+        -0.03199
+      ],
+      "dimensions_m": [
+        0.01024,
+        0.06114,
+        0.02295
+      ]
+    },
+    {
+      "name": "Zygomatic bone.l",
+      "category": "zygomatic",
+      "orig_tris": 1328,
+      "verts": 666,
+      "final_tris": 952,
+      "final_verts": 478,
+      "world_center_blender": [
+        0.04702,
+        -0.05374,
+        -0.01978
+      ],
+      "dimensions_m": [
+        0.03073,
+        0.03897,
+        0.05475
+      ]
+    },
+    {
+      "name": "Zygomatic bone.r",
+      "category": "zygomatic",
+      "orig_tris": 1328,
+      "verts": 666,
+      "final_tris": 952,
+      "final_verts": 478,
+      "world_center_blender": [
+        -0.04692,
+        -0.05374,
+        -0.01978
+      ],
+      "dimensions_m": [
+        0.03073,
+        0.03897,
+        0.05475
+      ]
+    }
+  ]
+}

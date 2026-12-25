@@ -1,0 +1,36 @@
+{
+  "version": "1.0.0",
+  "disclaimer": "Physical card registry prepared in Phase 2. QR tracking and spatial anchoring are NOT yet implemented or tested on Meta Quest 3 (planned for Phase 3/4).",
+  "cards": [
+    {
+      "cardId": "ANATO-SKULL-001",
+      "modelId": "human_skull",
+      "displayName": "Human Skull Card",
+      "learningObjective": "Identify the 14 cranial and facial bone types and explain the protective role of the neurocranium.",
+      "associatedLessonId": "skull_intro",
+      "modelPrefabPath": "AnatomyModels/HumanSkull",
+      "qrPayload": "ANATOCARDS:v1:ANATO-SKULL-001:human_skull",
+      "trackingStatus": "Planned (Phase 4 \u2014 Quest 3 MRUK)"
+    },
+    {
+      "cardId": "ANATO-HEART-001",
+      "modelId": "human_heart",
+      "displayName": "Human Heart Card",
+      "learningObjective": "Trace blood flow through the four chambers, valves, and pulmonary trunk.",
+      "associatedLessonId": "heart_chambers",
+      "modelPrefabPath": "AnatomyModels/HumanHeart",
+      "qrPayload": "ANATOCARDS:v1:ANATO-HEART-001:human_heart",
+      "trackingStatus": "Planned (Phase 4 \u2014 Quest 3 MRUK)"
+    },
+    {
+      "cardId": "ANATO-BRAIN-001",
+      "modelId": "human_brain",
+      "displayName": "Human Brain Card",
+      "learningObjective": "Locate the four cerebral lobes, cerebellum, brainstem, and CSF-filled ventricles.",
+      "associatedLessonId": "brain_regions",
+      "modelPrefabPath": "AnatomyModels/HumanBrain",
+      "qrPayload": "ANATOCARDS:v1:ANATO-BRAIN-001:human_brain",
+      "trackingStatus": "Planned (Phase 4 \u2014 Quest 3 MRUK)"
+    }
+  ]
+}

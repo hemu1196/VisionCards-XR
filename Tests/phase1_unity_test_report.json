@@ -1,0 +1,75 @@
+{
+    "timestamp": "2026-12-23T17:19:46.2472687Z",
+    "unityVersion": "6000.7.1f1",
+    "scenePath": "Assets/_AnatoCards/Scenes/SkullExplorer.unity",
+    "allPassed": true,
+    "passedCount": 13,
+    "totalCount": 13,
+    "checks": [
+        {
+            "name": "SceneOpens",
+            "passed": true,
+            "detail": "Scene=SkullExplorer"
+        },
+        {
+            "name": "AnatomyJsonLoads",
+            "passed": true,
+            "detail": "15 structures loaded"
+        },
+        {
+            "name": "MissingDataHandledGracefully",
+            "passed": true,
+            "detail": "Empty and malformed JSON rejected with error message"
+        },
+        {
+            "name": "CoreReferencesPresent",
+            "passed": true,
+            "detail": "modelCtrl=True, initCtrl=True, HumanSkull=True"
+        },
+        {
+            "name": "MeshCountMatches50",
+            "passed": true,
+            "detail": "Found 50 meshes (22 skull bones + 28 teeth expected)"
+        },
+        {
+            "name": "AllBonesMappedToData",
+            "passed": true,
+            "detail": "Unmapped=0"
+        },
+        {
+            "name": "All14CanonicalStructuresPresent",
+            "passed": true,
+            "detail": "14/14 verified"
+        },
+        {
+            "name": "SelectionCollidersPresent",
+            "passed": true,
+            "detail": "Missing colliders=0"
+        },
+        {
+            "name": "ExplodedViewReversible",
+            "passed": true,
+            "detail": "maxDisplacement=0.1148m, restoreError=0.0000000m"
+        },
+        {
+            "name": "HideIsolateRestore",
+            "passed": true,
+            "detail": "afterHide=49, afterIsolate=1, afterRestore=50"
+        },
+        {
+            "name": "TransformResetInvariant",
+            "passed": true,
+            "detail": "resetOk=True"
+        },
+        {
+            "name": "SearchLookupWorks",
+            "passed": true,
+            "detail": "Matches for 'sphenoid': 1"
+        },
+        {
+            "name": "UiAndEventSystemPresent",
+            "passed": true,
+            "detail": "EventSystem=True, Panel=True, Labels=True"
+        }
+    ]
+}

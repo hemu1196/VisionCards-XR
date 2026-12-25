@@ -1,0 +1,290 @@
+{
+  "version": "1.0.0",
+  "lessons": [
+    {
+      "lessonId": "skull_intro",
+      "modelId": "human_skull",
+      "title": "Introduction to the Human Skull",
+      "description": "Overview of cranial vault protection, central keystone bones, and facial framework.",
+      "steps": [
+        {
+          "title": "Neurocranium Vault",
+          "highlightStructureIds": [
+            "SKL_FRONTAL",
+            "SKL_PARIETAL",
+            "SKL_OCCIPITAL"
+          ],
+          "narration": "The frontal, paired parietal, and occipital bones form the protective upper and rear dome around the brain.",
+          "explodeFactor": 0.0,
+          "enableTransparency": false,
+          "enableLabels": true,
+          "visualizationMode": "ColorCoded"
+        },
+        {
+          "title": "Keystone Sphenoid",
+          "highlightStructureIds": [
+            "SKL_SPHENOID"
+          ],
+          "narration": "The butterfly-shaped sphenoid bone sits at the skull base and articulates with nearly every other cranial bone.",
+          "explodeFactor": 0.55,
+          "enableTransparency": false,
+          "enableLabels": false,
+          "visualizationMode": "Natural"
+        },
+        {
+          "title": "Movable Mandible",
+          "highlightStructureIds": [
+            "SKL_MANDIBLE"
+          ],
+          "narration": "The mandible is the largest, strongest, and only freely movable bone of the adult skull.",
+          "explodeFactor": 0.15,
+          "enableTransparency": false,
+          "enableLabels": false,
+          "visualizationMode": "Natural"
+        }
+      ]
+    },
+    {
+      "lessonId": "cranial_bones",
+      "modelId": "human_skull",
+      "title": "Cranial Bones (Neurocranium)",
+      "description": "Explore the bones that enclose and protect the brain.",
+      "steps": [
+        {
+          "title": "Frontal Bone",
+          "highlightStructureIds": [
+            "SKL_FRONTAL"
+          ],
+          "narration": "Forms the forehead, roof of both orbits, and frontal sinuses.",
+          "explodeFactor": 0.1,
+          "enableTransparency": false,
+          "enableLabels": false,
+          "visualizationMode": "ColorCoded"
+        },
+        {
+          "title": "Temporal Bones",
+          "highlightStructureIds": [
+            "SKL_TEMPORAL"
+          ],
+          "narration": "Paired bones housing the ear structures and jaw joint socket (TMJ).",
+          "explodeFactor": 0.25,
+          "enableTransparency": false,
+          "enableLabels": false,
+          "visualizationMode": "Natural"
+        },
+        {
+          "title": "Ethmoid & Sphenoid",
+          "highlightStructureIds": [
+            "SKL_ETHMOID",
+            "SKL_SPHENOID"
+          ],
+          "narration": "Deep internal bones supporting the orbits, nasal septum, pituitary gland, and olfactory nerves.",
+          "explodeFactor": 0.75,
+          "enableTransparency": false,
+          "enableLabels": false,
+          "visualizationMode": "ColorCoded"
+        }
+      ]
+    },
+    {
+      "lessonId": "facial_bones",
+      "modelId": "human_skull",
+      "title": "Facial Bones (Viscerocranium)",
+      "description": "Survey the cheek, nasal, orbital, palatal, and upper jaw bones.",
+      "steps": [
+        {
+          "title": "Zygomatic & Nasal",
+          "highlightStructureIds": [
+            "SKL_ZYGOMATIC",
+            "SKL_NASAL"
+          ],
+          "narration": "Paired cheekbones and nasal bridge bones define facial contours and frame the eyes and nose.",
+          "explodeFactor": 0.15,
+          "enableTransparency": false,
+          "enableLabels": false,
+          "visualizationMode": "ColorCoded"
+        },
+        {
+          "title": "Maxilla & Palatine",
+          "highlightStructureIds": [
+            "SKL_MAXILLA",
+            "SKL_PALATINE"
+          ],
+          "narration": "The maxillae hold all upper teeth and join the posterior palatine bones to form the hard palate.",
+          "explodeFactor": 0.45,
+          "enableTransparency": false,
+          "enableLabels": false,
+          "visualizationMode": "Natural"
+        },
+        {
+          "title": "Internal Nasal Skeleton",
+          "highlightStructureIds": [
+            "SKL_VOMER",
+            "SKL_INF_CONCHA",
+            "SKL_LACRIMAL"
+          ],
+          "narration": "Thin midline vomer, scroll-like inferior nasal conchae, and delicate lacrimal bones shape the nasal and tear pathways.",
+          "explodeFactor": 0.8,
+          "enableTransparency": false,
+          "enableLabels": false,
+          "visualizationMode": "ColorCoded"
+        }
+      ]
+    },
+    {
+      "lessonId": "mandible_jaw",
+      "modelId": "human_skull",
+      "title": "Mandible & Jaw Articulation",
+      "description": "Understand how the mandible connects with the temporal bone.",
+      "steps": [
+        {
+          "title": "Lower Jawbone",
+          "highlightStructureIds": [
+            "SKL_MANDIBLE"
+          ],
+          "narration": "The mandible supports the lower dental arch and serves as attachment for powerful chewing muscles.",
+          "explodeFactor": 0.0,
+          "enableTransparency": false,
+          "enableLabels": false,
+          "visualizationMode": "Natural"
+        },
+        {
+          "title": "TMJ Partners",
+          "highlightStructureIds": [
+            "SKL_MANDIBLE",
+            "SKL_TEMPORAL"
+          ],
+          "narration": "Each mandibular condyle articulates with the temporal bone to form the temporomandibular joint (TMJ).",
+          "explodeFactor": 0.25,
+          "enableTransparency": false,
+          "enableLabels": true,
+          "visualizationMode": "ColorCoded"
+        }
+      ]
+    },
+    {
+      "lessonId": "dental_anatomy",
+      "modelId": "human_skull",
+      "title": "Dental Anatomy",
+      "description": "Inspect the 28 permanent teeth anchored in the maxilla and mandible.",
+      "steps": [
+        {
+          "title": "Upper & Lower Arches",
+          "highlightStructureIds": [
+            "SKL_TEETH"
+          ],
+          "narration": "Incisors cut food, canines tear, and premolars/molars grind. This model includes 28 permanent teeth (wisdom molars omitted).",
+          "explodeFactor": 0.2,
+          "enableTransparency": true,
+          "enableLabels": false,
+          "visualizationMode": "Natural"
+        },
+        {
+          "title": "Alveolar Bone Support",
+          "highlightStructureIds": [
+            "SKL_MAXILLA",
+            "SKL_MANDIBLE"
+          ],
+          "narration": "All teeth sit firmly within alveolar sockets of the paired maxillae and single mandible.",
+          "explodeFactor": 0.4,
+          "enableTransparency": false,
+          "enableLabels": false,
+          "visualizationMode": "ColorCoded"
+        }
+      ]
+    },
+    {
+      "lessonId": "heart_chambers",
+      "modelId": "human_heart",
+      "title": "Cardiac Chambers & Valves",
+      "description": "Trace blood flow across the four heart chambers and valve leaflets.",
+      "steps": [
+        {
+          "title": "Right Side (Pulmonary Circuit)",
+          "highlightStructureIds": [
+            "HRT_RIGHT_ATRIUM",
+            "HRT_RIGHT_VENTRICLE",
+            "HRT_PULMONARY_TRUNK"
+          ],
+          "narration": "Oxygen-poor blood enters the right atrium, moves into the right ventricle, and exits via the pulmonary trunk to the lungs.",
+          "explodeFactor": 0.0,
+          "enableTransparency": false,
+          "enableLabels": true,
+          "visualizationMode": "ColorCoded"
+        },
+        {
+          "title": "Left Side (Systemic Circuit)",
+          "highlightStructureIds": [
+            "HRT_LEFT_ATRIUM",
+            "HRT_LEFT_VENTRICLE"
+          ],
+          "narration": "Oxygen-rich blood returns to the left atrium and enters the thick-walled left ventricle for pumping throughout the body.",
+          "explodeFactor": 0.15,
+          "enableTransparency": false,
+          "enableLabels": false,
+          "visualizationMode": "Natural"
+        },
+        {
+          "title": "Valves & Papillary Muscles",
+          "highlightStructureIds": [
+            "HRT_TRICUSPID_VALVE",
+            "HRT_MITRAL_VALVE",
+            "HRT_AORTIC_VALVE",
+            "HRT_PULMONARY_VALVE"
+          ],
+          "narration": "One-way AV and semilunar valves enforce forward blood flow while papillary muscles prevent leaflet prolapse.",
+          "explodeFactor": 0.65,
+          "enableTransparency": true,
+          "enableLabels": false,
+          "visualizationMode": "ColorCoded"
+        }
+      ]
+    },
+    {
+      "lessonId": "brain_regions",
+      "modelId": "human_brain",
+      "title": "Major Regions of the Human Brain",
+      "description": "Explore the cerebral lobes, cerebellum, brainstem, and CSF ventricles.",
+      "steps": [
+        {
+          "title": "Four Cerebral Lobes",
+          "highlightStructureIds": [
+            "BRN_FRONTAL_LOBE",
+            "BRN_PARIETAL_LOBE",
+            "BRN_TEMPORAL_LOBE",
+            "BRN_OCCIPITAL_LOBE"
+          ],
+          "narration": "Color-coded lobes highlight executive/motor (frontal), sensory (parietal), hearing/memory (temporal), and vision (occipital).",
+          "explodeFactor": 0.0,
+          "enableTransparency": false,
+          "enableLabels": true,
+          "visualizationMode": "ColorCoded"
+        },
+        {
+          "title": "Cerebellum & Brainstem",
+          "highlightStructureIds": [
+            "BRN_CEREBELLUM",
+            "BRN_BRAINSTEM"
+          ],
+          "narration": "The cerebellum refines balance and coordination; the brainstem regulates vital breathing and cardiac reflexes.",
+          "explodeFactor": 0.35,
+          "enableTransparency": false,
+          "enableLabels": false,
+          "visualizationMode": "Natural"
+        },
+        {
+          "title": "Deep Nuclei & CSF Ventricles",
+          "highlightStructureIds": [
+            "BRN_DEEP_NUCLEI",
+            "BRN_VENTRICLES"
+          ],
+          "narration": "Deep inside lie the thalamus/basal nuclei and the fluid-filled ventricles circulating protective cerebrospinal fluid.",
+          "explodeFactor": 0.8,
+          "enableTransparency": true,
+          "enableLabels": false,
+          "visualizationMode": "ColorCoded"
+        }
+      ]
+    }
+  ]
+}
