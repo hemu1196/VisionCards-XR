@@ -51,6 +51,11 @@ namespace AnatoCards.Interaction
             { "Deep Nuclei", new Color(0.92f, 0.52f, 0.62f, 1.0f) },
             { "Ventricles", new Color(0.24f, 0.84f, 0.92f, 1.0f) },
             { "Pituitary", new Color(0.94f, 0.38f, 0.42f, 1.0f) },
+            // Earth (VC-003)
+            { "Crust", new Color(0.24f, 0.60f, 0.88f, 1.0f) },
+            { "Mantle", new Color(0.86f, 0.34f, 0.16f, 1.0f) },
+            { "Outer Core", new Color(0.98f, 0.64f, 0.12f, 1.0f) },
+            { "Inner Core", new Color(1.00f, 0.92f, 0.46f, 1.0f) },
         };
 
         [SerializeField] private Material sharedOpaqueMaterial;
@@ -58,8 +63,8 @@ namespace AnatoCards.Interaction
 
         private AnatomyModelController _model;
         private BonePart _selectedPart;
-        private readonly HashSet<BonePart> _highlightedGroup = new HashSet<BonePart>();
-        private readonly HashSet<BonePart> _transparentParts = new HashSet<BonePart>();
+        private HashSet<BonePart> _highlightedGroup = new HashSet<BonePart>();
+        private HashSet<BonePart> _transparentParts = new HashSet<BonePart>();
         private MaterialPropertyBlock _mpb;
 
         private VisualizationMode _mode = VisualizationMode.Natural;
@@ -80,10 +85,10 @@ namespace AnatoCards.Interaction
 
         public void Configure(Material opaqueMat, Material transparentMat, AnatomyModelController model)
         {
+            EnsureCollections();
             sharedOpaqueMaterial = opaqueMat;
             sharedTransparentMaterial = transparentMat;
             _model = model;
-            _mpb ??= new MaterialPropertyBlock();
             _selectedPart = null;
             _highlightedGroup.Clear();
             _transparentParts.Clear();
@@ -92,6 +97,7 @@ namespace AnatoCards.Interaction
 
         public void SetModel(AnatomyModelController model)
         {
+            EnsureCollections();
             _model = model;
             _selectedPart = null;
             _highlightedGroup.Clear();
@@ -124,6 +130,7 @@ namespace AnatoCards.Interaction
 
         public void ToggleSelectedTransparent(BonePart part)
         {
+            EnsureCollections();
             if (part == null) return;
             if (!_transparentParts.Add(part))
             {
@@ -141,8 +148,16 @@ namespace AnatoCards.Interaction
             ApplyAll();
         }
 
+        private void EnsureCollections()
+        {
+            _highlightedGroup ??= new HashSet<BonePart>();
+            _transparentParts ??= new HashSet<BonePart>();
+            _mpb ??= new MaterialPropertyBlock();
+        }
+
         public void SetHighlightedGroup(IEnumerable<BonePart> parts)
         {
+            EnsureCollections();
             _highlightedGroup.Clear();
             if (parts != null)
             {
@@ -156,6 +171,7 @@ namespace AnatoCards.Interaction
 
         public void ResetAllVisuals()
         {
+            EnsureCollections();
             _mode = VisualizationMode.Natural;
             _clipAxis = CrossSectionAxis.Off;
             _clipPositionNormalized = 0.5f;
@@ -187,7 +203,7 @@ namespace AnatoCards.Interaction
         public void ApplyAll()
         {
             if (_model == null || _model.Parts == null) return;
-            _mpb ??= new MaterialPropertyBlock();
+            EnsureCollections();
 
             Vector4 clipPlane = ComputeClipPlane(out bool clipOn);
             var parts = _model.Parts;
@@ -254,7 +270,7 @@ namespace AnatoCards.Interaction
 
         private Color GetCategoryColor(string category, string hexOverride)
         {
-            if (!string.IsNullOrWhiteSpace(category) && CategoryPalette.TryGetValue(category, out Color c))
+            if (CategoryPalette != null && !string.IsNullOrWhiteSpace(category) && CategoryPalette.TryGetValue(category, out Color c))
             {
                 return c;
             }

@@ -285,6 +285,60 @@
           "visualizationMode": "ColorCoded"
         }
       ]
+    },
+    {
+      "lessonId": "earth_layers",
+      "modelId": "earth",
+      "title": "Earth's Internal Layers",
+      "description": "Explore schematic concentric layers from oceanic/continental crust to the solid iron-nickel inner core.",
+      "steps": [
+        {
+          "title": "Crust (Oceanic & Continental)",
+          "highlightStructureIds": [
+            "earth.oceanic-crust",
+            "earth.continental-crust"
+          ],
+          "narration": "Earth's thin rocky outer shell forms continents (~30\u201370 km) and ocean basins (~5\u201310 km). Note: thickness is schematic for visibility.",
+          "explodeFactor": 0.0,
+          "enableTransparency": false,
+          "enableLabels": true,
+          "visualizationMode": "Natural"
+        },
+        {
+          "title": "Upper & Lower Mantle",
+          "highlightStructureIds": [
+            "earth.upper-mantle",
+            "earth.lower-mantle"
+          ],
+          "narration": "Hot silicate rock extending to ~2,890 km depth. Slow thermal convection here drives plate tectonics and volcanism.",
+          "explodeFactor": 0.35,
+          "enableTransparency": false,
+          "enableLabels": false,
+          "visualizationMode": "ColorCoded"
+        },
+        {
+          "title": "Liquid Outer Core & Geodynamo",
+          "highlightStructureIds": [
+            "earth.outer-core"
+          ],
+          "narration": "Convection of liquid iron and nickel between 2,890 and 5,150 km generates Earth's protective magnetic field.",
+          "explodeFactor": 0.6,
+          "enableTransparency": false,
+          "enableLabels": false,
+          "visualizationMode": "Natural"
+        },
+        {
+          "title": "Solid Inner Core",
+          "highlightStructureIds": [
+            "earth.inner-core"
+          ],
+          "narration": "At Earth's center, immense gravitational pressure keeps iron and nickel solid despite temperatures near 5,000\u20135,500 \u00b0C.",
+          "explodeFactor": 0.75,
+          "enableTransparency": false,
+          "enableLabels": true,
+          "visualizationMode": "Natural"
+        }
+      ]
     }
   ]
 }

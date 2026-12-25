@@ -1,59 +1,61 @@
 {
-  "version": "1.0.0",
+  "version": "2.0.0",
   "models": [
     {
       "modelId": "human_skull",
       "displayName": "Human Skull",
-      "category": "Skeletal System",
-      "introduction": "Interactive adult human cranium and facial skeleton comprising 22 canonical skull bones and 28 permanent teeth.",
+      "category": "Biology • Skeletal System",
+      "introduction": "VC-001 — Interactive adult human cranium and facial skeleton comprising 22 canonical skull bones and 28 permanent teeth.",
       "resourcePrefabPath": "AnatomyModels/HumanSkull",
       "dataResourcePath": "AnatomyData/skull_anatomy_data",
       "previewResourcePath": "Previews/preview_skull",
-      "cardId": "ANATO-SKULL-001",
+      "cardId": "VC-001",
       "defaultLessonId": "skull_intro",
       "expectedMeshCount": 50,
       "license": "CC BY-SA 4.0 (Z-Anatomy / BodyParts3D)",
-      "structureHighlights": [
-        "22 canonical skull bones",
-        "28 permanent teeth",
-        "Internal sphenoid & ethmoid"
-      ]
+      "structureHighlights": ["22 canonical skull bones", "28 permanent teeth", "Internal sphenoid & ethmoid"]
     },
     {
       "modelId": "human_heart",
       "displayName": "Human Heart",
-      "category": "Cardiovascular System",
-      "introduction": "Four-chambered cardiac anatomy extract including atria, ventricles, pulmonary trunk, valve leaflets, and papillary muscles.",
+      "category": "Biology • Cardiovascular",
+      "introduction": "VC-002 — Four-chambered cardiac anatomy extract including atria, ventricles, pulmonary trunk, valve leaflets, and papillary muscles.",
       "resourcePrefabPath": "AnatomyModels/HumanHeart",
       "dataResourcePath": "AnatomyData/heart_anatomy_data",
       "previewResourcePath": "Previews/preview_heart",
-      "cardId": "ANATO-HEART-001",
+      "cardId": "VC-002",
       "defaultLessonId": "heart_chambers",
       "expectedMeshCount": 18,
       "license": "CC BY-SA 4.0 (Z-Anatomy / BodyParts3D)",
-      "structureHighlights": [
-        "4 cardiac chambers",
-        "4 heart valves",
-        "Papillary muscles"
-      ]
+      "structureHighlights": ["4 cardiac chambers", "4 heart valves", "Papillary muscles"]
+    },
+    {
+      "modelId": "earth",
+      "displayName": "Earth's Internal Structure",
+      "category": "Geography • Geophysics",
+      "introduction": "VC-003 — Interactive quarter-cutaway globe revealing oceanic/continental crust, upper/lower mantle, liquid outer core, and solid inner core.",
+      "resourcePrefabPath": "AnatomyModels/EarthStructure",
+      "dataResourcePath": "AnatomyData/earth_anatomy_data",
+      "previewResourcePath": "Previews/preview_earth",
+      "cardId": "VC-003",
+      "defaultLessonId": "earth_layers",
+      "expectedMeshCount": 6,
+      "license": "CC0 / Procedural Blender Model",
+      "structureHighlights": ["Schematic concentric layers", "Liquid Fe-Ni outer core", "Exploded & cutaway modes"]
     },
     {
       "modelId": "human_brain",
-      "displayName": "Human Brain",
-      "category": "Nervous System",
-      "introduction": "Detailed cortical gyri, lobes, cerebellum, brainstem, corpus callosum, deep nuclei, and CSF ventricles.",
+      "displayName": "Human Brain (Bonus)",
+      "category": "Biology • Nervous System",
+      "introduction": "Extended anatomy module: cortical gyri, lobes, cerebellum, brainstem, corpus callosum, deep nuclei, and CSF ventricles.",
       "resourcePrefabPath": "AnatomyModels/HumanBrain",
       "dataResourcePath": "AnatomyData/brain_anatomy_data",
       "previewResourcePath": "Previews/preview_brain",
-      "cardId": "ANATO-BRAIN-001",
+      "cardId": "BONUS-BRAIN",
       "defaultLessonId": "brain_regions",
       "expectedMeshCount": 144,
       "license": "CC BY-SA 4.0 (Z-Anatomy / BodyParts3D)",
-      "structureHighlights": [
-        "4 cerebral lobes",
-        "Cerebellum & Brainstem",
-        "Ventricles & Deep nuclei"
-      ]
+      "structureHighlights": ["4 cerebral lobes", "Cerebellum & Brainstem", "Ventricles & Deep nuclei"]
     }
   ]
 }

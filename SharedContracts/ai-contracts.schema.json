@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/hemu1196/VisionCards-XR/SharedContracts/ai-contracts.schema.json",
+  "title": "VisionCards XR AI Context & Safe Command Allowlist",
+  "type": "object",
+  "properties": {
+    "context": {
+      "type": "object",
+      "required": ["active_module_id", "preferred_language", "student_question"],
+      "properties": {
+        "active_card_id": { "type": "string" },
+        "active_module_id": { "type": "string" },
+        "selected_component_id": { "type": "string" },
+        "active_visualization_mode": { "type": "string" },
+        "active_lesson_id": { "type": "string" },
+        "preferred_language": { "type": "string", "enum": ["en", "te"] },
+        "student_question": { "type": "string" },
+        "verified_knowledge_snippets": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "command": {
+      "type": "object",
+      "required": ["action"],
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": [
+            "HighlightStructure",
+            "IsolateStructure",
+            "HideStructure",
+            "RestoreModel",
+            "SetLabelsVisible",
+            "SetVisualizationMode",
+            "SetCrossSection",
+            "StartGuidedLesson",
+            "PlayAnimation",
+            "PauseAnimation",
+            "OpenAssessment"
+          ]
+        },
+        "component_id": { "type": "string" },
+        "lesson_id": { "type": "string" },
+        "visualization_mode": { "type": "string", "enum": ["Natural", "ColorCoded"] },
+        "cross_section_axis": { "type": "string", "enum": ["Off", "Horizontal", "Vertical"] },
+        "normalized_position": { "type": "number", "minimum": 0, "maximum": 1 },
+        "bool_value": { "type": "boolean" }
+      }
+    }
+  }
+}

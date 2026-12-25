@@ -28,7 +28,7 @@ namespace AnatoCards.UI
             public Vector2 LabelPos;
         }
 
-        private readonly List<LabelEntry> _labels = new List<LabelEntry>();
+        private List<LabelEntry> _labels = new List<LabelEntry>();
         private readonly Color _normalBg = new Color(0.05f, 0.11f, 0.20f, 0.86f);
         private readonly Color _selectedBg = new Color(0.06f, 0.58f, 0.76f, 0.96f);
         private readonly Color _lineColor = new Color(0.18f, 0.78f, 0.92f, 0.62f);
@@ -55,6 +55,7 @@ namespace AnatoCards.UI
                 return;
             }
 
+            _labels ??= new List<LabelEntry>();
             foreach (var entry in _labels)
             {
                 if (entry.PillRect != null) Destroy(entry.PillRect.gameObject);

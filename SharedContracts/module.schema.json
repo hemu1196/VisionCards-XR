@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/hemu1196/VisionCards-XR/SharedContracts/module.schema.json",
+  "title": "VisionCards XR Educational Module Contract",
+  "description": "Shared contract aligning MacBook bilingual educational content (LearningContent/) with Unity XR module loading and component selection (UnityProject/).",
+  "type": "object",
+  "required": ["module_id", "card_id", "title", "domain", "components"],
+  "properties": {
+    "schema_version": { "type": "string" },
+    "module_id": { "type": "string", "enum": ["skull", "heart", "earth", "solar-system", "volcano", "brain"] },
+    "card_id": { "type": "string", "pattern": "^VC-[0-9]{3}$" },
+    "title": { "type": "string" },
+    "title_te": { "type": "string" },
+    "domain": { "type": "string" },
+    "schematic_scale_note": { "type": "string" },
+    "source_references": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "supported_interactions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": ["rotate", "scale", "select", "highlight", "isolate", "hide", "transparency", "exploded-view", "cross-section", "animation", "measure", "compare", "quiz"]
+      }
+    },
+    "components": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "component.schema.json" }
+    }
+  }
+}

@@ -124,3 +124,30 @@ Inspected the Windows 11 development machine using non-destructive PowerShell qu
 
 ### Next Recommended Phase
 - **Phase 3 (Meta Quest 3 Standalone XR):** Create `feat/phase3-quest-xr` branch, switch target to Android, install OpenXR + Meta XR SDK / Interaction SDK / MRUK (`v78+`), configure Passthrough & World Space UI, implement `MRUKTrackable` QR scanning (`ANATO-*-001`) with user-confirmed placement fallback, and profile FPS on Quest 3 (`≥ 72 FPS` target).
+
+---
+
+## Session 4 — 2026-12-25 (VisionCards XR Migration, GitHub Sync, SharedContracts & Earth VC-003)
+
+### Completed Tasks
+1. **Safe Rollback & Migration:** Tagged verified AnatoCards Phase 2 commit `203c17e` as `checkpoint-anatocards-phase2` on `D:\AnatoCards-AI-XR\`; safely copied project to `D:\VisionCards-XR\` (original untouched).
+2. **Git History Audit & Clean Merge:**
+   - Audited full Git history: largest blob `2.84 MB` (`HumanSkull.fbx`), zero secrets, zero `Library/`/`Temp/`/`Logs/`/`Builds/` caches.
+   - Inspected existing remote `https://github.com/hemu1196/VisionCards-XR.git` (`origin/main` `8c278ff` + `origin/feature/mac-support` `2368f7b`).
+   - Created `develop` from `origin/main` and merged `backup/anatocards-phase2` (`e642bce`), preserving **100% of MacBook-owned files** (`README.md`, `EducationalCards/`, `LearningContent/`, `WebDemo/`, `AIKnowledgeBase/`, `Documentation/Product/`, `Documentation/UserGuides/`, `Tests/Content/`).
+   - Branched active Victus work on `feature/victus-core`.
+3. **Published `SharedContracts/`:** Aligned with MacBook's `VCXR|v1|<CARD_ID>|<MODULE_ID>` QR payload standard (`card-registry.json`, `module.schema.json`, `component.schema.json`, `ai-contracts.schema.json`, `README.md`).
+4. **Created Module 3 — Earth's Internal Structure (`VC-003`, `earth`):**
+   - Procedural watertight quarter-cutaway globe (`BlenderAssets/Scripts/prepare_earth.py`): **`6` concentric layers**, **`18,880` tris**, **`264.1 KB` FBX**, `preBakeTriangleCollisionMesh: 1`.
+   - Added `earth_anatomy_data.json` (USGS/NASA verified facts, schematic thickness disclaimer), `earth_layers` guided lesson, and 2 verified quiz questions (`QE1`, `QE2`).
+   - Updated `anatomy_cards.json` and `anatomy_models.json` to finalized `VC-001`..`VC-005` IDs (`human_brain` kept accessible as bonus module).
+5. **Fixed Stale Copied `Library/` Cache & Hardened EditMode Guards:**
+   - Identified stale script bindings from copied `Library/` folder causing `MonoScript` local-fileID mismatch; restored clean `SkullExplorer.unity`, rebuilt fresh `Library/` on `D:\VisionCards-XR`, and added lazy `??=` collection guards across runtime controllers.
+6. **Captured Real RTX 4050 URP Earth Screenshots & Passed Validation:**
+   - `Tests/vcxr_earth_default.png`, `Tests/vcxr_earth_exploded.png`, `Tests/vcxr_earth_outercore.png`, and `preview_earth.png`.
+   - **`11 / 11` validation checks passed** (`Tests/visioncards_phase3_earth_report.json`): Skull `50/50`, Heart `18/18`, Earth `6/6` (`disp=0.0850m, err=0.0000000m`), Brain `144/144` (**`218 / 218` meshes, `0` unmapped!**), `VC-001`..`VC-005` QR format verified, pre-baked collision enabled, AI allowlist enforced.
+
+### Remaining Next Steps
+- Rotate Earth cutaway prefab `+90° Y` so the glowing outer/inner core faces directly toward the launch camera angle.
+- Build procedural **Solar System (`VC-004`)** and **Volcano (`VC-005`)** Unity modules + Virtual Science Laboratory environment.
+- Begin **Meta Quest 3 OpenXR + Meta XR SDK / MRUK (`v78+`)** integration, Android APK build, and physical QR card validation.

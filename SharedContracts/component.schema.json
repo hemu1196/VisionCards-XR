@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/hemu1196/VisionCards-XR/SharedContracts/component.schema.json",
+  "title": "VisionCards XR Educational Component",
+  "type": "object",
+  "required": ["component_id", "module_id", "display_name", "short_description", "function"],
+  "properties": {
+    "component_id": { "type": "string", "description": "Stable logical ID: <module_id>.<kebab-name> (e.g. earth.outer-core)" },
+    "module_id": { "type": "string" },
+    "display_name": { "type": "string" },
+    "scientific_name": { "type": "string" },
+    "short_description": { "type": "string", "description": "20-40 word quick explanation" },
+    "detailed_description": { "type": "string" },
+    "advanced_description": { "type": "string" },
+    "location": { "type": "string" },
+    "function": { "type": "string" },
+    "related_components": { "type": "array", "items": { "type": "string" } },
+    "educational_facts": { "type": "array", "items": { "type": "string" } },
+    "real_world_examples": { "type": "array", "items": { "type": "string" } },
+    "source_references": { "type": "array", "items": { "type": "string" } },
+    "unity_mesh_names": { "type": "array", "items": { "type": "string" } },
+    "localization": {
+      "type": "object",
+      "properties": {
+        "te": {
+          "type": "object",
+          "properties": {
+            "display_name": { "type": "string" },
+            "short_description": { "type": "string" },
+            "detailed_description": { "type": "string" },
+            "function": { "type": "string" }
+          }
+        }
+      }
+    },
+    "supported_interactions": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}

@@ -55,9 +55,9 @@ namespace AnatoCards.Anatomy
         [SerializeField] private float minScale = 0.5f;
         [SerializeField] private float maxScale = 2.6f;
 
-        private readonly List<BonePart> _parts = new List<BonePart>();
-        private readonly Dictionary<string, BonePart> _partsByName = new Dictionary<string, BonePart>(StringComparer.OrdinalIgnoreCase);
-        private readonly Dictionary<Collider, BonePart> _partsByCollider = new Dictionary<Collider, BonePart>();
+        private List<BonePart> _parts = new List<BonePart>();
+        private Dictionary<string, BonePart> _partsByName = new Dictionary<string, BonePart>(StringComparer.OrdinalIgnoreCase);
+        private Dictionary<Collider, BonePart> _partsByCollider = new Dictionary<Collider, BonePart>();
 
         private Vector3 _initialRootLocalPosition;
         private Quaternion _initialRootLocalRotation = Quaternion.identity;
@@ -86,6 +86,9 @@ namespace AnatoCards.Anatomy
             _initialRootLocalRotation = modelRoot.localRotation;
             _initialRootLocalScale = modelRoot.localScale;
 
+            _parts ??= new List<BonePart>();
+            _partsByName ??= new Dictionary<string, BonePart>(StringComparer.OrdinalIgnoreCase);
+            _partsByCollider ??= new Dictionary<Collider, BonePart>();
             _parts.Clear();
             _partsByName.Clear();
             _partsByCollider.Clear();
@@ -301,6 +304,9 @@ namespace AnatoCards.Anatomy
 
         public void ClearCachedParts()
         {
+            _parts ??= new List<BonePart>();
+            _partsByName ??= new Dictionary<string, BonePart>(StringComparer.OrdinalIgnoreCase);
+            _partsByCollider ??= new Dictionary<Collider, BonePart>();
             _parts.Clear();
             _partsByName.Clear();
             _partsByCollider.Clear();

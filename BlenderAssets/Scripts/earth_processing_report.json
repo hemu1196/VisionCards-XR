@@ -1,0 +1,38 @@
+{
+  "model": "EarthStructure",
+  "cardId": "VC-003",
+  "moduleId": "earth",
+  "blender_version": "5.3.0",
+  "source": "Procedural educational model authored in Blender Python (CC0 / team-authored)",
+  "schematicScaleNote": "Layer thicknesses are schematic for classroom readability; not strictly proportional to Earth's 6,371 km radius (real crust is <1% of radius).",
+  "object_count": 6,
+  "material_count": 6,
+  "total_tris": 18880,
+  "fbx_bytes": 270444,
+  "objects": [
+    {
+      "name": "Earth_Oceanic_Crust",
+      "tris": 5296
+    },
+    {
+      "name": "Earth_Continental_Crust",
+      "tris": 2784
+    },
+    {
+      "name": "Earth_Upper_Mantle",
+      "tris": 3960
+    },
+    {
+      "name": "Earth_Lower_Mantle",
+      "tris": 3112
+    },
+    {
+      "name": "Earth_Outer_Core",
+      "tris": 2512
+    },
+    {
+      "name": "Earth_Inner_Core",
+      "tris": 1216
+    }
+  ]
+}

@@ -48,7 +48,7 @@ namespace AnatoCards.Assessment
     {
         private QuizDatabase _database;
         private List<QuizQuestionData> _sessionQuestions = new List<QuizQuestionData>();
-        private readonly List<QuizAttemptRecord> _attempts = new List<QuizAttemptRecord>();
+        private List<QuizAttemptRecord> _attempts = new List<QuizAttemptRecord>();
         private int _currentIndex = -1;
         private bool _currentAnswered;
 
@@ -108,6 +108,8 @@ namespace AnatoCards.Assessment
                 return false;
             }
 
+            _sessionQuestions ??= new List<QuizQuestionData>();
+            _attempts ??= new List<QuizAttemptRecord>();
             _attempts.Clear();
             _currentIndex = 0;
             _currentAnswered = false;

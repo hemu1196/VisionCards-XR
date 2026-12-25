@@ -126,6 +126,36 @@
       ],
       "correctOptionIndex": 1,
       "explanation": "The cerebellum fine-tunes posture, balance, timing, and smooth voluntary movement."
+    },
+    {
+      "id": "QE1",
+      "modelId": "earth",
+      "type": "MultipleChoice",
+      "targetStructureId": "earth.outer-core",
+      "prompt": "Which layer consists predominantly of liquid iron and nickel and generates Earth's magnetic field?",
+      "options": [
+        "Continental crust",
+        "Lower mantle",
+        "Outer core",
+        "Inner core"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "Convection currents in the liquid iron-nickel outer core power Earth's geodynamo."
+    },
+    {
+      "id": "QE2",
+      "modelId": "earth",
+      "type": "IdentifyHighlighted",
+      "targetStructureId": "earth.inner-core",
+      "prompt": "Identify the bright yellow-highlighted solid metallic sphere at Earth's center.",
+      "options": [
+        "Outer core",
+        "Inner core",
+        "Upper mantle",
+        "Oceanic crust"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "Extreme gravitational pressure keeps the iron-nickel inner core solid despite temperatures near 5,000\u20135,500 \u00b0C."
     }
   ]
 }

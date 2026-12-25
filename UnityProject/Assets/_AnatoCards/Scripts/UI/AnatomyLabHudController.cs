@@ -111,9 +111,9 @@ namespace AnatoCards.UI
 
             // Header bar
             var header = MakePanel(transform, "HeaderBar", new Vector2(0, 1), new Vector2(1, 1), new Vector2(0.5f, 1), Vector2.zero, new Vector2(0, 48), _bgPanel);
-            MakeText(header.transform, "Title", "ANATOCARDS AI-XR", 19, FontStyle.Bold, _accentCyan, TextAnchor.MiddleLeft,
+            MakeText(header.transform, "Title", "VISIONCARDS XR", 19, FontStyle.Bold, _accentCyan, TextAnchor.MiddleLeft,
                 new Vector2(0, 0), new Vector2(0.4f, 1), new Vector2(18, 0), Vector2.zero);
-            _headerSubtitle = MakeText(header.transform, "Subtitle", "Model: Human Skull  •  Card: ANATO-SKULL-001  •  23CSE375 Phase 2", 11, FontStyle.Normal, _textMuted, TextAnchor.MiddleRight,
+            _headerSubtitle = MakeText(header.transform, "Subtitle", "Module: Human Skull  •  Card: VC-001  •  Multi-Domain Lab", 11, FontStyle.Normal, _textMuted, TextAnchor.MiddleRight,
                 new Vector2(0.38f, 0), new Vector2(1, 1), Vector2.zero, new Vector2(-18, 0));
             var line = new GameObject("HeaderLine", typeof(RectTransform), typeof(Image));
             line.transform.SetParent(header.transform, false);

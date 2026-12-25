@@ -1,36 +1,56 @@
 {
-  "version": "1.0.0",
-  "disclaimer": "Physical card registry prepared in Phase 2. QR tracking and spatial anchoring are NOT yet implemented or tested on Meta Quest 3 (planned for Phase 3/4).",
+  "version": "2.0.0",
+  "disclaimer": "Aligned with SharedContracts/card-registry.json (VCXR|v1|<CARD_ID>|<MODULE_ID>). Quest 3 optical tracking is NOT yet implemented or tested on headset.",
   "cards": [
     {
-      "cardId": "ANATO-SKULL-001",
+      "cardId": "VC-001",
       "modelId": "human_skull",
-      "displayName": "Human Skull Card",
+      "displayName": "Human Skull",
       "learningObjective": "Identify the 14 cranial and facial bone types and explain the protective role of the neurocranium.",
       "associatedLessonId": "skull_intro",
       "modelPrefabPath": "AnatomyModels/HumanSkull",
-      "qrPayload": "ANATOCARDS:v1:ANATO-SKULL-001:human_skull",
-      "trackingStatus": "Planned (Phase 4 \u2014 Quest 3 MRUK)"
+      "qrPayload": "VCXR|v1|VC-001|skull",
+      "trackingStatus": "Provisional — pending Quest 3 validation (Phase 4/5)"
     },
     {
-      "cardId": "ANATO-HEART-001",
+      "cardId": "VC-002",
       "modelId": "human_heart",
-      "displayName": "Human Heart Card",
+      "displayName": "Human Heart",
       "learningObjective": "Trace blood flow through the four chambers, valves, and pulmonary trunk.",
       "associatedLessonId": "heart_chambers",
       "modelPrefabPath": "AnatomyModels/HumanHeart",
-      "qrPayload": "ANATOCARDS:v1:ANATO-HEART-001:human_heart",
-      "trackingStatus": "Planned (Phase 4 \u2014 Quest 3 MRUK)"
+      "qrPayload": "VCXR|v1|VC-002|heart",
+      "trackingStatus": "Provisional — pending Quest 3 validation (Phase 4/5)"
     },
     {
-      "cardId": "ANATO-BRAIN-001",
-      "modelId": "human_brain",
-      "displayName": "Human Brain Card",
-      "learningObjective": "Locate the four cerebral lobes, cerebellum, brainstem, and CSF-filled ventricles.",
-      "associatedLessonId": "brain_regions",
-      "modelPrefabPath": "AnatomyModels/HumanBrain",
-      "qrPayload": "ANATOCARDS:v1:ANATO-BRAIN-001:human_brain",
-      "trackingStatus": "Planned (Phase 4 \u2014 Quest 3 MRUK)"
+      "cardId": "VC-003",
+      "modelId": "earth",
+      "displayName": "Earth's Internal Structure",
+      "learningObjective": "Distinguish Earth's crust, mantle, liquid outer core, and solid inner core and explain the geodynamo.",
+      "associatedLessonId": "earth_layers",
+      "modelPrefabPath": "AnatomyModels/EarthStructure",
+      "qrPayload": "VCXR|v1|VC-003|earth",
+      "trackingStatus": "Provisional — pending Quest 3 validation (Phase 4/5)"
+    },
+    {
+      "cardId": "VC-004",
+      "modelId": "solar-system",
+      "displayName": "Solar System",
+      "learningObjective": "Compare terrestrial planets, gas giants, and ice giants and distinguish rotation from orbital revolution.",
+      "associatedLessonId": "solar_overview",
+      "modelPrefabPath": "AnatomyModels/SolarSystem",
+      "qrPayload": "VCXR|v1|VC-004|solar-system",
+      "trackingStatus": "Planned 3D module (Phase 6)"
+    },
+    {
+      "cardId": "VC-005",
+      "modelId": "volcano",
+      "displayName": "Volcano",
+      "learningObjective": "Explain magma storage, conduit ascent, eruption processes, and distinction between magma and lava.",
+      "associatedLessonId": "volcano_structure",
+      "modelPrefabPath": "AnatomyModels/Volcano",
+      "qrPayload": "VCXR|v1|VC-005|volcano",
+      "trackingStatus": "Planned 3D module (Phase 6)"
     }
   ]
 }

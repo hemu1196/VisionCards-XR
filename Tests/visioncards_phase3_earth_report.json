@@ -1,0 +1,64 @@
+{
+    "timestamp": "2026-12-25T14:26:44.9699934Z",
+    "unityVersion": "6000.7.1f1",
+    "allPassed": true,
+    "passedCount": 11,
+    "totalCount": 11,
+    "checks": [
+        {
+            "name": "SkullRegression50Meshes",
+            "passed": true,
+            "detail": "count=50, unmapped=0"
+        },
+        {
+            "name": "HeartRegression18Meshes",
+            "passed": true,
+            "detail": "count=18, unmapped=0"
+        },
+        {
+            "name": "EarthLoads6Layers0Unmapped",
+            "passed": true,
+            "detail": "layers=6, unmapped=0, missingCol=0"
+        },
+        {
+            "name": "EarthOuterCoreSelectable",
+            "passed": true,
+            "detail": "earth.outer-core resolved & highlighted"
+        },
+        {
+            "name": "EarthExplodedLayersReversible",
+            "passed": true,
+            "detail": "disp=0.0850m, err=0.0000000m"
+        },
+        {
+            "name": "EarthGuidedLesson",
+            "passed": true,
+            "detail": "earth_layers stepped 0 -> 1 cleanly"
+        },
+        {
+            "name": "EarthQuizScoring",
+            "passed": true,
+            "detail": "QE1 scored correctly (1/1)"
+        },
+        {
+            "name": "All5VisionCardsRegistered",
+            "passed": true,
+            "detail": "VC-001..VC-005 mapped with VCXR|v1| payloads"
+        },
+        {
+            "name": "EarthPreBakedCollision",
+            "passed": true,
+            "detail": "preBakeTriangleCollisionMesh=True"
+        },
+        {
+            "name": "AISafetyAllowlist",
+            "passed": true,
+            "detail": "Arbitrary command rejected"
+        },
+        {
+            "name": "BrainBonusRegression144",
+            "passed": true,
+            "detail": "count=144"
+        }
+    ]
+}

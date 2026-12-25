@@ -50,5 +50,8 @@ All anatomical and supporting assets used in **AnatoCards AI-XR** must be freely
 - **Human Heart (`HumanHeart.fbx`, `2.28 MB`):** Extracted 18 named cardiac chamber, valve leaflet, pulmonary trunk, and papillary muscle meshes (`63,032` tris, un-decimated). Source: Z-Anatomy (CC BY-SA 4.0) / BodyParts3D (CC BY-SA 2.1 JP). Metadata: TA2 + OpenStax *A&P 2e* Ch. 19.
 - **Human Brain (`HumanBrain.fbx`, `2.73 MB`):** Extracted 144 named cortical gyri/sulci, cerebellar lobule, brainstem, limbic/commissure, deep nuclei, and ventricle meshes (`329,991` → `103,029` tris, `ratio = 0.2879`). Excluded `Hypothalamus` source artifact (`0.476 m` tract) and inner white-matter shell (`270,576` tris). Source: Z-Anatomy (CC BY-SA 4.0) / BodyParts3D (CC BY-SA 2.1 JP). Metadata: TA2 + OpenStax *A&P 2e* Ch. 13.
 
+### VisionCards XR Phase 3 — Procedural Earth Model (`VC-003`)
+- **Earth's Internal Structure (`EarthStructure.fbx`, `264.1 KB`, `6` layers, `18,880` tris):** Authored procedurally in Blender `5.3.0` Python (`BlenderAssets/Scripts/prepare_earth.py`). **CC0 / Team-Authored**. Educational facts sourced from USGS *Inside the Earth* (Public Domain) and NASA Science.
+
 ### Unused Alternative Candidates
 - **High quality skull.stl** by Dr. Mariano Coretti (`41.06 MB`, CC BY-SA 4.0, Wikimedia Commons) — **not downloaded** (automated CLI request returned `HTTP 429` in Phase 0; preserved as an alternate reference).
