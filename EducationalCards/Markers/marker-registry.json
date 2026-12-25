@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0.0-draft",
+  "qr_payload_format": "VCXR|v1|<CARD_ID>|<MODULE_ID>",
+  "quest3_validation_status": "not_yet_validated",
+  "markers": [
+    {
+      "card_id": "VC-001",
+      "module_id": "skull",
+      "marker_zone_mm": {
+        "width": 27.0,
+        "height": 27.0,
+        "position": "front_right"
+      },
+      "qr_payload": "VCXR|v1|VC-001|skull",
+      "qr_error_correction": "M",
+      "qr_svg": "EducationalCards/Markers/VC-001_skull_qr.svg",
+      "qr_png": "EducationalCards/Markers/VC-001_skull_qr.png",
+      "quest3_validated": false,
+      "notes": "Replaceable marker region. Final optical tracking pattern to be supplied by HP Victus / Unity team after Meta Quest 3 validation."
+    },
+    {
+      "card_id": "VC-002",
+      "module_id": "heart",
+      "marker_zone_mm": {
+        "width": 27.0,
+        "height": 27.0,
+        "position": "front_right"
+      },
+      "qr_payload": "VCXR|v1|VC-002|heart",
+      "qr_error_correction": "M",
+      "qr_svg": "EducationalCards/Markers/VC-002_heart_qr.svg",
+      "qr_png": "EducationalCards/Markers/VC-002_heart_qr.png",
+      "quest3_validated": false,
+      "notes": "Replaceable marker region. Final optical tracking pattern to be supplied by HP Victus / Unity team after Meta Quest 3 validation."
+    },
+    {
+      "card_id": "VC-003",
+      "module_id": "earth",
+      "marker_zone_mm": {
+        "width": 27.0,
+        "height": 27.0,
+        "position": "front_right"
+      },
+      "qr_payload": "VCXR|v1|VC-003|earth",
+      "qr_error_correction": "M",
+      "qr_svg": "EducationalCards/Markers/VC-003_earth_qr.svg",
+      "qr_png": "EducationalCards/Markers/VC-003_earth_qr.png",
+      "quest3_validated": false,
+      "notes": "Replaceable marker region. Final optical tracking pattern to be supplied by HP Victus / Unity team after Meta Quest 3 validation."
+    },
+    {
+      "card_id": "VC-004",
+      "module_id": "solar-system",
+      "marker_zone_mm": {
+        "width": 27.0,
+        "height": 27.0,
+        "position": "front_right"
+      },
+      "qr_payload": "VCXR|v1|VC-004|solar-system",
+      "qr_error_correction": "M",
+      "qr_svg": "EducationalCards/Markers/VC-004_solar-system_qr.svg",
+      "qr_png": "EducationalCards/Markers/VC-004_solar-system_qr.png",
+      "quest3_validated": false,
+      "notes": "Replaceable marker region. Final optical tracking pattern to be supplied by HP Victus / Unity team after Meta Quest 3 validation."
+    },
+    {
+      "card_id": "VC-005",
+      "module_id": "volcano",
+      "marker_zone_mm": {
+        "width": 27.0,
+        "height": 27.0,
+        "position": "front_right"
+      },
+      "qr_payload": "VCXR|v1|VC-005|volcano",
+      "qr_error_correction": "M",
+      "qr_svg": "EducationalCards/Markers/VC-005_volcano_qr.svg",
+      "qr_png": "EducationalCards/Markers/VC-005_volcano_qr.png",
+      "quest3_validated": false,
+      "notes": "Replaceable marker region. Final optical tracking pattern to be supplied by HP Victus / Unity team after Meta Quest 3 validation."
+    }
+  ]
+}

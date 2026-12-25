@@ -1,0 +1,129 @@
+{
+  "schema_version": "1.0.0-draft",
+  "project": "VisionCards XR",
+  "note": "Mac-side card registry reference. Align with SharedContracts/ once published by HP Victus.",
+  "standard": "ISO/IEC 7810 ID-1 (85.6 mm × 54.0 mm)",
+  "total_cards": 5,
+  "cards": [
+    {
+      "card_id": "VC-001",
+      "module_id": "skull",
+      "title": "Human Skull",
+      "title_te": "మానవ పుర్రె",
+      "category": "Anatomy · Osteology",
+      "dimensions_mm": {
+        "width": 85.6,
+        "height": 54.0,
+        "corner_radius": 3.18
+      },
+      "accent_color": "#4F5D75",
+      "qr_payload": "VCXR|v1|VC-001|skull",
+      "tracking_status": "provisional_pending_quest3_validation",
+      "files": {
+        "front_svg": "EducationalCards/Designs/VC-001_skull_front.svg",
+        "back_svg": "EducationalCards/Designs/VC-001_skull_back.svg",
+        "front_png": "EducationalCards/Previews/VC-001_skull_front.png",
+        "back_png": "EducationalCards/Previews/VC-001_skull_back.png",
+        "individual_pdf": "EducationalCards/Printable/VC-001_skull_print.pdf",
+        "qr_svg": "EducationalCards/Markers/VC-001_skull_qr.svg",
+        "qr_png": "EducationalCards/Markers/VC-001_skull_qr.png"
+      }
+    },
+    {
+      "card_id": "VC-002",
+      "module_id": "heart",
+      "title": "Human Heart",
+      "title_te": "మానవ గుండె",
+      "category": "Anatomy · Cardiology",
+      "dimensions_mm": {
+        "width": 85.6,
+        "height": 54.0,
+        "corner_radius": 3.18
+      },
+      "accent_color": "#A63A50",
+      "qr_payload": "VCXR|v1|VC-002|heart",
+      "tracking_status": "provisional_pending_quest3_validation",
+      "files": {
+        "front_svg": "EducationalCards/Designs/VC-002_heart_front.svg",
+        "back_svg": "EducationalCards/Designs/VC-002_heart_back.svg",
+        "front_png": "EducationalCards/Previews/VC-002_heart_front.png",
+        "back_png": "EducationalCards/Previews/VC-002_heart_back.png",
+        "individual_pdf": "EducationalCards/Printable/VC-002_heart_print.pdf",
+        "qr_svg": "EducationalCards/Markers/VC-002_heart_qr.svg",
+        "qr_png": "EducationalCards/Markers/VC-002_heart_qr.png"
+      }
+    },
+    {
+      "card_id": "VC-003",
+      "module_id": "earth",
+      "title": "Earth's Internal Structure",
+      "title_te": "భూమి అంతర్గత నిర్మాణం",
+      "category": "Earth Science · Geophysics",
+      "dimensions_mm": {
+        "width": 85.6,
+        "height": 54.0,
+        "corner_radius": 3.18
+      },
+      "accent_color": "#2B6CB0",
+      "qr_payload": "VCXR|v1|VC-003|earth",
+      "tracking_status": "provisional_pending_quest3_validation",
+      "files": {
+        "front_svg": "EducationalCards/Designs/VC-003_earth_front.svg",
+        "back_svg": "EducationalCards/Designs/VC-003_earth_back.svg",
+        "front_png": "EducationalCards/Previews/VC-003_earth_front.png",
+        "back_png": "EducationalCards/Previews/VC-003_earth_back.png",
+        "individual_pdf": "EducationalCards/Printable/VC-003_earth_print.pdf",
+        "qr_svg": "EducationalCards/Markers/VC-003_earth_qr.svg",
+        "qr_png": "EducationalCards/Markers/VC-003_earth_qr.png"
+      }
+    },
+    {
+      "card_id": "VC-004",
+      "module_id": "solar-system",
+      "title": "Solar System",
+      "title_te": "సౌర కుటుంబం",
+      "category": "Astronomy · Astrophysics",
+      "dimensions_mm": {
+        "width": 85.6,
+        "height": 54.0,
+        "corner_radius": 3.18
+      },
+      "accent_color": "#1E3A5F",
+      "qr_payload": "VCXR|v1|VC-004|solar-system",
+      "tracking_status": "provisional_pending_quest3_validation",
+      "files": {
+        "front_svg": "EducationalCards/Designs/VC-004_solar-system_front.svg",
+        "back_svg": "EducationalCards/Designs/VC-004_solar-system_back.svg",
+        "front_png": "EducationalCards/Previews/VC-004_solar-system_front.png",
+        "back_png": "EducationalCards/Previews/VC-004_solar-system_back.png",
+        "individual_pdf": "EducationalCards/Printable/VC-004_solar-system_print.pdf",
+        "qr_svg": "EducationalCards/Markers/VC-004_solar-system_qr.svg",
+        "qr_png": "EducationalCards/Markers/VC-004_solar-system_qr.png"
+      }
+    },
+    {
+      "card_id": "VC-005",
+      "module_id": "volcano",
+      "title": "Volcano",
+      "title_te": "అగ్నిపర్వతం",
+      "category": "Geology · Volcanology",
+      "dimensions_mm": {
+        "width": 85.6,
+        "height": 54.0,
+        "corner_radius": 3.18
+      },
+      "accent_color": "#B45309",
+      "qr_payload": "VCXR|v1|VC-005|volcano",
+      "tracking_status": "provisional_pending_quest3_validation",
+      "files": {
+        "front_svg": "EducationalCards/Designs/VC-005_volcano_front.svg",
+        "back_svg": "EducationalCards/Designs/VC-005_volcano_back.svg",
+        "front_png": "EducationalCards/Previews/VC-005_volcano_front.png",
+        "back_png": "EducationalCards/Previews/VC-005_volcano_back.png",
+        "individual_pdf": "EducationalCards/Printable/VC-005_volcano_print.pdf",
+        "qr_svg": "EducationalCards/Markers/VC-005_volcano_qr.svg",
+        "qr_png": "EducationalCards/Markers/VC-005_volcano_qr.png"
+      }
+    }
+  ]
+}
