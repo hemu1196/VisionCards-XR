@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 856 540" width="856" height="540" role="img" aria-label="VC-003 Earth&#x27;s Internal Structure Front">
+  <title>VC-003 Earth&#x27;s Internal Structure — Front (85.6 mm × 54.0 mm)</title>
+  <defs>
+    <clipPath id="cardClip-VC-003-f">
+      <rect width="856" height="540" rx="31.8"/>
+    </clipPath>
+    <pattern id="dotGrid-VC-003" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1" fill="#CBD5E1" opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <g clip-path="url(#cardClip-VC-003-f)">
+    <!-- Card background -->
+    <rect width="856" height="540" fill="#FFFFFF"/>
+    <rect width="856" height="540" fill="url(#dotGrid-VC-003)"/>
+    <!-- Subtle module tint band on right marker side -->
+    <rect x="526" y="0" width="330" height="540" fill="#EEF5FC" opacity="0.72"/>
+    <line x1="526" y1="0" x2="526" y2="540" stroke="#D5DCE6" stroke-width="1.5"/>
+
+    <!-- Top accent rail -->
+    <rect x="0" y="0" width="856" height="18" fill="#2B6CB0"/>
+    <rect x="0" y="0" width="140" height="18" fill="#0E7C7B"/>
+
+    <!-- Brand mark (top-left) -->
+    <g transform="translate(38,34)">
+      
+    <g transform="scale(0.32)">
+      <polygon points="48,74 90,56 48,38 6,56" fill="#CBD5E1"/>
+      <polygon points="48,59 86,43 48,27 10,43" fill="#FFFFFF" stroke="#0F1F3D" stroke-width="5" stroke-linejoin="round"/>
+      <polygon points="48,40 80,26 48,12 16,26" fill="none" stroke="#2B6CB0" stroke-width="5.5" stroke-linejoin="round"/>
+      <circle cx="48" cy="26" r="7" fill="#C46A2B"/>
+    </g>
+    
+      <text x="38" y="21" font-family="'Avenir Next', 'Helvetica Neue', sans-serif" font-size="16" font-weight="700" fill="#0F1F3D">VisionCards</text>
+      <rect x="135" y="7" width="30" height="18" rx="4" fill="#0E7C7B"/>
+      <text x="150" y="20" text-anchor="middle" font-family="'SF Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#FFFFFF">XR</text>
+    </g>
+
+    <!-- Subject category pill -->
+    <g transform="translate(360,39)">
+      <rect x="-134" y="0" width="276" height="24" rx="12" fill="#EEF5FC" stroke="#2B6CB0" stroke-width="1.2" opacity="0.95"/>
+      <text x="4" y="16" text-anchor="middle" font-family="'SF Mono', Menlo, monospace" font-size="10.2" font-weight="700" letter-spacing="0.6" fill="#2B6CB0">EARTH SCIENCE · GEOPHYSICS</text>
+    </g>
+
+    <!-- Card title & subtitle -->
+    <text x="42" y="106" font-family="'Avenir Next', 'Helvetica Neue', sans-serif" font-size="30" font-weight="700" letter-spacing="-0.6" fill="#0F1F3D">Earth's Internal</text><text x="42" y="138" font-family="'Avenir Next', 'Helvetica Neue', sans-serif" font-size="30" font-weight="700" letter-spacing="-0.6" fill="#0F1F3D">Structure</text>
+    <text x="42" y="160" font-family="'Avenir Next', 'Helvetica Neue', sans-serif" font-size="14.5" font-weight="500" fill="#4A5B73">Concentric crust, mantle, and dual-layer core</text>
+
+    <!-- Original educational vector illustration -->
+    <g transform="translate(128,176)">
+      <svg width="290" height="290" viewBox="0 0 220 200">
+    <svg viewBox="0 0 220 200" xmlns="http://www.w3.org/2000/svg">
+      <!-- Subtle atmosphere halo -->
+      <circle cx="110" cy="100" r="84" fill="#EBF4FC" stroke="#BFD8F2" stroke-width="1.4" stroke-dasharray="4 3"/>
+      <!-- Outer Earth sphere (ocean blue) -->
+      <circle cx="110" cy="100" r="74" fill="#2B6CB0" stroke="#1A365D" stroke-width="2.6"/>
+      <!-- Stylised continents on visible left-bottom surface -->
+      <path d="M52,72 Q68,62 78,74 Q84,88 72,98 Q62,102 58,114 Q68,124 64,142 Q46,128 42,102 Q42,84 52,72 Z" fill="#4D8B6F"/>
+      <path d="M74,146 Q88,136 102,148 Q106,162 96,170 Q76,166 74,146 Z" fill="#4D8B6F"/>
+      <!-- Cutaway wedge (top-right quadrant) -->
+      <!-- Mantle -->
+      <path d="M110,100 L110,26 A74,74 0 0,1 184,100 Z" fill="#C2410C" stroke="#7C2D12" stroke-width="1.8"/>
+      <!-- Crust rim on cutaway -->
+      <path d="M110,26 A74,74 0 0,1 184,100 L177,100 A67,67 0 0,0 110,33 Z" fill="#475569"/>
+      <!-- Outer mantle (lighter) -->
+      <path d="M110,100 L110,33 A67,67 0 0,1 177,100 Z" fill="#D97706" opacity="0.88"/>
+      <!-- Lower mantle -->
+      <path d="M110,100 L110,48 A52,52 0 0,1 162,100 Z" fill="#B45309"/>
+      <!-- Outer core (molten amber-gold) -->
+      <path d="M110,100 L110,64 A36,36 0 0,1 146,100 Z" fill="#EAB308"/>
+      <!-- Inner core (solid bright core) -->
+      <path d="M110,100 L110,82 A18,18 0 0,1 128,100 Z" fill="#FEF08A" stroke="#CA8A04" stroke-width="1.5"/>
+      <!-- Full inner center dot -->
+      <circle cx="110" cy="100" r="9" fill="#FEF9C3" stroke="#A16207" stroke-width="1.4"/>
+      <!-- Cutaway crisp edge lines -->
+      <line x1="110" y1="26" x2="110" y2="100" stroke="#1E293B" stroke-width="2"/>
+      <line x1="110" y1="100" x2="184" y2="100" stroke="#1E293B" stroke-width="2"/>
+      <!-- Subtle layer indicator labels -->
+      <line x1="154" y1="45" x2="176" y2="30" stroke="#1E293B" stroke-width="1.2"/>
+      <circle cx="154" cy="45" r="2.2" fill="#1E293B"/>
+      <text x="178" y="29" font-family="'Avenir Next', sans-serif" font-size="8.5" font-weight="700" fill="#1E293B">Mantle</text>
+      <line x1="133" y1="77" x2="177" y2="54" stroke="#1E293B" stroke-width="1.2"/>
+      <circle cx="133" cy="77" r="2.2" fill="#1E293B"/>
+      <text x="180" y="56" font-family="'Avenir Next', sans-serif" font-size="8.5" font-weight="700" fill="#1E293B">Core</text>
+      <text x="115" y="19" font-family="'Avenir Next', sans-serif" font-size="8" font-weight="700" fill="#475569">Crust</text>
+    </svg>
+    </svg>
+    </g>
+
+    <!-- Bottom metadata bar (left side) -->
+    <g transform="translate(42,478)">
+      <rect x="0" y="0" width="102" height="28" rx="6" fill="#0F1F3D"/>
+      <text x="51" y="19" text-anchor="middle" font-family="'SF Mono', Menlo, monospace" font-size="14" font-weight="700" letter-spacing="1" fill="#FFFFFF">VC-003</text>
+      <text x="114" y="19" font-family="'SF Mono', Menlo, monospace" font-size="11.5" font-weight="600" fill="#64748B">ID: earth</text>
+      <text x="462" y="19" text-anchor="end" font-family="'Avenir Next', sans-serif" font-size="11.5" font-weight="600" fill="#64748B">85.6 × 54 mm · FRONT</text>
+    </g>
+
+    <!-- Right side: clearly defined replaceable marker area -->
+    <g transform="translate(556,48)">
+      <text x="135" y="14" text-anchor="middle" font-family="'SF Mono', Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#2B6CB0">VISUAL MARKER AREA</text>
+      <text x="135" y="30" text-anchor="middle" font-family="'Avenir Next', sans-serif" font-size="10.5" font-weight="500" fill="#4A5B73">Replaceable tracking target zone</text>
+
+      <!-- Marker box 270 x 270 (27 mm × 27 mm inside 29 mm zone) -->
+      <rect x="0" y="48" width="270" height="270" rx="10" fill="#FFFFFF" stroke="#2B6CB0" stroke-width="2" stroke-dasharray="9 6"/>
+
+      <!-- Crisp optical registration corner brackets -->
+      <path d="M18,86 L18,66 L38,66" fill="none" stroke="#0F1F3D" stroke-width="4" stroke-linecap="square"/>
+      <path d="M232,66 L252,66 L252,86" fill="none" stroke="#0F1F3D" stroke-width="4" stroke-linecap="square"/>
+      <path d="M18,280 L18,300 L38,300" fill="none" stroke="#0F1F3D" stroke-width="4" stroke-linecap="square"/>
+      <path d="M232,300 L252,300 L252,280" fill="none" stroke="#0F1F3D" stroke-width="4" stroke-linecap="square"/>
+
+      <!-- Minimal neutral placeholder reticle (NOT a fake tracking pattern) -->
+      <circle cx="135" cy="183" r="46" fill="none" stroke="#CBD5E1" stroke-width="1.8" stroke-dasharray="4 4"/>
+      <line x1="135" y1="120" x2="135" y2="246" stroke="#E2E8F0" stroke-width="1.4"/>
+      <line x1="72" y1="183" x2="198" y2="183" stroke="#E2E8F0" stroke-width="1.4"/>
+      <rect x="103" y="151" width="64" height="64" rx="8" fill="#EEF5FC" stroke="#2B6CB0" stroke-width="1.6"/>
+      <text x="135" y="180" text-anchor="middle" font-family="'SF Mono', Menlo, monospace" font-size="14" font-weight="700" fill="#2B6CB0">VC-003</text>
+      <text x="135" y="198" text-anchor="middle" font-family="'SF Mono', Menlo, monospace" font-size="9" font-weight="600" fill="#4A5B73">MARKER</text>
+
+      <!-- Honest status note below marker box -->
+      <rect x="0" y="340" width="270" height="68" rx="8" fill="#FFFFFF" stroke="#D5DCE6" stroke-width="1.2"/>
+      <circle cx="18" cy="361" r="4.5" fill="#C46A2B"/>
+      <text x="30" y="365" font-family="'Avenir Next', sans-serif" font-size="11" font-weight="700" fill="#0F1F3D">Status: Provisional Layout</text>
+      <text x="14" y="383" font-family="'Avenir Next', sans-serif" font-size="10.2" fill="#4A5B73">Quest 3 optical target to be inserted</text>
+      <text x="14" y="397" font-family="'Avenir Next', sans-serif" font-size="10.2" fill="#4A5B73">after HP Victus tracking validation.</text>
+
+      <!-- Card ID echo -->
+      <text x="135" y="454" text-anchor="middle" font-family="'SF Mono', Menlo, monospace" font-size="11" font-weight="600" letter-spacing="0.8" fill="#4A5B73">KEEP CLEAR · NO GLOSS LAMINATION</text>
+    </g>
+  </g>
+  <!-- Crisp trim outline -->
+  <rect x="0.75" y="0.75" width="854.5" height="538.5" rx="31" fill="none" stroke="#B8C5D6" stroke-width="1.5"/>
+</svg>

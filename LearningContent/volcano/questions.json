@@ -1,0 +1,278 @@
+{
+  "schema_version": "1.0.0-draft",
+  "module_id": "volcano",
+  "card_id": "VC-005",
+  "total_questions": 20,
+  "questions": [
+    {
+      "question_id": "VC-005-Q01",
+      "module_id": "volcano",
+      "difficulty": "easy",
+      "question_type": "multiple_choice",
+      "question": "What is molten rock called while it is still beneath Earth's surface?",
+      "options": ["Lava", "Magma", "Basalt", "Ash"],
+      "correct_answer": "Magma",
+      "explanation": "Molten rock underground is magma; once it reaches the surface, it becomes lava.",
+      "related_component_id": "volcano.magma-chamber",
+      "reference_source": "USGS: About Volcanoes"
+    },
+    {
+      "question_id": "VC-005-Q02",
+      "module_id": "volcano",
+      "difficulty": "easy",
+      "question_type": "multiple_choice",
+      "question": "Roughly what share of Earth's active volcanoes sit around the Pacific 'Ring of Fire'?",
+      "options": ["10%", "25%", "50%", "75%"],
+      "correct_answer": "75%",
+      "explanation": "Subduction zones ringing the Pacific Ocean generate the majority of active volcanoes.",
+      "related_component_id": null,
+      "reference_source": "USGS: About Volcanoes"
+    },
+    {
+      "question_id": "VC-005-Q03",
+      "module_id": "volcano",
+      "difficulty": "easy",
+      "question_type": "multiple_choice",
+      "question": "Which is India's only confirmed active volcano?",
+      "options": ["Mount Abu", "Barren Island", "Deccan Traps", "Nilgiri Peak"],
+      "correct_answer": "Barren Island",
+      "explanation": "Barren Island lies in the Andaman Sea along the subduction boundary east of India.",
+      "related_component_id": "volcano.strata",
+      "reference_source": "Smithsonian Global Volcanism Program"
+    },
+    {
+      "question_id": "VC-005-Q04",
+      "module_id": "volcano",
+      "difficulty": "medium",
+      "question_type": "multiple_choice",
+      "question": "Which type of volcano forms tall steep cones built from alternating layers of hardened lava and ash?",
+      "options": ["Shield volcano", "Stratovolcano", "Ocean ridge", "Sand dune"],
+      "correct_answer": "Stratovolcano",
+      "explanation": "Composite volcanoes (stratovolcanoes) accumulate stacked layers (strata) over repeated eruptions.",
+      "related_component_id": "volcano.strata",
+      "reference_source": "USGS: About Volcanoes"
+    },
+    {
+      "question_id": "VC-005-Q05",
+      "module_id": "volcano",
+      "difficulty": "medium",
+      "question_type": "multiple_choice",
+      "question": "Which volcanic hazard is a fast-moving, ground-hugging mixture of superheated gas, ash, and rock fragments?",
+      "options": ["Lava dome", "Pyroclastic flow", "Caldera lake", "Side vent"],
+      "correct_answer": "Pyroclastic flow",
+      "explanation": "Pyroclastic flows can race downhill above 100 km/h and are the deadliest explosive hazard.",
+      "related_component_id": "volcano.pyroclastic-flow",
+      "reference_source": "USGS: About Volcanoes"
+    },
+    {
+      "question_id": "VC-005-Q06",
+      "module_id": "volcano",
+      "difficulty": "hard",
+      "question_type": "multiple_choice",
+      "question": "What huge collapsed depression forms when a volcano empties a vast magma chamber and its summit caves in?",
+      "options": ["Conduit", "Caldera", "Sill", "Basalt ridge"],
+      "correct_answer": "Caldera",
+      "explanation": "Unlike a small eruption crater, a caldera forms by structural collapse over a drained reservoir.",
+      "related_component_id": "volcano.crater",
+      "reference_source": "USGS: About Volcanoes"
+    },
+    {
+      "question_id": "VC-005-Q07",
+      "module_id": "volcano",
+      "difficulty": "easy",
+      "question_type": "true_false",
+      "question": "True or False: Magma and lava are completely different chemical substances.",
+      "options": ["True", "False"],
+      "correct_answer": "False",
+      "explanation": "They are the same molten rock; the term changes strictly based on whether it is underground or erupted.",
+      "related_component_id": "volcano.lava-flow",
+      "reference_source": "USGS: About Volcanoes"
+    },
+    {
+      "question_id": "VC-005-Q08",
+      "module_id": "volcano",
+      "difficulty": "easy",
+      "question_type": "true_false",
+      "question": "True or False: A dormant volcano is permanently extinct and can never erupt again.",
+      "options": ["True", "False"],
+      "correct_answer": "False",
+      "explanation": "Dormant volcanoes are resting and may reawaken decades or centuries later.",
+      "related_component_id": "volcano.magma-chamber",
+      "reference_source": "USGS: About Volcanoes"
+    },
+    {
+      "question_id": "VC-005-Q09",
+      "module_id": "volcano",
+      "difficulty": "medium",
+      "question_type": "true_false",
+      "question": "True or False: Weathered volcanic ash can create highly fertile soil for farming.",
+      "options": ["True", "False"],
+      "correct_answer": "True",
+      "explanation": "Volcanic materials supply rich potassium, phosphorus, and trace minerals as they weather.",
+      "related_component_id": "volcano.ash-plume",
+      "reference_source": "USGS: About Volcanoes"
+    },
+    {
+      "question_id": "VC-005-Q10",
+      "module_id": "volcano",
+      "difficulty": "medium",
+      "question_type": "true_false",
+      "question": "True or False: Volcanoes can form away from plate boundaries over deep mantle hotspots like Hawaii.",
+      "options": ["True", "False"],
+      "correct_answer": "True",
+      "explanation": "Stationary mantle plumes can burn through moving tectonic plates, building island chains.",
+      "related_component_id": "volcano.lava-flow",
+      "reference_source": "Smithsonian Global Volcanism Program"
+    },
+    {
+      "question_id": "VC-005-Q11",
+      "module_id": "volcano",
+      "difficulty": "easy",
+      "question_type": "identify_structure",
+      "question": "Identify the structure: the bowl-shaped depression at the summit surrounding the main vent.",
+      "options": ["Crater", "Magma chamber", "Conduit", "Pyroclastic flow"],
+      "correct_answer": "Crater",
+      "explanation": "A crater funnels erupted lava, ash, and gas upward at the volcano's peak.",
+      "related_component_id": "volcano.crater",
+      "reference_source": "USGS: About Volcanoes"
+    },
+    {
+      "question_id": "VC-005-Q12",
+      "module_id": "volcano",
+      "difficulty": "easy",
+      "question_type": "identify_structure",
+      "question": "Identify the structure: the vertical underground pipe connecting the magma chamber to the crater.",
+      "options": ["Ash plume", "Main conduit", "Lava flow", "Strata"],
+      "correct_answer": "Main conduit",
+      "explanation": "Rising magma travels up the main conduit toward the surface vent.",
+      "related_component_id": "volcano.conduit",
+      "reference_source": "USGS: About Volcanoes"
+    },
+    {
+      "question_id": "VC-005-Q13",
+      "module_id": "volcano",
+      "difficulty": "medium",
+      "question_type": "identify_structure",
+      "question": "Identify the structure: a smaller side fracture allowing magma to escape through a volcano's flank.",
+      "options": ["Secondary vent", "Magma chamber", "Crater", "Inner core"],
+      "correct_answer": "Secondary vent",
+      "explanation": "Secondary vents relieve internal pressure and can form smaller parasitic cones.",
+      "related_component_id": "volcano.side-vent",
+      "reference_source": "USGS: About Volcanoes"
+    },
+    {
+      "question_id": "VC-005-Q14",
+      "module_id": "volcano",
+      "difficulty": "medium",
+      "question_type": "identify_structure",
+      "question": "Identify the structure: the towering column of fine rock glass, steam, and gases rising into the sky.",
+      "options": ["Lava flow", "Ash & gas plume", "Conduit", "Strata"],
+      "correct_answer": "Ash & gas plume",
+      "explanation": "High-altitude ash plumes contain abrasive silicate particles hazardous to jet engines.",
+      "related_component_id": "volcano.ash-plume",
+      "reference_source": "USGS: About Volcanoes"
+    },
+    {
+      "question_id": "VC-005-Q15",
+      "module_id": "volcano",
+      "difficulty": "medium",
+      "question_type": "conceptual",
+      "question": "Why are eruptions with thick, silica-rich magma much more explosive than runny basalt eruptions?",
+      "options": [
+        "Thick magma traps expanding gas bubbles until pressure breaks violently",
+        "Basalt magma contains no heat",
+        "Silica freezes water into ice immediately",
+        "Thin magma cannot rise through conduits"
+      ],
+      "correct_answer": "Thick magma traps expanding gas bubbles until pressure breaks violently",
+      "explanation": "High viscosity impedes gas escape, building explosive overpressure near the surface.",
+      "related_component_id": "volcano.magma-chamber",
+      "reference_source": "USGS: About Volcanoes"
+    },
+    {
+      "question_id": "VC-005-Q16",
+      "module_id": "volcano",
+      "difficulty": "hard",
+      "question_type": "conceptual",
+      "question": "Why does a soda bottle fizzing when shaken resemble a volcanic eruption?",
+      "options": [
+        "Both cool rapidly in sunlight",
+        "Sudden pressure release lets dissolved gas expand rapidly and propel liquid upward",
+        "Both are powered by magnetic fields",
+        "Both happen only under oceans"
+      ],
+      "correct_answer": "Sudden pressure release lets dissolved gas expand rapidly and propel liquid upward",
+      "explanation": "As magma rises, lower pressure causes dissolved water vapor and CO₂ to form bubbles driving the eruption.",
+      "related_component_id": "volcano.conduit",
+      "reference_source": "USGS: About Volcanoes"
+    },
+    {
+      "question_id": "VC-005-Q17",
+      "module_id": "volcano",
+      "difficulty": "hard",
+      "question_type": "conceptual",
+      "question": "Why do volcanoes release large amounts of sulfur dioxide (SO₂) gas that can briefly cool global temperatures?",
+      "options": [
+        "SO₂ freezes oceans directly",
+        "SO₂ forms reflective sulfate aerosols in the stratosphere that scatter sunlight",
+        "SO₂ absorbs Earth's magnetic field",
+        "SO₂ turns clouds into solid basalt"
+      ],
+      "correct_answer": "SO₂ forms reflective sulfate aerosols in the stratosphere that scatter sunlight",
+      "explanation": "Major explosive eruptions inject aerosols into the stratosphere, reflecting incoming solar radiation for months to years.",
+      "related_component_id": "volcano.ash-plume",
+      "reference_source": "USGS: About Volcanoes"
+    },
+    {
+      "question_id": "VC-005-Q18",
+      "module_id": "volcano",
+      "difficulty": "easy",
+      "question_type": "application",
+      "question": "Why do airlines reroute commercial jets around large volcanic ash plumes?",
+      "options": [
+        "Ash melts inside hot jet engines and coats turbine blades, risking flameout",
+        "Ash increases GPS accuracy too much",
+        "Ash makes airplanes float higher automatically",
+        "Ash turns jet fuel into water"
+      ],
+      "correct_answer": "Ash melts inside hot jet engines and coats turbine blades, risking flameout",
+      "explanation": "Volcanic ash consists of sharp glassy rock fragments with melting points below turbine temperatures.",
+      "related_component_id": "volcano.ash-plume",
+      "reference_source": "USGS: About Volcanoes"
+    },
+    {
+      "question_id": "VC-005-Q19",
+      "module_id": "volcano",
+      "difficulty": "medium",
+      "question_type": "application",
+      "question": "A volcano observatory detects rising swarms of small earthquakes and subtle ground swelling. What does this usually indicate?",
+      "options": [
+        "Heavy rain is coming",
+        "Fresh magma is moving upward and pressurizing the chamber",
+        "The volcano has just become extinct",
+        "Earth's inner core stopped spinning"
+      ],
+      "correct_answer": "Fresh magma is moving upward and pressurizing the chamber",
+      "explanation": "Seismic tremors and tiltmeter/GPS inflation are key early-warning signs of magma ascent.",
+      "related_component_id": "volcano.magma-chamber",
+      "reference_source": "USGS: About Volcanoes"
+    },
+    {
+      "question_id": "VC-005-Q20",
+      "module_id": "volcano",
+      "difficulty": "medium",
+      "question_type": "application",
+      "question": "Even though volcanoes carry risks, why have millions of people historically settled near their flanks?",
+      "options": [
+        "Constant snowstorms preserve crops",
+        "Mineral-rich volcanic soils support highly productive agriculture",
+        "Volcanoes stop all earthquakes permanently",
+        "Lava cools into drinking water"
+      ],
+      "correct_answer": "Mineral-rich volcanic soils support highly productive agriculture",
+      "explanation": "Weathered volcanic deposits yield fertile farmland and geothermal energy potential.",
+      "related_component_id": "volcano.lava-flow",
+      "reference_source": "Smithsonian Global Volcanism Program"
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "schema_version": "1.0.0-draft",
+  "card_id": "VC-002",
+  "module_id": "heart",
+  "title": "Human Heart",
+  "title_te": "మానవ గుండె",
+  "category": "Anatomy · Cardiology",
+  "document_count": 12,
+  "faq_count": 15,
+  "documents": [
+    {
+      "doc_id": "VC-002-DOC-INTRO",
+      "card_id": "VC-002",
+      "module_id": "heart",
+      "component_id": null,
+      "doc_type": "overview",
+      "title": "Human Heart — Overview",
+      "content_en": "The human heart is a fist-sized, muscular organ located slightly left of the center of the chest. It contains four chambers—two upper atria and two lower ventricles—and acts as a double pump: the right side sends oxygen-poor blood to the lungs, while the left side pumps oxygen-rich blood throughout the entire body.",
+      "content_te": "మానవ గుండె ఛాతీ మధ్యలో కొంచెం ఎడమవైపున ఉండే పిడికిలి పరిమాణంలోని కండరాల అవయవం. ఇందులో నాలుగు గదులు (రెండు పై ఆట్రియా మరియు రెండు దిగువ వెంట్రికల్స్) ఉంటాయి. ఇది రెండు పంపుల వలె పనిచేస్తుంది: కుడి వైపు ఆక్సిజన్ తక్కువ రక్తాన్ని ఊపిరితిత్తులకు పంపుతుంది, ఎడమ వైపు ఆక్సిజన్ సమృద్ధిగా ఉన్న రక్తాన్ని శరీరమంతా పంపుతుంది.",
+      "source_title": "Anatomy and Physiology 2e — Section 19.1 Heart Anatomy",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+      "source_publisher": "OpenStax (Rice University)"
+    },
+    {
+      "doc_id": "VC-002-DOC-C01",
+      "card_id": "VC-002",
+      "module_id": "heart",
+      "component_id": "heart.right-atrium",
+      "doc_type": "component",
+      "title": "Right Atrium",
+      "title_te": "కుడి కర్ణిక (రైట్ ఆట్రియం)",
+      "content_en": "The upper-right receiving chamber of the heart that collects returning oxygen-poor blood from the superior and inferior vena cava. Function: Collects venous blood from the body and delivers it through the tricuspid valve into the right ventricle.",
+      "content_te": "శరీరం నుండి తిరిగి వచ్చే ఆక్సిజన్ తక్కువ రక్తాన్ని సేకరించే పై కుడి గది. పని: రక్తాన్ని సేకరించి ట్రైకస్పిడ్ కవాటం ద్వారా కుడి జఠరికలోకి పంపుతుంది.",
+      "source_title": "Anatomy and Physiology 2e — Section 19.1 Heart Anatomy",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+      "source_publisher": "OpenStax (Rice University)"
+    },
+    {
+      "doc_id": "VC-002-DOC-C02",
+      "card_id": "VC-002",
+      "module_id": "heart",
+      "component_id": "heart.right-ventricle",
+      "doc_type": "component",
+      "title": "Right Ventricle",
+      "title_te": "కుడి జఠరిక (రైట్ వెంట్రికల్)",
+      "content_en": "The lower-right muscular chamber positioned beneath the right atrium with a moderately thick wall. Function: Pumps oxygen-poor blood through the pulmonary valve and pulmonary artery to the lungs for oxygenation.",
+      "content_te": "కుడి కర్ణిక కింద ఉండే దిగువ కుడి కండరాల గది. పని: ఆక్సిజన్ కోసం ఆక్సిజన్ తక్కువ రక్తాన్ని పల్మనరీ ధమని ద్వారా ఊపిరితిత్తులకు పంపుతుంది.",
+      "source_title": "Anatomy and Physiology 2e — Section 19.1 Heart Anatomy",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+      "source_publisher": "OpenStax (Rice University)"
+    },
+    {
+      "doc_id": "VC-002-DOC-C03",
+      "card_id": "VC-002",
+      "module_id": "heart",
+      "component_id": "heart.left-atrium",
+      "doc_type": "component",
+      "title": "Left Atrium",
+      "title_te": "ఎడమ కర్ణిక (లెఫ్ట్ ఆట్రియం)",
+      "content_en": "The upper-left chamber receiving freshly oxygenated blood returning from the lungs via four pulmonary veins. Function: Holds oxygenated blood briefly and sends it through the mitral (bicuspid) valve into the left ventricle.",
+      "content_te": "ఊపిరితిత్తుల నుండి పల్మనరీ సిరల ద్వారా ఆక్సిజన్ నిండిన రక్తాన్ని స్వీకరించే పై ఎడమ గది. పని: శుద్ధి అయిన రక్తాన్ని మైట్రల్ కవాటం ద్వారా ఎడమ జఠరికలోకి పంపుతుంది.",
+      "source_title": "Anatomy and Physiology 2e — Section 19.1 Heart Anatomy",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+      "source_publisher": "OpenStax (Rice University)"
+    },
+    {
+      "doc_id": "VC-002-DOC-C04",
+      "card_id": "VC-002",
+      "module_id": "heart",
+      "component_id": "heart.left-ventricle",
+      "doc_type": "component",
+      "title": "Left Ventricle",
+      "title_te": "ఎడమ జఠరిక (లెఫ్ట్ వెంట్రికల్)",
+      "content_en": "The thickest, strongest muscular chamber of the heart, forming the lower-left apex. Function: Generates high pressure to pump oxygen-rich blood through the aortic valve and aorta to the entire body.",
+      "content_te": "గుండెలో అతి మందమైన మరియు బలమైన కండరాల గోడ గల దిగువ ఎడమ గది. పని: అధిక పీడనాన్ని ఉత్పత్తి చేసి ఆక్సిజన్ సమృద్ధి రక్తాన్ని మహాధమని ద్వారా శరీరమంతా పంపుతుంది.",
+      "source_title": "Anatomy and Physiology 2e — Section 19.1 Heart Anatomy",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+      "source_publisher": "OpenStax (Rice University)"
+    },
+    {
+      "doc_id": "VC-002-DOC-C05",
+      "card_id": "VC-002",
+      "module_id": "heart",
+      "component_id": "heart.aorta",
+      "doc_type": "component",
+      "title": "Aorta",
+      "title_te": "మహాధమని (అయోర్టా)",
+      "content_en": "The largest elastic artery in the human body, arching upward from the left ventricle before descending toward the abdomen. Function: Distributes oxygenated blood under high pressure to coronary arteries, the brain, limbs, and internal organs.",
+      "content_te": "ఎడమ జఠరిక నుండి మొదలయ్యే మానవ శరీరంలోని అతి పెద్ద ధమని. పని: మెదడు, అవయవాలు మరియు శరీర భాగాలన్నింటికీ ఆక్సిజన్ గల రక్తాన్ని సరఫరా చేస్తుంది.",
+      "source_title": "Anatomy and Physiology 2e — Section 19.1 Heart Anatomy",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+      "source_publisher": "OpenStax (Rice University)"
+    },
+    {
+      "doc_id": "VC-002-DOC-C06",
+      "card_id": "VC-002",
+      "module_id": "heart",
+      "component_id": "heart.vena-cava",
+      "doc_type": "component",
+      "title": "Superior & Inferior Vena Cava",
+      "title_te": "మహా సిరలు (వీనా కావా)",
+      "content_en": "The two largest veins returning low-oxygen blood from the upper and lower body directly into the right atrium. Function: Complete the systemic venous return so blood can be re-oxygenated by the lungs.",
+      "content_te": "శరీర పై మరియు దిగువ భాగాల నుండి ఆక్సిజన్ తక్కువ రక్తాన్ని కుడి కర్ణికలోకి తీసుకువచ్చే పెద్ద సిరలు. పని: రక్తం తిరిగి ఊపిరితిత్తులలో శుద్ధి కావడానికి దానిని గుండెకు చేర్చుతాయి.",
+      "source_title": "Anatomy and Physiology 2e — Section 19.1 Heart Anatomy",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+      "source_publisher": "OpenStax (Rice University)"
+    },
+    {
+      "doc_id": "VC-002-DOC-C07",
+      "card_id": "VC-002",
+      "module_id": "heart",
+      "component_id": "heart.pulmonary-artery",
+      "doc_type": "component",
+      "title": "Pulmonary Artery",
+      "title_te": "పుపుస ధమని (పల్మనరీ ఆర్టరీ)",
+      "content_en": "The vessel exiting the right ventricle that branches into left and right arteries toward each lung. Function: Carries oxygen-poor blood away from the heart to the lungs so carbon dioxide can be exchanged for oxygen.",
+      "content_te": "కుడి జఠరిక నుండి బయలుదేరి రెండు ఊపిరితిత్తులకు వెళ్లే రక్తనాళం. పని: కార్బన్ డయాక్సైడ్‌ను వదిలి ఆక్సిజన్‌ను పొందడానికి ఆక్సిజన్ తక్కువ రక్తాన్ని ఊపిరితిత్తులకు తీసుకెళ్తుంది.",
+      "source_title": "Anatomy and Physiology 2e — Section 19.1 Heart Anatomy",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+      "source_publisher": "OpenStax (Rice University)"
+    },
+    {
+      "doc_id": "VC-002-DOC-C08",
+      "card_id": "VC-002",
+      "module_id": "heart",
+      "component_id": "heart.valves",
+      "doc_type": "component",
+      "title": "Heart Valves",
+      "title_te": "గుండె కవాటాలు (వాల్వ్స్)",
+      "content_en": "Four one-way fibrous flaps: tricuspid, pulmonary, mitral (bicuspid), and aortic valves. Function: Ensure unidirectional blood flow and prevent backward leakage; their closing produces the familiar 'lub-dub' sound.",
+      "content_te": "ఒకే దిశలో తెరుచుకునే నాలుగు కవాటాలు: ట్రైకస్పిడ్, పల్మనరీ, మైట్రల్ మరియు అయోర్టిక్. పని: రక్తం వెనక్కి ప్రవహించకుండా కాపాడతాయి; ఇవి మూసుకునే శబ్దమే 'లబ్-డబ్' గుండె చప్పుడు.",
+      "source_title": "Anatomy and Physiology 2e — Section 19.1 Heart Anatomy",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+      "source_publisher": "OpenStax (Rice University)"
+    },
+    {
+      "doc_id": "VC-002-DOC-M01",
+      "card_id": "VC-002",
+      "module_id": "heart",
+      "component_id": null,
+      "doc_type": "misconception_correction",
+      "title": "Myth: Deoxygenated blood inside human veins is actually blue.",
+      "content_en": "Common misconception: 'Deoxygenated blood inside human veins is actually blue.' Correction: Human blood is always red—bright red when oxygen-rich and darker burgundy red when oxygen-poor. Textbooks use blue only as a color-coding convention.",
+      "content_te": "అపోహకు వివరణ: మానవ రక్తం ఎప్పుడూ ఎరుపు రంగులోనే ఉంటుంది; పుస్తకాలలో సులభంగా అర్థం కావడానికి మాత్రమే నీలం రంగును వాడతారు.",
+      "source_title": "Anatomy and Physiology 2e — Section 19.1 Heart Anatomy",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+      "source_publisher": "OpenStax (Rice University)"
+    },
+    {
+      "doc_id": "VC-002-DOC-M02",
+      "card_id": "VC-002",
+      "module_id": "heart",
+      "component_id": null,
+      "doc_type": "misconception_correction",
+      "title": "Myth: All arteries carry oxygen-rich blood and all veins carry oxygen-poor blood.",
+      "content_en": "Common misconception: 'All arteries carry oxygen-rich blood and all veins carry oxygen-poor blood.' Correction: Arteries carry blood away from the heart and veins carry blood toward it; the pulmonary artery carries oxygen-poor blood and pulmonary veins carry oxygen-rich blood.",
+      "content_te": "అపోహకు వివరణ: ధమనులు గుండె నుండి రక్తాన్ని బయటకు తీసుకెళ్తాయి, సిరలు గుండెకు తెస్తాయి. పుపుస ధమని-సిరలలో ఆక్సిజన్ స్థితి విరుద్ధంగా ఉంటుంది.",
+      "source_title": "Anatomy and Physiology 2e — Section 19.1 Heart Anatomy",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+      "source_publisher": "OpenStax (Rice University)"
+    },
+    {
+      "doc_id": "VC-002-DOC-M03",
+      "card_id": "VC-002",
+      "module_id": "heart",
+      "component_id": null,
+      "doc_type": "misconception_correction",
+      "title": "Myth: The heart sits entirely on the left side of the chest.",
+      "content_en": "Common misconception: 'The heart sits entirely on the left side of the chest.' Correction: Most of the heart rests near the midline behind the sternum, with only its pointed apex tilted slightly toward the left.",
+      "content_te": "అపోహకు వివరణ: గుండె ఛాతీ మధ్యలో ఉండి, దాని కింది కోణభాగం మాత్రమే కొద్దిగా ఎడమవైపు వంగి ఉంటుంది.",
+      "source_title": "Anatomy and Physiology 2e — Section 19.1 Heart Anatomy",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+      "source_publisher": "OpenStax (Rice University)"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Atrium",
+      "term_te": "కర్ణిక (ఆట్రియం)",
+      "definition_en": "One of the two upper chambers of the heart that receive incoming blood.",
+      "definition_te": "రక్తాన్ని స్వీకరించే గుండె పై భాగం గదులు."
+    },
+    {
+      "term": "Ventricle",
+      "term_te": "జఠరిక (వెంట్రికల్)",
+      "definition_en": "One of the two lower muscular chambers that pump blood out of the heart.",
+      "definition_te": "రక్తాన్ని బయటకు పంపే గుండె దిగువ కండరాల గదులు."
+    },
+    {
+      "term": "Septum",
+      "term_te": "విభాజక గోడ (సెప్టమ్)",
+      "definition_en": "The muscular wall separating the right and left sides of the heart so oxygen-poor and oxygen-rich blood never mix.",
+      "definition_te": "కుడి మరియు ఎడమ గదులను వేరు చేసి రక్తాలు కలవకుండా చూసే గోడ."
+    },
+    {
+      "term": "Pulmonary Circulation",
+      "term_te": "పుపుస రక్త ప్రసరణ",
+      "definition_en": "The short blood loop from the right ventricle to the lungs and back to the left atrium.",
+      "definition_te": "కుడి జఠరిక నుండి ఊపిరితిత్తులకు, అక్కడి నుండి ఎడమ కర్ణికకు సాగే రక్త మార్గం."
+    },
+    {
+      "term": "SA Node (Pacemaker)",
+      "term_te": "ఎస్‌ఏ నోడ్ (పేస్‌మేకర్)",
+      "definition_en": "A specialized cluster of cells in the right atrium that initiates each heartbeat's electrical impulse.",
+      "definition_te": "ప్రతి గుండె చప్పుడుకు విద్యుత్ సంకేతాన్ని ప్రారంభించే కణ సముదాయం."
+    }
+  ],
+  "references": [
+    {
+      "title": "Anatomy and Physiology 2e — Section 19.1 Heart Anatomy",
+      "publisher": "OpenStax (Rice University)",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+      "license_or_access": "CC BY 4.0"
+    },
+    {
+      "title": "How the Heart Works",
+      "publisher": "NHLBI, National Institutes of Health",
+      "url": "https://www.nhlbi.nih.gov/health/heart/blood-flow",
+      "license_or_access": "Public Domain (US Government)"
+    }
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "schema_version": "1.0.0-draft",
+  "module_id": "earth",
+  "card_id": "VC-003",
+  "total_questions": 20,
+  "questions": [
+    {
+      "question_id": "VC-003-Q01",
+      "module_id": "earth",
+      "difficulty": "easy",
+      "question_type": "multiple_choice",
+      "question": "Which is the correct order of Earth's main compositional layers from outside to center?",
+      "options": [
+        "Crust → Mantle → Outer Core → Inner Core",
+        "Mantle → Crust → Inner Core → Outer Core",
+        "Crust → Outer Core → Mantle → Inner Core",
+        "Inner Core → Outer Core → Mantle → Crust"
+      ],
+      "correct_answer": "Crust → Mantle → Outer Core → Inner Core",
+      "explanation": "From the surface inward, Earth transitions from thin crust to thick mantle, liquid outer core, and solid inner core.",
+      "related_component_id": "earth.crust",
+      "reference_source": "USGS: Inside the Earth"
+    },
+    {
+      "question_id": "VC-003-Q02",
+      "module_id": "earth",
+      "difficulty": "easy",
+      "question_type": "multiple_choice",
+      "question": "Which layer makes up about 84% of Earth's total volume?",
+      "options": ["Crust", "Mantle", "Outer core", "Inner core"],
+      "correct_answer": "Mantle",
+      "explanation": "Extending down to roughly 2,890 km, the mantle holds the vast majority of Earth's volume.",
+      "related_component_id": "earth.lower-mantle",
+      "reference_source": "USGS: Inside the Earth"
+    },
+    {
+      "question_id": "VC-003-Q03",
+      "module_id": "earth",
+      "difficulty": "medium",
+      "question_type": "multiple_choice",
+      "question": "Which two metals primarily compose Earth's outer and inner cores?",
+      "options": ["Silicon and oxygen", "Iron and nickel", "Aluminum and calcium", "Gold and silver"],
+      "correct_answer": "Iron and nickel",
+      "explanation": "Density measurements and metallic meteorites indicate an iron-nickel alloy core.",
+      "related_component_id": "earth.outer-core",
+      "reference_source": "NASA Science: Earth Facts"
+    },
+    {
+      "question_id": "VC-003-Q04",
+      "module_id": "earth",
+      "difficulty": "medium",
+      "question_type": "multiple_choice",
+      "question": "Which Earth layer is entirely liquid?",
+      "options": ["Continental crust", "Lower mantle", "Outer core", "Inner core"],
+      "correct_answer": "Outer core",
+      "explanation": "Seismic shear waves stop at the outer core boundary because it is molten iron-nickel.",
+      "related_component_id": "earth.outer-core",
+      "reference_source": "USGS: Inside the Earth"
+    },
+    {
+      "question_id": "VC-003-Q05",
+      "module_id": "earth",
+      "difficulty": "medium",
+      "question_type": "multiple_choice",
+      "question": "How is continental crust different from oceanic crust?",
+      "options": [
+        "Continental crust is much thicker and less dense",
+        "Oceanic crust is thicker and made mostly of granite",
+        "They have identical thickness everywhere",
+        "Oceanic crust is completely liquid"
+      ],
+      "correct_answer": "Continental crust is much thicker and less dense",
+      "explanation": "Continental crust averages 30–70 km thick; oceanic crust is denser basalt averaging only 5–10 km.",
+      "related_component_id": "earth.crust",
+      "reference_source": "USGS: Inside the Earth"
+    },
+    {
+      "question_id": "VC-003-Q06",
+      "module_id": "earth",
+      "difficulty": "hard",
+      "question_type": "multiple_choice",
+      "question": "What boundary separates Earth's crust from the underlying mantle?",
+      "options": ["Gutenberg discontinuity", "Moho discontinuity", "Lehmann boundary", "Equator"],
+      "correct_answer": "Moho discontinuity",
+      "explanation": "The Mohorovičić (Moho) discontinuity marks a sharp jump in seismic wave velocity between crust and mantle.",
+      "related_component_id": "earth.upper-mantle",
+      "reference_source": "USGS: Inside the Earth"
+    },
+    {
+      "question_id": "VC-003-Q07",
+      "module_id": "earth",
+      "difficulty": "easy",
+      "question_type": "true_false",
+      "question": "True or False: Humans have successfully drilled all the way into Earth's outer core.",
+      "options": ["True", "False"],
+      "correct_answer": "False",
+      "explanation": "The deepest borehole reached only ~12.2 km—less than 0.2% of Earth's ~6,371 km radius.",
+      "related_component_id": "earth.crust",
+      "reference_source": "USGS: Inside the Earth"
+    },
+    {
+      "question_id": "VC-003-Q08",
+      "module_id": "earth",
+      "difficulty": "easy",
+      "question_type": "true_false",
+      "question": "True or False: Earth's entire mantle is a liquid ocean of magma.",
+      "options": ["True", "False"],
+      "correct_answer": "False",
+      "explanation": "The mantle is overwhelmingly hot solid rock that deforms and convects slowly over millions of years.",
+      "related_component_id": "earth.lower-mantle",
+      "reference_source": "USGS: Inside the Earth"
+    },
+    {
+      "question_id": "VC-003-Q09",
+      "module_id": "earth",
+      "difficulty": "medium",
+      "question_type": "true_false",
+      "question": "True or False: Seismic S-waves can pass straight through the liquid outer core.",
+      "options": ["True", "False"],
+      "correct_answer": "False",
+      "explanation": "S-waves require shear strength and cannot propagate through liquids.",
+      "related_component_id": "earth.outer-core",
+      "reference_source": "USGS: Inside the Earth"
+    },
+    {
+      "question_id": "VC-003-Q10",
+      "module_id": "earth",
+      "difficulty": "medium",
+      "question_type": "true_false",
+      "question": "True or False: The inner core stays solid despite temperatures around 5,000–6,000 °C because of extreme pressure.",
+      "options": ["True", "False"],
+      "correct_answer": "True",
+      "explanation": "Crushing pressure raises the melting point of iron-nickel so the inner core remains solid.",
+      "related_component_id": "earth.inner-core",
+      "reference_source": "NASA Science: Earth Facts"
+    },
+    {
+      "question_id": "VC-003-Q11",
+      "module_id": "earth",
+      "difficulty": "easy",
+      "question_type": "identify_structure",
+      "question": "Identify the structure: the rigid shell combining the crust and uppermost mantle that forms tectonic plates.",
+      "options": ["Lithosphere", "Outer core", "Inner core", "Lower mantle"],
+      "correct_answer": "Lithosphere",
+      "explanation": "Tectonic plates are broken slabs of the rigid lithosphere.",
+      "related_component_id": "earth.lithosphere",
+      "reference_source": "USGS: Inside the Earth"
+    },
+    {
+      "question_id": "VC-003-Q12",
+      "module_id": "earth",
+      "difficulty": "easy",
+      "question_type": "identify_structure",
+      "question": "Identify the structure: the thin solid outer rock skin where humans, forests, and oceans exist.",
+      "options": ["Crust", "Asthenosphere", "Outer core", "Inner core"],
+      "correct_answer": "Crust",
+      "explanation": "The crust is Earth's thinnest outer layer supporting continents, oceans, and life.",
+      "related_component_id": "earth.crust",
+      "reference_source": "NASA Science: Earth Facts"
+    },
+    {
+      "question_id": "VC-003-Q13",
+      "module_id": "earth",
+      "difficulty": "medium",
+      "question_type": "identify_structure",
+      "question": "Identify the structure: the hot, ductile upper-mantle zone allowing tectonic plates to slide above it.",
+      "options": ["Asthenosphere", "Inner core", "Continental crust", "Outer core"],
+      "correct_answer": "Asthenosphere",
+      "explanation": "The partially ductile asthenosphere deforms slowly beneath rigid lithospheric plates.",
+      "related_component_id": "earth.asthenosphere",
+      "reference_source": "USGS: Inside the Earth"
+    },
+    {
+      "question_id": "VC-003-Q14",
+      "module_id": "earth",
+      "difficulty": "medium",
+      "question_type": "identify_structure",
+      "question": "Identify the structure: the solid metallic sphere roughly 1,220 km in radius at Earth's very center.",
+      "options": ["Upper mantle", "Inner core", "Outer core", "Lithosphere"],
+      "correct_answer": "Inner core",
+      "explanation": "The inner core is the dense solid iron-nickel center of the planet.",
+      "related_component_id": "earth.inner-core",
+      "reference_source": "NASA Science: Earth Facts"
+    },
+    {
+      "question_id": "VC-003-Q15",
+      "module_id": "earth",
+      "difficulty": "medium",
+      "question_type": "conceptual",
+      "question": "How does convection in Earth's liquid outer core benefit living organisms on the surface?",
+      "options": [
+        "It creates ocean tides daily",
+        "It powers Earth's magnetic field, deflecting harmful solar wind",
+        "It pulls the Moon closer each year",
+        "It cools the continents into ice"
+      ],
+      "correct_answer": "It powers Earth's magnetic field, deflecting harmful solar wind",
+      "explanation": "The geodynamo shields Earth's atmosphere and surface from charged solar radiation.",
+      "related_component_id": "earth.outer-core",
+      "reference_source": "NASA Science: Earth Facts"
+    },
+    {
+      "question_id": "VC-003-Q16",
+      "module_id": "earth",
+      "difficulty": "hard",
+      "question_type": "conceptual",
+      "question": "Why does an earthquake on one side of Earth create an 'S-wave shadow zone' on the opposite side?",
+      "options": [
+        "The crust absorbs all waves near the equator",
+        "The liquid outer core blocks S-waves from passing through",
+        "Oceans deflect sound waves into space",
+        "The inner core pushes waves sideways"
+      ],
+      "correct_answer": "The liquid outer core blocks S-waves from passing through",
+      "explanation": "Shear waves vanish at the liquid outer core, proving its fluid state globally.",
+      "related_component_id": "earth.outer-core",
+      "reference_source": "USGS: Inside the Earth"
+    },
+    {
+      "question_id": "VC-003-Q17",
+      "module_id": "earth",
+      "difficulty": "hard",
+      "question_type": "conceptual",
+      "question": "Why do tectonic plates move even though the mantle is mostly solid?",
+      "options": [
+        "Solid mantle rock creeps slowly via thermal convection over millions of years",
+        "Earth spins fast enough to fling continents outward",
+        "Sunlight melts the lower mantle every summer",
+        "Ocean currents drag the continental crust"
+      ],
+      "correct_answer": "Solid mantle rock creeps slowly via thermal convection over millions of years",
+      "explanation": "Under high heat and long timescales, solid rock behaves plastically and circulates.",
+      "related_component_id": "earth.upper-mantle",
+      "reference_source": "USGS: Inside the Earth"
+    },
+    {
+      "question_id": "VC-003-Q18",
+      "module_id": "earth",
+      "difficulty": "easy",
+      "question_type": "application",
+      "question": "A hiker uses a magnetic compass in the mountains. Which Earth layer ultimately drives the needle to point north?",
+      "options": ["Crust", "Outer core", "Upper mantle", "Lithosphere"],
+      "correct_answer": "Outer core",
+      "explanation": "Motion of molten iron in the outer core generates Earth's geomagnetic field.",
+      "related_component_id": "earth.outer-core",
+      "reference_source": "NASA Science: Earth Facts"
+    },
+    {
+      "question_id": "VC-003-Q19",
+      "module_id": "earth",
+      "difficulty": "medium",
+      "question_type": "application",
+      "question": "How do engineers in Iceland harness heat from shallow depths below the crust to make electricity?",
+      "options": ["Nuclear fusion reactors", "Geothermal power plants", "Tidal turbines", "Solar sails"],
+      "correct_answer": "Geothermal power plants",
+      "explanation": "Geothermal energy taps naturally rising subterranean heat to drive steam turbines.",
+      "related_component_id": "earth.crust",
+      "reference_source": "USGS: Inside the Earth"
+    },
+    {
+      "question_id": "VC-003-Q20",
+      "module_id": "earth",
+      "difficulty": "medium",
+      "question_type": "application",
+      "question": "When comparing Earth's internal layers to a peach, which part best corresponds to the very thin skin?",
+      "options": ["Crust", "Lower mantle", "Outer core", "Inner core"],
+      "correct_answer": "Crust",
+      "explanation": "Proportionally, Earth's crust is even thinner relative to the planet than a peach's skin.",
+      "related_component_id": "earth.crust",
+      "reference_source": "USGS: Inside the Earth"
+    }
+  ]
+}

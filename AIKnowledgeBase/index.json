@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0.0-draft",
+  "project": "VisionCards XR AI Tutor Knowledge Base",
+  "llm_backend_status": "not_implemented_ready_for_rag_indexing",
+  "api_keys_stored": false,
+  "total_modules": 5,
+  "total_documents": 61,
+  "total_faqs": 75,
+  "modules": [
+    {
+      "card_id": "VC-001",
+      "module_id": "skull",
+      "title": "Human Skull",
+      "documents": 12,
+      "faqs": 15,
+      "files": [
+        "AIKnowledgeBase/skull/knowledge.md",
+        "AIKnowledgeBase/skull/knowledge.json",
+        "AIKnowledgeBase/skull/faqs.json"
+      ]
+    },
+    {
+      "card_id": "VC-002",
+      "module_id": "heart",
+      "title": "Human Heart",
+      "documents": 12,
+      "faqs": 15,
+      "files": [
+        "AIKnowledgeBase/heart/knowledge.md",
+        "AIKnowledgeBase/heart/knowledge.json",
+        "AIKnowledgeBase/heart/faqs.json"
+      ]
+    },
+    {
+      "card_id": "VC-003",
+      "module_id": "earth",
+      "title": "Earth's Internal Structure",
+      "documents": 11,
+      "faqs": 15,
+      "files": [
+        "AIKnowledgeBase/earth/knowledge.md",
+        "AIKnowledgeBase/earth/knowledge.json",
+        "AIKnowledgeBase/earth/faqs.json"
+      ]
+    },
+    {
+      "card_id": "VC-004",
+      "module_id": "solar-system",
+      "title": "Solar System",
+      "documents": 14,
+      "faqs": 15,
+      "files": [
+        "AIKnowledgeBase/solar-system/knowledge.md",
+        "AIKnowledgeBase/solar-system/knowledge.json",
+        "AIKnowledgeBase/solar-system/faqs.json"
+      ]
+    },
+    {
+      "card_id": "VC-005",
+      "module_id": "volcano",
+      "title": "Volcano",
+      "documents": 12,
+      "faqs": 15,
+      "files": [
+        "AIKnowledgeBase/volcano/knowledge.md",
+        "AIKnowledgeBase/volcano/knowledge.json",
+        "AIKnowledgeBase/volcano/faqs.json"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "schema_version": "1.0.0-draft",
+  "card_id": "VC-005",
+  "module_id": "volcano",
+  "title": "Volcano",
+  "title_te": "అగ్నిపర్వతం",
+  "category": "Geology · Volcanology",
+  "document_count": 12,
+  "faq_count": 15,
+  "documents": [
+    {
+      "doc_id": "VC-005-DOC-INTRO",
+      "card_id": "VC-005",
+      "module_id": "volcano",
+      "component_id": null,
+      "doc_type": "overview",
+      "title": "Volcano — Overview",
+      "content_en": "A volcano is an opening or rupture in Earth's crust where molten rock (magma), hot gases, and fragmented ash (tephra) escape from beneath the surface. Most active volcanoes form along tectonic plate boundaries—especially around the Pacific Ring of Fire—or above deep mantle hotspots, continually building mountains, islands, and fertile volcanic soils.",
+      "content_te": "అగ్నిపర్వతం అనేది భూపటలంలో ఏర్పడిన ఒక రంధ్రం లేదా పగులు. దీని ద్వారా భూమి లోపలి కరిగిన శిలలు (మాగ్మా), వేడి వాయువులు మరియు బూడిద బయటకు వస్తాయి. చాలా చురుకైన అగ్నిపర్వతాలు టెక్టోనిక్ ప్లేట్ సరిహద్దుల వద్ద (ముఖ్యంగా పసిఫిక్ రింగ్ ఆఫ్ ఫైర్ వద్ద) లేదా హాట్‌స్పాట్‌ల పైన ఏర్పడి కొత్త పర్వతాలను, ద్వీపాలను నిర్మిస్తాయి.",
+      "source_title": "Volcano Hazards Program — About Volcanoes",
+      "source_url": "https://www.usgs.gov/programs/VHP/about-volcanoes",
+      "source_publisher": "U.S. Geological Survey (USGS)"
+    },
+    {
+      "doc_id": "VC-005-DOC-C01",
+      "card_id": "VC-005",
+      "module_id": "volcano",
+      "component_id": "volcano.magma-chamber",
+      "doc_type": "component",
+      "title": "Magma Chamber",
+      "title_te": "మాగ్మా గది",
+      "content_en": "A large subterranean reservoir of molten rock, dissolved gases, and crystals stored beneath a volcano. Function: Feeds eruptions; pressure builds when fresh magma rises or dissolved gases expand inside the chamber.",
+      "content_te": "అగ్నిపర్వతం అడుగున కరిగిన శిలలు మరియు కరిగిన వాయువులు నిల్వ ఉండే పెద్ద భూగర్భ గది. పని: కొత్త మాగ్మా మరియు వాయువుల పీడనం పెరిగినప్పుడు విస్ఫోటనాలకు ఇంధనాన్ని అందిస్తుంది.",
+      "source_title": "Volcano Hazards Program — About Volcanoes",
+      "source_url": "https://www.usgs.gov/programs/VHP/about-volcanoes",
+      "source_publisher": "U.S. Geological Survey (USGS)"
+    },
+    {
+      "doc_id": "VC-005-DOC-C02",
+      "card_id": "VC-005",
+      "module_id": "volcano",
+      "component_id": "volcano.conduit",
+      "doc_type": "component",
+      "title": "Main Conduit (Pipe)",
+      "title_te": "ప్రధాన నాళం (కండ్యూయిట్)",
+      "content_en": "The nearly vertical underground channel linking the magma chamber upward to the summit crater. Function: Serves as the primary highway carrying rising magma and expanding volcanic gases toward Earth's surface.",
+      "content_te": "మాగ్మా గదిని శిఖర క్రేటర్‌తో కలిపే నిలువు భూగర్భ మార్గం. పని: మాగ్మా మరియు వేడి వాయువులు పైకి రావడానికి ప్రధాన మార్గంగా పనిచేస్తుంది.",
+      "source_title": "Volcano Hazards Program — About Volcanoes",
+      "source_url": "https://www.usgs.gov/programs/VHP/about-volcanoes",
+      "source_publisher": "U.S. Geological Survey (USGS)"
+    },
+    {
+      "doc_id": "VC-005-DOC-C03",
+      "card_id": "VC-005",
+      "module_id": "volcano",
+      "component_id": "volcano.side-vent",
+      "doc_type": "component",
+      "title": "Secondary Vent",
+      "title_te": "ద్వితీయ ద్వారం (సైడ్ వెంట్)",
+      "content_en": "A smaller branch fracture channeling magma sideways out through the flank of a volcano. Function: Relieves subsurface pressure and can build smaller parasitic cones along the volcano's slopes.",
+      "content_te": "అగ్నిపర్వతం పక్క భాగం నుండి మాగ్మా బయటకు వచ్చే చిన్న శాఖా ద్వారం. పని: పీడనాన్ని తగ్గించి, పర్వత వాలుపై చిన్న ఉప-శంఖాలను ఏర్పరుస్తుంది.",
+      "source_title": "Volcano Hazards Program — About Volcanoes",
+      "source_url": "https://www.usgs.gov/programs/VHP/about-volcanoes",
+      "source_publisher": "U.S. Geological Survey (USGS)"
+    },
+    {
+      "doc_id": "VC-005-DOC-C04",
+      "card_id": "VC-005",
+      "module_id": "volcano",
+      "component_id": "volcano.crater",
+      "doc_type": "component",
+      "title": "Crater",
+      "title_te": "క్రేటర్ (అగ్నిబిలం)",
+      "content_en": "The bowl-shaped depression surrounding the main summit vent where eruptions emerge. Function: Directs ash, gas, and molten rock outward; sometimes collects rainwater to form a crater lake during dormancy.",
+      "content_te": "విస్ఫోటనం బయటకు వచ్చే శిఖర భాగం చుట్టూ ఉన్న గిన్నె ఆకారపు గుంత. పని: లావా, బూడిదను బయటకు పంపుతుంది; విశ్రాంతి కాలంలో వర్షపు నీటితో సరస్సుగా మారవచ్చు.",
+      "source_title": "Volcano Hazards Program — About Volcanoes",
+      "source_url": "https://www.usgs.gov/programs/VHP/about-volcanoes",
+      "source_publisher": "U.S. Geological Survey (USGS)"
+    },
+    {
+      "doc_id": "VC-005-DOC-C05",
+      "card_id": "VC-005",
+      "module_id": "volcano",
+      "component_id": "volcano.ash-plume",
+      "doc_type": "component",
+      "title": "Ash & Gas Plume",
+      "title_te": "బూడిద మరియు వాయు మేఘం",
+      "content_en": "A rising column of fine pulverized volcanic glass/rock particles, steam, CO₂, and sulfur dioxide. Function: Transports volcanic aerosols into the atmosphere, impacting aviation safety and temporary regional weather.",
+      "content_te": "సన్నని రాతి కణాలు, ఆవిరి, కార్బన్ డయాక్సైడ్ మరియు సల్ఫర్ డయాక్సైడ్‌తో కూడిన ఎత్తైన మేఘం. పని: వాయువులను వాతావరణంలోకి పంపుతుంది; విమానయానాన్ని మరియు తాత్కాలిక వాతావరణాన్ని ప్రభావితం చేస్తుంది.",
+      "source_title": "Volcano Hazards Program — About Volcanoes",
+      "source_url": "https://www.usgs.gov/programs/VHP/about-volcanoes",
+      "source_publisher": "U.S. Geological Survey (USGS)"
+    },
+    {
+      "doc_id": "VC-005-DOC-C06",
+      "card_id": "VC-005",
+      "module_id": "volcano",
+      "component_id": "volcano.lava-flow",
+      "doc_type": "component",
+      "title": "Lava Flow",
+      "title_te": "లావా ప్రవాహం",
+      "content_en": "Streams of molten rock traveling across the ground after magma erupts out onto Earth's surface. Function: Cools and hardens into volcanic rocks such as basalt or andesite, reshaping terrain and expanding coastlines.",
+      "content_te": "భూమి ఉపరితలంపైకి వచ్చిన తర్వాత ప్రవహించే కరిగిన శిలల ప్రవాహం. పని: చల్లబడి గట్టిపడి బసాల్ట్ వంటి అగ్నిశిలలుగా మారి కొత్త భూభాగాలను ఏర్పరుస్తుంది.",
+      "source_title": "Volcano Hazards Program — About Volcanoes",
+      "source_url": "https://www.usgs.gov/programs/VHP/about-volcanoes",
+      "source_publisher": "U.S. Geological Survey (USGS)"
+    },
+    {
+      "doc_id": "VC-005-DOC-C07",
+      "card_id": "VC-005",
+      "module_id": "volcano",
+      "component_id": "volcano.strata",
+      "doc_type": "component",
+      "title": "Alternating Strata",
+      "title_te": "బూడిద-లావా పొరలు",
+      "content_en": "Stacked layers of hardened lava flows and compacted ash/tephra typical of composite (stratovolcano) cones. Function: Builds steep, towering volcanic cones such as Mount Fuji, Mount Vesuvius, and Mount St. Helens.",
+      "content_te": "గట్టిపడిన లావా మరియు బూడిద ఒకదానిపై ఒకటి పేరుకుపోయి ఏర్పడిన పొరలు. పని: మౌంట్ ఫ్యూజి మరియు విసువియస్ వంటి ఎత్తైన స్ట్రాటో-అగ్నిపర్వతాలను నిర్మిస్తుంది.",
+      "source_title": "Volcano Hazards Program — About Volcanoes",
+      "source_url": "https://www.usgs.gov/programs/VHP/about-volcanoes",
+      "source_publisher": "U.S. Geological Survey (USGS)"
+    },
+    {
+      "doc_id": "VC-005-DOC-C08",
+      "card_id": "VC-005",
+      "module_id": "volcano",
+      "component_id": "volcano.pyroclastic-flow",
+      "doc_type": "component",
+      "title": "Pyroclastic Flow",
+      "title_te": "పైరోక్లాస్టిక్ ప్రవాహం",
+      "content_en": "A fast-moving, ground-hugging density current of superheated gas, ash, and rock fragments. Function: Represents the deadliest explosive volcanic hazard because of its extreme speed (>100 km/h) and heat.",
+      "content_te": "అత్యంత వేడి వాయువు, బూడిద మరియు రాళ్లతో వేగంగా వాలుపైకి దూసుకెళ్లే ప్రమాదకర ప్రవాహం. పని: విపరీతమైన వేగం మరియు వేడి వల్ల అత్యంత ప్రమాదకరమైన అగ్నిపర్వత విపత్తు.",
+      "source_title": "Volcano Hazards Program — About Volcanoes",
+      "source_url": "https://www.usgs.gov/programs/VHP/about-volcanoes",
+      "source_publisher": "U.S. Geological Survey (USGS)"
+    },
+    {
+      "doc_id": "VC-005-DOC-M01",
+      "card_id": "VC-005",
+      "module_id": "volcano",
+      "component_id": null,
+      "doc_type": "misconception_correction",
+      "title": "Myth: Magma and lava are two completely different substances.",
+      "content_en": "Common misconception: 'Magma and lava are two completely different substances.' Correction: They are the same molten rock material; the name changes strictly by location (underground = magma, on surface = lava).",
+      "content_te": "అపోహకు వివరణ: రెండూ ఒకటే కరిగిన శిలా పదార్థం; భూమి లోపల మాగ్మా, బయట లావా అని పిలుస్తారు.",
+      "source_title": "Volcano Hazards Program — About Volcanoes",
+      "source_url": "https://www.usgs.gov/programs/VHP/about-volcanoes",
+      "source_publisher": "U.S. Geological Survey (USGS)"
+    },
+    {
+      "doc_id": "VC-005-DOC-M02",
+      "card_id": "VC-005",
+      "module_id": "volcano",
+      "component_id": null,
+      "doc_type": "misconception_correction",
+      "title": "Myth: Volcanic eruptions only cause destruction and have zero long-term benefits.",
+      "content_en": "Common misconception: 'Volcanic eruptions only cause destruction and have zero long-term benefits.' Correction: While hazardous during eruptions, volcanoes create fertile soils, geothermal energy, new land, and valuable mineral deposits.",
+      "content_te": "అపోహకు వివరణ: విస్ఫోటనాలు ప్రమాదకరమైనప్పటికీ, దీర్ఘకాలంలో సారవంతమైన నేలలు, భూఉష్ణ శక్తి మరియు ఖనిజాలను ఇస్తాయి.",
+      "source_title": "Volcano Hazards Program — About Volcanoes",
+      "source_url": "https://www.usgs.gov/programs/VHP/about-volcanoes",
+      "source_publisher": "U.S. Geological Survey (USGS)"
+    },
+    {
+      "doc_id": "VC-005-DOC-M03",
+      "card_id": "VC-005",
+      "module_id": "volcano",
+      "component_id": null,
+      "doc_type": "misconception_correction",
+      "title": "Myth: A dormant volcano is permanently dead and can never erupt again.",
+      "content_en": "Common misconception: 'A dormant volcano is permanently dead and can never erupt again.' Correction: Dormant volcanoes are simply resting and can reawaken centuries later; only extinct volcanoes are unlikely to erupt again.",
+      "content_te": "అపోహకు వివరణ: నిద్రాణమైన అగ్నిపర్వతం శతాబ్దాల తర్వాత కూడా మళ్ళీ పేలవచ్చు; పూర్తిగా ఆగిపోయినవి మాత్రమే విలుప్తమైనవి.",
+      "source_title": "Volcano Hazards Program — About Volcanoes",
+      "source_url": "https://www.usgs.gov/programs/VHP/about-volcanoes",
+      "source_publisher": "U.S. Geological Survey (USGS)"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Magma",
+      "term_te": "మాగ్మా",
+      "definition_en": "Molten or semi-molten rock, crystals, and dissolved gases stored beneath Earth's surface.",
+      "definition_te": "భూమి ఉపరితలం కింద ఉండే కరిగిన శిలలు మరియు వాయువులు."
+    },
+    {
+      "term": "Lava",
+      "term_te": "లావా",
+      "definition_en": "Magma that has emerged onto Earth's surface during a volcanic eruption.",
+      "definition_te": "విస్ఫోటనం ద్వారా భూమి ఉపరితలంపైకి వచ్చిన మాగ్మా."
+    },
+    {
+      "term": "Stratovolcano",
+      "term_te": "స్ట్రాటో-అగ్నిపర్వతం",
+      "definition_en": "A tall, steep conical volcano built of alternating layers of hardened lava and volcanic ash.",
+      "definition_te": "లావా మరియు బూడిద పొరలతో ఒకదానిపై ఒకటి నిర్మితమైన ఎత్తైన అగ్నిపర్వతం."
+    },
+    {
+      "term": "Ring of Fire",
+      "term_te": "రింగ్ ఆఫ్ ఫైర్",
+      "definition_en": "A horseshoe-shaped zone around the Pacific Ocean where tectonic subduction triggers frequent earthquakes and volcanoes.",
+      "definition_te": "పసిఫిక్ మహాసముద్రం చుట్టూ అధికంగా భూకంపాలు, అగ్నిపర్వతాలు సంభవించే ప్రాంతం."
+    },
+    {
+      "term": "Caldera",
+      "term_te": "కాల్డెరా",
+      "definition_en": "A huge cauldron-like depression formed when a volcano collapses after emptying a large magma chamber.",
+      "definition_te": "పెద్ద మాగ్మా గది ఖాళీ అయి పర్వతం కుప్పకూలిపోయినప్పుడు ఏర్పడే విశాలమైన గుంత."
+    }
+  ],
+  "references": [
+    {
+      "title": "Volcano Hazards Program — About Volcanoes",
+      "publisher": "U.S. Geological Survey (USGS)",
+      "url": "https://www.usgs.gov/programs/VHP/about-volcanoes",
+      "license_or_access": "Public Domain (US Government)"
+    },
+    {
+      "title": "Global Volcanism Program",
+      "publisher": "Smithsonian Institution",
+      "url": "https://volcano.si.edu/",
+      "license_or_access": "Open Academic Access"
+    }
+  ]
+}

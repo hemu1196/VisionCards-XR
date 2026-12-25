@@ -1,0 +1,283 @@
+{
+  "schema_version": "1.0.0-draft",
+  "module_id": "heart",
+  "card_id": "VC-002",
+  "total_questions": 20,
+  "questions": [
+    {
+      "question_id": "VC-002-Q01",
+      "module_id": "heart",
+      "difficulty": "easy",
+      "question_type": "multiple_choice",
+      "question": "How many chambers make up the human heart?",
+      "options": ["2", "3", "4", "6"],
+      "correct_answer": "4",
+      "explanation": "The human heart has two upper atria and two lower ventricles.",
+      "related_component_id": "heart.right-atrium",
+      "reference_source": "OpenStax Anatomy & Physiology 2e, 19.1"
+    },
+    {
+      "question_id": "VC-002-Q02",
+      "module_id": "heart",
+      "difficulty": "easy",
+      "question_type": "multiple_choice",
+      "question": "Which chamber has the thickest muscular wall?",
+      "options": ["Right atrium", "Left atrium", "Right ventricle", "Left ventricle"],
+      "correct_answer": "Left ventricle",
+      "explanation": "The left ventricle must generate high pressure to pump blood through the entire systemic circulation.",
+      "related_component_id": "heart.left-ventricle",
+      "reference_source": "OpenStax Anatomy & Physiology 2e, 19.1"
+    },
+    {
+      "question_id": "VC-002-Q03",
+      "module_id": "heart",
+      "difficulty": "medium",
+      "question_type": "multiple_choice",
+      "question": "Which blood vessel carries oxygen-poor blood from the right ventricle to the lungs?",
+      "options": ["Aorta", "Pulmonary artery", "Pulmonary vein", "Superior vena cava"],
+      "correct_answer": "Pulmonary artery",
+      "explanation": "The pulmonary artery exits the right ventricle and delivers deoxygenated blood to the lungs.",
+      "related_component_id": "heart.pulmonary-artery",
+      "reference_source": "NHLBI: How the Heart Works"
+    },
+    {
+      "question_id": "VC-002-Q04",
+      "module_id": "heart",
+      "difficulty": "medium",
+      "question_type": "multiple_choice",
+      "question": "What produces the 'lub-dub' sound heard through a stethoscope?",
+      "options": [
+        "Air rushing into the lungs",
+        "Blood rubbing against arteries",
+        "Closing of the heart valves",
+        "Expansion of the rib cage"
+      ],
+      "correct_answer": "Closing of the heart valves",
+      "explanation": "'Lub' is AV valves (tricuspid/mitral) closing; 'dub' is semilunar valves (pulmonary/aortic) closing.",
+      "related_component_id": "heart.valves",
+      "reference_source": "OpenStax Anatomy & Physiology 2e, 19.1"
+    },
+    {
+      "question_id": "VC-002-Q05",
+      "module_id": "heart",
+      "difficulty": "medium",
+      "question_type": "multiple_choice",
+      "question": "Which valve sits between the left atrium and the left ventricle?",
+      "options": ["Tricuspid valve", "Pulmonary valve", "Mitral (bicuspid) valve", "Aortic valve"],
+      "correct_answer": "Mitral (bicuspid) valve",
+      "explanation": "The mitral valve controls one-way flow from the left atrium down into the left ventricle.",
+      "related_component_id": "heart.valves",
+      "reference_source": "OpenStax Anatomy & Physiology 2e, 19.1"
+    },
+    {
+      "question_id": "VC-002-Q06",
+      "module_id": "heart",
+      "difficulty": "hard",
+      "question_type": "multiple_choice",
+      "question": "Where does the heart muscle itself receive its own oxygen-rich blood supply?",
+      "options": [
+        "By absorbing oxygen directly from the chambers",
+        "From coronary arteries branching off the aorta base",
+        "From the superior vena cava",
+        "Directly from the lungs via the trachea"
+      ],
+      "correct_answer": "From coronary arteries branching off the aorta base",
+      "explanation": "Right and left coronary arteries arise just above the aortic valve to nourish the myocardium.",
+      "related_component_id": "heart.aorta",
+      "reference_source": "OpenStax Anatomy & Physiology 2e, 19.1"
+    },
+    {
+      "question_id": "VC-002-Q07",
+      "module_id": "heart",
+      "difficulty": "easy",
+      "question_type": "true_false",
+      "question": "True or False: Human deoxygenated blood inside veins is actually bright blue.",
+      "options": ["True", "False"],
+      "correct_answer": "False",
+      "explanation": "Blood is always red—dark burgundy when low in oxygen and bright red when oxygenated.",
+      "related_component_id": "heart.vena-cava",
+      "reference_source": "NHLBI: How the Heart Works"
+    },
+    {
+      "question_id": "VC-002-Q08",
+      "module_id": "heart",
+      "difficulty": "easy",
+      "question_type": "true_false",
+      "question": "True or False: All human arteries carry oxygen-rich blood.",
+      "options": ["True", "False"],
+      "correct_answer": "False",
+      "explanation": "The pulmonary artery carries oxygen-poor blood from the right ventricle to the lungs.",
+      "related_component_id": "heart.pulmonary-artery",
+      "reference_source": "OpenStax Anatomy & Physiology 2e, 19.1"
+    },
+    {
+      "question_id": "VC-002-Q09",
+      "module_id": "heart",
+      "difficulty": "medium",
+      "question_type": "true_false",
+      "question": "True or False: The heart's natural pacemaker (SA node) is located in the right atrium.",
+      "options": ["True", "False"],
+      "correct_answer": "True",
+      "explanation": "The sinoatrial (SA) node sits in the upper-right atrium wall and starts each heartbeat impulse.",
+      "related_component_id": "heart.right-atrium",
+      "reference_source": "NHLBI: How the Heart Works"
+    },
+    {
+      "question_id": "VC-002-Q10",
+      "module_id": "heart",
+      "difficulty": "medium",
+      "question_type": "true_false",
+      "question": "True or False: Most of the human heart lies centered behind the sternum with the apex pointing slightly left.",
+      "options": ["True", "False"],
+      "correct_answer": "True",
+      "explanation": "Only about two-thirds of the heart's mass shifts slightly left; it is not wholly on the left side.",
+      "related_component_id": "heart.left-ventricle",
+      "reference_source": "OpenStax Anatomy & Physiology 2e, 19.1"
+    },
+    {
+      "question_id": "VC-002-Q11",
+      "module_id": "heart",
+      "difficulty": "easy",
+      "question_type": "identify_structure",
+      "question": "Identify the structure: the largest artery in the body arching out of the left ventricle.",
+      "options": ["Vena cava", "Aorta", "Pulmonary artery", "Left atrium"],
+      "correct_answer": "Aorta",
+      "explanation": "The aorta carries high-pressure oxygenated blood from the left ventricle to systemic branches.",
+      "related_component_id": "heart.aorta",
+      "reference_source": "OpenStax Anatomy & Physiology 2e, 19.1"
+    },
+    {
+      "question_id": "VC-002-Q12",
+      "module_id": "heart",
+      "difficulty": "easy",
+      "question_type": "identify_structure",
+      "question": "Identify the structure: the upper-right chamber receiving low-oxygen blood from the vena cava.",
+      "options": ["Right atrium", "Left atrium", "Right ventricle", "Left ventricle"],
+      "correct_answer": "Right atrium",
+      "explanation": "Both the superior and inferior vena cava empty directly into the right atrium.",
+      "related_component_id": "heart.right-atrium",
+      "reference_source": "OpenStax Anatomy & Physiology 2e, 19.1"
+    },
+    {
+      "question_id": "VC-002-Q13",
+      "module_id": "heart",
+      "difficulty": "medium",
+      "question_type": "identify_structure",
+      "question": "Identify the structure: the chamber that receives oxygenated blood directly from the pulmonary veins.",
+      "options": ["Right atrium", "Right ventricle", "Left atrium", "Left ventricle"],
+      "correct_answer": "Left atrium",
+      "explanation": "Four pulmonary veins return oxygen-rich blood from the lungs to the left atrium.",
+      "related_component_id": "heart.left-atrium",
+      "reference_source": "NHLBI: How the Heart Works"
+    },
+    {
+      "question_id": "VC-002-Q14",
+      "module_id": "heart",
+      "difficulty": "medium",
+      "question_type": "identify_structure",
+      "question": "Identify the structure: one-way flaps that keep blood moving forward and stop backflow.",
+      "options": ["Septum", "Heart valves", "Vena cava", "Aorta"],
+      "correct_answer": "Heart valves",
+      "explanation": "The tricuspid, pulmonary, mitral, and aortic valves maintain unidirectional blood flow.",
+      "related_component_id": "heart.valves",
+      "reference_source": "OpenStax Anatomy & Physiology 2e, 19.1"
+    },
+    {
+      "question_id": "VC-002-Q15",
+      "module_id": "heart",
+      "difficulty": "medium",
+      "question_type": "conceptual",
+      "question": "Why is it vital that a solid septum separates the right and left halves of the heart?",
+      "options": [
+        "It reduces heart rate during sleep",
+        "It stops oxygen-poor and oxygen-rich blood from mixing",
+        "It helps valves open faster",
+        "It cools down warm blood entering the aorta"
+      ],
+      "correct_answer": "It stops oxygen-poor and oxygen-rich blood from mixing",
+      "explanation": "Keeping the two circuits separate ensures organs receive maximally oxygenated blood.",
+      "related_component_id": null,
+      "reference_source": "NHLBI: How the Heart Works"
+    },
+    {
+      "question_id": "VC-002-Q16",
+      "module_id": "heart",
+      "difficulty": "hard",
+      "question_type": "conceptual",
+      "question": "Why can the right ventricle pump effectively with a much thinner wall than the left ventricle?",
+      "options": [
+        "The lungs are close by and offer lower vascular resistance",
+        "It receives help from the aorta",
+        "It pumps half as much blood volume per beat",
+        "It lacks heart valves"
+      ],
+      "correct_answer": "The lungs are close by and offer lower vascular resistance",
+      "explanation": "Both ventricles pump equal blood volume per beat, but pulmonary circulation requires far less pressure.",
+      "related_component_id": "heart.right-ventricle",
+      "reference_source": "OpenStax Anatomy & Physiology 2e, 19.1"
+    },
+    {
+      "question_id": "VC-002-Q17",
+      "module_id": "heart",
+      "difficulty": "hard",
+      "question_type": "conceptual",
+      "question": "What happens to blood flow if a mitral valve fails to close tightly (regurgitation)?",
+      "options": [
+        "Blood flows backward from the left ventricle into the left atrium",
+        "Blood stops entering the lungs from the vena cava",
+        "The aorta reverses direction into the right atrium",
+        "Heart valves permanently dissolve"
+      ],
+      "correct_answer": "Blood flows backward from the left ventricle into the left atrium",
+      "explanation": "A leaky mitral valve lets oxygenated blood regurgitate backward during ventricular contraction.",
+      "related_component_id": "heart.valves",
+      "reference_source": "NHLBI: How the Heart Works"
+    },
+    {
+      "question_id": "VC-002-Q18",
+      "module_id": "heart",
+      "difficulty": "easy",
+      "question_type": "application",
+      "question": "During a brisk run, why does your heart rate jump from 70 to 150 beats per minute?",
+      "options": [
+        "To deliver oxygen faster to working muscles",
+        "To shrink the size of the aorta",
+        "To close off the pulmonary artery",
+        "To slow down blood returning through veins"
+      ],
+      "correct_answer": "To deliver oxygen faster to working muscles",
+      "explanation": "Higher cardiac output delivers more oxygen and removes carbon dioxide rapidly from active muscles.",
+      "related_component_id": "heart.left-ventricle",
+      "reference_source": "NHLBI: How the Heart Works"
+    },
+    {
+      "question_id": "VC-002-Q19",
+      "module_id": "heart",
+      "difficulty": "medium",
+      "question_type": "application",
+      "question": "When you trace a single red blood cell leaving the right ventricle, which organ does it visit next?",
+      "options": ["Brain", "Lungs", "Kidneys", "Stomach"],
+      "correct_answer": "Lungs",
+      "explanation": "From the right ventricle it travels via the pulmonary artery directly to the lungs for gas exchange.",
+      "related_component_id": "heart.pulmonary-artery",
+      "reference_source": "OpenStax Anatomy & Physiology 2e, 19.1"
+    },
+    {
+      "question_id": "VC-002-Q20",
+      "module_id": "heart",
+      "difficulty": "medium",
+      "question_type": "application",
+      "question": "A doctor records an ECG waveform on a patient. What is the machine directly measuring?",
+      "options": [
+        "Blood cholesterol levels",
+        "Valve thickness in millimeters",
+        "Electrical signals coordinating each heartbeat",
+        "Temperature inside the aorta"
+      ],
+      "correct_answer": "Electrical signals coordinating each heartbeat",
+      "explanation": "An ECG records the electrical depolarization waves originating at the SA node.",
+      "related_component_id": "heart.right-atrium",
+      "reference_source": "NHLBI: How the Heart Works"
+    }
+  ]
+}

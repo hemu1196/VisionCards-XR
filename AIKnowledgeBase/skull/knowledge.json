@@ -1,0 +1,222 @@
+{
+  "schema_version": "1.0.0-draft",
+  "card_id": "VC-001",
+  "module_id": "skull",
+  "title": "Human Skull",
+  "title_te": "మానవ పుర్రె",
+  "category": "Anatomy · Osteology",
+  "document_count": 12,
+  "faq_count": 15,
+  "documents": [
+    {
+      "doc_id": "VC-001-DOC-INTRO",
+      "card_id": "VC-001",
+      "module_id": "skull",
+      "component_id": null,
+      "doc_type": "overview",
+      "title": "Human Skull — Overview",
+      "content_en": "The human skull is the bony framework of the head, composed of 22 individual bones—8 cranial bones that enclose and shield the brain, and 14 facial bones that form the face, protect the eyes and nasal passages, and anchor the jaws and teeth. Except for the movable mandible, these bones join tightly along interlocking seams called sutures.",
+      "content_te": "మానవ పుర్రె అనేది తల యొక్క ఎముకల చట్రం. ఇది మొత్తం 22 ఎముకలతో నిర్మితమై ఉంటుంది: మెదడును చుట్టి రక్షించే 8 కపాల ఎముకలు (cranial bones), మరియు ముఖ ఆకారాన్ని ఏర్పరిచి కళ్ళు, ముక్కు, దవడలను రక్షించే 14 ముఖ ఎముకలు (facial bones). కదిలే దిగువ దవడ (mandible) తప్ప మిగిలిన ఎముకలు సూచర్లు (sutures) అనే గట్టి కీళ్లతో కలిసి ఉంటాయి.",
+      "source_title": "Anatomy and Physiology 2e — Section 7.2 The Skull",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+      "source_publisher": "OpenStax (Rice University)"
+    },
+    {
+      "doc_id": "VC-001-DOC-C01",
+      "card_id": "VC-001",
+      "module_id": "skull",
+      "component_id": "skull.cranium",
+      "doc_type": "component",
+      "title": "Cranium (Neurocranium)",
+      "title_te": "కపాలం (న్యూరోక్రేనియం)",
+      "content_en": "The rounded upper and rear bony vault formed by 8 cranial bones (frontal, two parietal, two temporal, occipital, sphenoid, and ethmoid). Function: Forms a rigid helmet that shields the brain from mechanical injury and provides attachment points for head and neck muscles.",
+      "content_te": "మెదడును ఆవరించి ఉండే 8 ఎముకల (ఫ్రంటల్, రెండు పెరైటల్, రెండు టెంపొరల్, ఆక్సిపిటల్, స్ఫీనాయిడ్, ఎథ్మాయిడ్) బలమైన ఎముకల గూడు. పని: మెదడును దెబ్బల నుండి రక్షించే కవచంలా పనిచేస్తుంది మరియు తల, మెడ కండరాలకు ఆధారాన్ని ఇస్తుంది.",
+      "source_title": "Anatomy and Physiology 2e — Section 7.2 The Skull",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+      "source_publisher": "OpenStax (Rice University)"
+    },
+    {
+      "doc_id": "VC-001-DOC-C02",
+      "card_id": "VC-001",
+      "module_id": "skull",
+      "component_id": "skull.frontal-bone",
+      "doc_type": "component",
+      "title": "Frontal Bone",
+      "title_te": "నుదుటి ఎముక (ఫ్రంటల్ బోన్)",
+      "content_en": "The single broad bone forming the forehead and the upper roof of both eye sockets (orbits). Function: Protects the frontal lobes of the brain, which govern reasoning and movement, and contains the hollow frontal sinuses.",
+      "content_te": "నుదుటిని మరియు రెండు కంటి గుంటల పై భాగాన్ని ఏర్పరిచే ఒక పెద్ద వెడల్పైన ఎముక. పని: ఆలోచన మరియు కదలికలను నియంత్రించే మెదడు ముందు భాగాన్ని రక్షిస్తుంది మరియు గాలితో నిండిన ఫ్రంటల్ సైనస్‌లను కలిగి ఉంటుంది.",
+      "source_title": "Anatomy and Physiology 2e — Section 7.2 The Skull",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+      "source_publisher": "OpenStax (Rice University)"
+    },
+    {
+      "doc_id": "VC-001-DOC-C03",
+      "card_id": "VC-001",
+      "module_id": "skull",
+      "component_id": "skull.coronal-suture",
+      "doc_type": "component",
+      "title": "Coronal Suture",
+      "title_te": "కరోనల్ సూచర్",
+      "content_en": "A dense, jagged fibrous joint running across the top of the skull between the frontal bone and the two parietal bones. Function: Allows slight flexibility during childbirth and brain growth in infancy, then fuses tightly in adulthood for strength.",
+      "content_te": "నుదుటి ఎముక మరియు రెండు పెరైటల్ ఎముకల మధ్య పుర్రె పైభాగంలో ఉండే దృఢమైన, రంపపు అంచు గల అస్థిబంధం. పని: జనన సమయంలో మరియు శిశువు మెదడు పెరుగుదల సమయంలో కొద్దిపాటి సౌలభ్యాన్ని ఇచ్చి, వయస్సు పెరిగేకొద్దీ బలంగా కలుస్తుంది.",
+      "source_title": "Anatomy and Physiology 2e — Section 7.2 The Skull",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+      "source_publisher": "OpenStax (Rice University)"
+    },
+    {
+      "doc_id": "VC-001-DOC-C04",
+      "card_id": "VC-001",
+      "module_id": "skull",
+      "component_id": "skull.orbits",
+      "doc_type": "component",
+      "title": "Orbits (Eye Sockets)",
+      "title_te": "కంటి గుంటలు (ఆర్బిట్స్)",
+      "content_en": "Two deep, cone-shaped bony cavities formed by contributions from seven different cranial and facial bones. Function: House and protect the eyeballs, optic nerves, tear glands, and the six extraocular muscles controlling eye movement.",
+      "content_te": "ఏడు విభిన్న కపాల మరియు ముఖ ఎముకలతో ఏర్పడిన రెండు లోతైన శంఖాకార ఎముకల కుహరాలు. పని: కంటి గుడ్లు, దృక్ నాడులు, కన్నీటి గ్రంథులు మరియు కంటి కదలిక కండరాలను సురక్షితంగా ఉంచి రక్షిస్తాయి.",
+      "source_title": "Anatomy and Physiology 2e — Section 7.2 The Skull",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+      "source_publisher": "OpenStax (Rice University)"
+    },
+    {
+      "doc_id": "VC-001-DOC-C05",
+      "card_id": "VC-001",
+      "module_id": "skull",
+      "component_id": "skull.nasal-cavity",
+      "doc_type": "component",
+      "title": "Nasal Cavity",
+      "title_te": "నాసికా కుహరం",
+      "content_en": "The central air-filled opening behind the nose, divided down the middle by the nasal septum. Function: Warms, moistens, and filters inhaled air before it enters the lungs, and houses smell receptors at its roof.",
+      "content_te": "ముక్కు వెనుక ఉన్న మధ్య గాలి మార్గం; ఇది నాసికా విభజన (nasal septum) ద్వారా రెండు భాగాలుగా విడిపోయి ఉంటుంది. పని: పీల్చే గాలిని వెచ్చగా, తేమగా చేసి వడపోస్తుంది మరియు వాసన గుర్తించే గ్రాహకాలను కలిగి ఉంటుంది.",
+      "source_title": "Anatomy and Physiology 2e — Section 7.2 The Skull",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+      "source_publisher": "OpenStax (Rice University)"
+    },
+    {
+      "doc_id": "VC-001-DOC-C06",
+      "card_id": "VC-001",
+      "module_id": "skull",
+      "component_id": "skull.zygomatic-bone",
+      "doc_type": "component",
+      "title": "Zygomatic Bone (Cheekbone)",
+      "title_te": "చెంప ఎముక (జైగోమాటిక్ బోన్)",
+      "content_en": "Paired lateral facial bones forming the prominence of the cheeks and part of the outer wall of each orbit. Function: Shields the sides of the eyes and forms the zygomatic arch, anchoring strong chewing muscles like the masseter.",
+      "content_te": "చెంపల ఎత్తైన భాగాన్ని మరియు కంటి గుంటల బయటి గోడను ఏర్పరిచే రెండు పక్క ముఖ ఎముకలు. పని: కళ్ళ పక్క భాగాలను రక్షిస్తుంది మరియు బలమైన నమలడం కండరాలకు (మాసెటర్) ఆధారంగా ఉండే ఆర్చ్‌ను ఏర్పరుస్తుంది.",
+      "source_title": "Anatomy and Physiology 2e — Section 7.2 The Skull",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+      "source_publisher": "OpenStax (Rice University)"
+    },
+    {
+      "doc_id": "VC-001-DOC-C07",
+      "card_id": "VC-001",
+      "module_id": "skull",
+      "component_id": "skull.maxilla",
+      "doc_type": "component",
+      "title": "Maxilla (Upper Jaw)",
+      "title_te": "పై దవడ (మ్యాక్సిల్లా)",
+      "content_en": "Two fused facial bones forming the central face, the roof of the mouth (hard palate), and the upper tooth sockets. Function: Holds the upper teeth firmly in place, shapes the nasal floor, and separates the oral and nasal cavities.",
+      "content_te": "ముఖ మధ్య భాగాన్ని, నోటి పైకప్పును మరియు పై దంతాల గుంటలను ఏర్పరిచే రెండు కలిసిన ఎముకలు. పని: పై దంతాలను గట్టిగా పట్టుకుని ఉంటుంది మరియు నోటి కుహరాన్ని నాసికా కుహరం నుండి వేరు చేస్తుంది.",
+      "source_title": "Anatomy and Physiology 2e — Section 7.2 The Skull",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+      "source_publisher": "OpenStax (Rice University)"
+    },
+    {
+      "doc_id": "VC-001-DOC-C08",
+      "card_id": "VC-001",
+      "module_id": "skull",
+      "component_id": "skull.mandible",
+      "doc_type": "component",
+      "title": "Mandible (Lower Jaw)",
+      "title_te": "దిగువ దవడ (మ్యాండిబుల్)",
+      "content_en": "The largest, strongest, and only freely movable bone of the adult human skull, hinged at the temporomandibular joints (TMJ). Function: Holds the lower teeth and moves up, down, and sideways to enable biting, chewing, and clear speech.",
+      "content_te": "పెద్దవారి పుర్రెలో అతి పెద్ద, బలమైన మరియు స్వేచ్ఛగా కదలగల ఏకైక ఎముక; ఇది TMJ కీళ్ల వద్ద కలుస్తుంది. పని: దిగువ దంతాలను పట్టుకుని పైకి, కిందికి, పక్కలకు కదులుతూ కొరకడం, నమలడం మరియు మాట్లాడటంలో సహాయపడుతుంది.",
+      "source_title": "Anatomy and Physiology 2e — Section 7.2 The Skull",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+      "source_publisher": "OpenStax (Rice University)"
+    },
+    {
+      "doc_id": "VC-001-DOC-M01",
+      "card_id": "VC-001",
+      "module_id": "skull",
+      "component_id": null,
+      "doc_type": "misconception_correction",
+      "title": "Myth: The human skull is one single solid bone.",
+      "content_en": "Common misconception: 'The human skull is one single solid bone.' Correction: It is actually 22 separate bones tightly interlocked along fibrous seams called sutures (plus the movable mandible).",
+      "content_te": "అపోహకు వివరణ: పుర్రె ఒకే ఎముక కాదు; ఇది సూచర్లు అనే గట్టి కీళ్లతో కలిసిన 22 వేర్వేరు ఎముకల సముదాయం.",
+      "source_title": "Anatomy and Physiology 2e — Section 7.2 The Skull",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+      "source_publisher": "OpenStax (Rice University)"
+    },
+    {
+      "doc_id": "VC-001-DOC-M02",
+      "card_id": "VC-001",
+      "module_id": "skull",
+      "component_id": null,
+      "doc_type": "misconception_correction",
+      "title": "Myth: Teeth are bones.",
+      "content_en": "Common misconception: 'Teeth are bones.' Correction: Teeth are hard mineral structures covered in enamel and anchored in the jaws, but unlike bones they lack living marrow and cannot heal fractures.",
+      "content_te": "అపోహకు వివరణ: దంతాలు ఎముకలు కావు. వాటిపై ఎనామెల్ పొర ఉంటుంది మరియు అవి విరిగితే ఎముకల్లా స్వయంగా అతుక్కోలేవు.",
+      "source_title": "Anatomy and Physiology 2e — Section 7.2 The Skull",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+      "source_publisher": "OpenStax (Rice University)"
+    },
+    {
+      "doc_id": "VC-001-DOC-M03",
+      "card_id": "VC-001",
+      "module_id": "skull",
+      "component_id": null,
+      "doc_type": "misconception_correction",
+      "title": "Myth: Both the upper and lower jaws move when we chew.",
+      "content_en": "Common misconception: 'Both the upper and lower jaws move when we chew.' Correction: Only the lower jaw (mandible) moves during chewing; the upper jaw (maxilla) is fused to the rest of the skull.",
+      "content_te": "అపోహకు వివరణ: నమిలేటప్పుడు దిగువ దవడ మాత్రమే కదులుతుంది; పై దవడ పుర్రెతో గట్టిగా కలిసి ఉంటుంది.",
+      "source_title": "Anatomy and Physiology 2e — Section 7.2 The Skull",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+      "source_publisher": "OpenStax (Rice University)"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Suture",
+      "term_te": "సూచర్ (అస్థిబంధం)",
+      "definition_en": "An immovable fibrous joint connecting adjacent bones of the skull.",
+      "definition_te": "పుర్రెలోని పక్కపక్క ఎముకలను గట్టిగా కలిపే కదలని కీలు."
+    },
+    {
+      "term": "Fontanelle",
+      "term_te": "ఫాంటనెల్",
+      "definition_en": "A soft membranous gap between unfused cranial bones in an infant's skull.",
+      "definition_te": "శిశువు పుర్రెలో ఎముకల మధ్య ఉండే మెత్తని ఖాళీ భాగం."
+    },
+    {
+      "term": "Foramen Magnum",
+      "term_te": "ఫొరామెన్ మాగ్నమ్",
+      "definition_en": "The large opening at the base of the occipital bone where the spinal cord exits the skull.",
+      "definition_te": "పుర్రె అడుగుభాగంలో వెన్నుపాము బయటకు వెళ్ళే పెద్ద రంధ్రం."
+    },
+    {
+      "term": "Paranasal Sinus",
+      "term_te": "సైనస్",
+      "definition_en": "An air-filled cavity inside facial or cranial bones connected to the nasal cavity.",
+      "definition_te": "నాసికా కుహరానికి అనుసంధానమైన ఎముకలలోని గాలితో నిండిన ఖాళీ."
+    },
+    {
+      "term": "TMJ",
+      "term_te": "టీఎమ్‌జే (దవడ కీలు)",
+      "definition_en": "Temporomandibular joint—the hinge connecting the mandible to the temporal bone.",
+      "definition_te": "దిగువ దవడను టెంపొరల్ ఎముకతో కలిపే కీలు."
+    }
+  ],
+  "references": [
+    {
+      "title": "Anatomy and Physiology 2e — Section 7.2 The Skull",
+      "publisher": "OpenStax (Rice University)",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+      "license_or_access": "CC BY 4.0"
+    },
+    {
+      "title": "Anatomy, Head and Neck, Skull",
+      "publisher": "StatPearls / NCBI Bookshelf (NLM)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK499834/",
+      "license_or_access": "Open Access (NCBI)"
+    }
+  ]
+}

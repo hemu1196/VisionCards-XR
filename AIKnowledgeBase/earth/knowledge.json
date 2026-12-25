@@ -1,0 +1,208 @@
+{
+  "schema_version": "1.0.0-draft",
+  "card_id": "VC-003",
+  "module_id": "earth",
+  "title": "Earth's Internal Structure",
+  "title_te": "భూమి అంతర్గత నిర్మాణం",
+  "category": "Earth Science · Geophysics",
+  "document_count": 11,
+  "faq_count": 15,
+  "documents": [
+    {
+      "doc_id": "VC-003-DOC-INTRO",
+      "card_id": "VC-003",
+      "module_id": "earth",
+      "component_id": null,
+      "doc_type": "overview",
+      "title": "Earth's Internal Structure — Overview",
+      "content_en": "Beneath our feet, Earth is built like a giant onion of concentric layers with distinct compositions, temperatures, and physical states. Scientists cannot drill to the center, so they study seismic waves from earthquakes to map the thin outer crust, the thick rocky mantle, the molten liquid outer core, and the super-hot solid iron-nickel inner core.",
+      "content_te": "మన కాళ్ళ క్రింద భూమి ఉల్లిపాయ వలె అనేక పొరలుగా నిర్మితమై ఉంది. భూకంపాల నుండి వచ్చే భూకంప తరంగాలను (seismic waves) అధ్యయనం చేయడం ద్వారా శాస్త్రవేత్తలు భూమి లోపలి భాగాలను గుర్తించారు: పలుచని భూపటలం (crust), మందమైన శిలా మండలం (mantle), ద్రవ రూప బాహ్య గర్భం (outer core), మరియు ఘన రూప అంతర గర్భం (inner core).",
+      "source_title": "Inside the Earth",
+      "source_url": "https://pubs.usgs.gov/gip/dynamic/inside.html",
+      "source_publisher": "U.S. Geological Survey (USGS)"
+    },
+    {
+      "doc_id": "VC-003-DOC-C01",
+      "card_id": "VC-003",
+      "module_id": "earth",
+      "component_id": "earth.crust",
+      "doc_type": "component",
+      "title": "Crust",
+      "title_te": "భూపటలం (క్రస్ట్)",
+      "content_en": "Earth's thin, rigid outermost rocky shell—about 5–10 km thick beneath oceans and 30–70 km thick beneath continents. Function: Forms continents and ocean basins, hosts all known life, and fractures into moving tectonic plates.",
+      "content_te": "భూమి యొక్క బయటి సన్నని రాతి పొర; సముద్రాల కింద 5–10 కి.మీ., ఖండాల కింద 30–70 కి.మీ. మందం ఉంటుంది. పని: ఖండాలు మరియు మహాసముద్రాలను ఏర్పరుస్తుంది, జీవానికి ఆవాసంగా ఉంటుంది మరియు టెక్టోనిక్ ప్లేట్లుగా విడిపోయి ఉంటుంది.",
+      "source_title": "Inside the Earth",
+      "source_url": "https://pubs.usgs.gov/gip/dynamic/inside.html",
+      "source_publisher": "U.S. Geological Survey (USGS)"
+    },
+    {
+      "doc_id": "VC-003-DOC-C02",
+      "card_id": "VC-003",
+      "module_id": "earth",
+      "component_id": "earth.lithosphere",
+      "doc_type": "component",
+      "title": "Lithosphere",
+      "title_te": "శిలావరణం (లిథోస్పియర్)",
+      "content_en": "The cool, rigid outer shell combining the entire crust and the uppermost solid mantle (roughly 100 km thick). Function: Breaks into tectonic plates that slowly glide across the softer asthenosphere beneath them.",
+      "content_te": "మొత్తం భూపటలం మరియు పై మ్యాంటిల్ యొక్క గట్టి భాగం కలిసి ఏర్పడిన పొర (సుమారు 100 కి.మీ.). పని: టెక్టోనిక్ ప్లేట్లుగా విడిపోయి, దిగువన ఉన్న మృదువైన అస్థెనోస్పియర్‌పై నెమ్మదిగా కదులుతాయి.",
+      "source_title": "Inside the Earth",
+      "source_url": "https://pubs.usgs.gov/gip/dynamic/inside.html",
+      "source_publisher": "U.S. Geological Survey (USGS)"
+    },
+    {
+      "doc_id": "VC-003-DOC-C03",
+      "card_id": "VC-003",
+      "module_id": "earth",
+      "component_id": "earth.asthenosphere",
+      "doc_type": "component",
+      "title": "Asthenosphere",
+      "title_te": "అస్థెనోస్పియర్",
+      "content_en": "A weak, ductile, hot zone of upper mantle rock capable of flowing very slowly like warm putty over millions of years. Function: Acts as the yielding layer that enables rigid tectonic plates above it to drift, collide, and subduct.",
+      "content_te": "పై మ్యాంటిల్‌లో నెమ్మదిగా ప్రవహించగల మృదువైన, వేడి రాతి ప్రాంతం. పని: పైనున్న గట్టి టెక్టోనిక్ ప్లేట్లు కదలడానికి, ఢీకొనడానికి సహకరిస్తుంది.",
+      "source_title": "Inside the Earth",
+      "source_url": "https://pubs.usgs.gov/gip/dynamic/inside.html",
+      "source_publisher": "U.S. Geological Survey (USGS)"
+    },
+    {
+      "doc_id": "VC-003-DOC-C04",
+      "card_id": "VC-003",
+      "module_id": "earth",
+      "component_id": "earth.upper-mantle",
+      "doc_type": "component",
+      "title": "Upper Mantle",
+      "title_te": "ఎగువ మ్యాంటిల్",
+      "content_en": "Extends from the Moho boundary beneath the crust down to roughly 660 km depth, rich in silicate minerals like olivine. Function: Supplies magma sources along plate boundaries and participates in thermal convection currents.",
+      "content_te": "భూపటలం కింద నుండి సుమారు 660 కి.మీ. లోతు వరకు విస్తరించి ఉన్న సిలికేట్ రాళ్ల పొర. పని: ప్లేట్ సరిహద్దుల వద్ద మాగ్మాకు మూలంగా ఉండి ఉష్ణ సంవహనంలో పాల్గొంటుంది.",
+      "source_title": "Inside the Earth",
+      "source_url": "https://pubs.usgs.gov/gip/dynamic/inside.html",
+      "source_publisher": "U.S. Geological Survey (USGS)"
+    },
+    {
+      "doc_id": "VC-003-DOC-C05",
+      "card_id": "VC-003",
+      "module_id": "earth",
+      "component_id": "earth.lower-mantle",
+      "doc_type": "component",
+      "title": "Lower Mantle",
+      "title_te": "దిగువ మ్యాంటిల్",
+      "content_en": "The thickest layer of Earth (660 km to ~2,890 km deep), consisting of dense, high-pressure solid silicate minerals. Function: Transfers immense heat outward from the core to the upper mantle over geologic timescales.",
+      "content_te": "660 కి.మీ. నుండి 2,890 కి.మీ. లోతు వరకు ఉండే భూమిలో అతి మందమైన దట్టమైన ఘన పొర. పని: భూగర్భం నుండి అపారమైన వేడిని ఎగువ పొరలకు నెమ్మదిగా బదిలీ చేస్తుంది.",
+      "source_title": "Inside the Earth",
+      "source_url": "https://pubs.usgs.gov/gip/dynamic/inside.html",
+      "source_publisher": "U.S. Geological Survey (USGS)"
+    },
+    {
+      "doc_id": "VC-003-DOC-C06",
+      "card_id": "VC-003",
+      "module_id": "earth",
+      "component_id": "earth.outer-core",
+      "doc_type": "component",
+      "title": "Outer Core",
+      "title_te": "బాహ్య గర్భం (అవుటర్ కోర్)",
+      "content_en": "A molten liquid layer (~2,890–5,150 km deep) made mainly of iron and nickel; S-waves cannot travel through it. Function: Churning liquid iron generates electrical currents that produce Earth's global magnetic field (geodynamo).",
+      "content_te": "సుమారు 2,890 నుండి 5,150 కి.మీ. లోతులో ఇనుము, నికెల్‌తో కూడిన ద్రవ పొర; S-తరంగాలు ఇందులో ప్రయాణించలేవు. పని: కదిలే ద్రవ ఇనుము విద్యుత్ ప్రవాహాలను సృష్టించి భూమి అయస్కాంత క్షేత్రాన్ని ఏర్పరుస్తుంది.",
+      "source_title": "Inside the Earth",
+      "source_url": "https://pubs.usgs.gov/gip/dynamic/inside.html",
+      "source_publisher": "U.S. Geological Survey (USGS)"
+    },
+    {
+      "doc_id": "VC-003-DOC-C07",
+      "card_id": "VC-003",
+      "module_id": "earth",
+      "component_id": "earth.inner-core",
+      "doc_type": "component",
+      "title": "Inner Core",
+      "title_te": "అంతర గర్భం (ఇన్నర్ కోర్)",
+      "content_en": "Earth's central solid sphere (radius ~1,220 km), primarily iron and nickel, at temperatures comparable to the Sun's surface (~5,000–6,000 °C). Function: Stays solid despite extreme heat due to crushing pressure, radiating heat that powers outer-core convection.",
+      "content_te": "సుమారు 1,220 కి.మీ. వ్యాసార్థం గల ఘన రూప ఇనుము-నికెల్ గోళం; సూర్యుడి ఉపరితలం అంత వేడిగా ఉంటుంది. పని: విపరీతమైన పీడనం వల్ల ఘనంగా ఉండి, బాహ్య గర్భానికి వేడిని అందిస్తుంది.",
+      "source_title": "Inside the Earth",
+      "source_url": "https://pubs.usgs.gov/gip/dynamic/inside.html",
+      "source_publisher": "U.S. Geological Survey (USGS)"
+    },
+    {
+      "doc_id": "VC-003-DOC-M01",
+      "card_id": "VC-003",
+      "module_id": "earth",
+      "component_id": null,
+      "doc_type": "misconception_correction",
+      "title": "Myth: The entire mantle is a swirling ocean of liquid magma.",
+      "content_en": "Common misconception: 'The entire mantle is a swirling ocean of liquid magma.' Correction: Most of the mantle is hot, solid rock that flows extremely slowly (centimeters per year). Magma forms only in localized melting pockets.",
+      "content_te": "అపోహకు వివరణ: మ్యాంటిల్ ఎక్కువగా గట్టి వేడి రాతి పొర; ఇది సంవత్సరానికి కొద్ది సెంటీమీటర్లు మాత్రమే నెమ్మదిగా కదులుతుంది.",
+      "source_title": "Inside the Earth",
+      "source_url": "https://pubs.usgs.gov/gip/dynamic/inside.html",
+      "source_publisher": "U.S. Geological Survey (USGS)"
+    },
+    {
+      "doc_id": "VC-003-DOC-M02",
+      "card_id": "VC-003",
+      "module_id": "earth",
+      "component_id": null,
+      "doc_type": "misconception_correction",
+      "title": "Myth: Scientists learned about Earth's core by drilling all the way down to it.",
+      "content_en": "Common misconception: 'Scientists learned about Earth's core by drilling all the way down to it.' Correction: Drilling has reached less than 0.2% of Earth's radius; core knowledge comes from seismic waves, gravity data, and meteorites.",
+      "content_te": "అపోహకు వివరణ: డ్రిల్లింగ్ 0.2% కూడా దాటలేదు; భూమి లోపలి రహస్యాలను భూకంప తరంగాల ద్వారా తెలుసుకున్నాము.",
+      "source_title": "Inside the Earth",
+      "source_url": "https://pubs.usgs.gov/gip/dynamic/inside.html",
+      "source_publisher": "U.S. Geological Survey (USGS)"
+    },
+    {
+      "doc_id": "VC-003-DOC-M03",
+      "card_id": "VC-003",
+      "module_id": "earth",
+      "component_id": null,
+      "doc_type": "misconception_correction",
+      "title": "Myth: Earth's inner core is liquid because it is the hottest layer.",
+      "content_en": "Common misconception: 'Earth's inner core is liquid because it is the hottest layer.' Correction: Although extremely hot (~5,400 °C), immense overlying pressure squeezes the iron-nickel atoms into a dense solid.",
+      "content_te": "అపోహకు వివరణ: విపరీతమైన వేడి ఉన్నా, పైన ఉన్న పొరల అత్యధిక పీడనం వల్ల అంతర గర్భం ఘన రూపంలో ఉంటుంది.",
+      "source_title": "Inside the Earth",
+      "source_url": "https://pubs.usgs.gov/gip/dynamic/inside.html",
+      "source_publisher": "U.S. Geological Survey (USGS)"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Seismic Wave",
+      "term_te": "భూకంప తరంగం",
+      "definition_en": "Vibrations traveling through Earth released by earthquakes or explosions, used to image internal layers.",
+      "definition_te": "భూకంపాల వల్ల భూమిలో ప్రయాణించే కంపనాలు."
+    },
+    {
+      "term": "P-wave",
+      "term_te": "పీ-తరంగం (ప్రాథమిక)",
+      "definition_en": "Fast primary compressional wave that travels through both solids and liquids.",
+      "definition_te": "ఘన మరియు ద్రవ రెండింటిలోనూ వేగంగా ప్రయాణించే తరంగం."
+    },
+    {
+      "term": "S-wave",
+      "term_te": "ఎస్-తరంగం (ద్వితీయ)",
+      "definition_en": "Slower secondary shear wave that can travel only through solids, not liquids.",
+      "definition_te": "ఘన పదార్థాలలో మాత్రమే ప్రయాణించే తరంగం."
+    },
+    {
+      "term": "Geodynamo",
+      "term_te": "జియోడైనమో",
+      "definition_en": "The process by which convection of liquid iron in the outer core generates Earth's magnetic field.",
+      "definition_te": "బాహ్య గర్భంలోని ద్రవ ఇనుము కదలికల వల్ల అయస్కాంత క్షేత్రం పుట్టే ప్రక్రియ."
+    },
+    {
+      "term": "Moho Discontinuity",
+      "term_te": "మోహో సరిహద్దు",
+      "definition_en": "The boundary separating Earth's crust from the denser mantle below.",
+      "definition_te": "భూపటలం మరియు మ్యాంటిల్‌ను వేరు చేసే సరిహద్దు."
+    }
+  ],
+  "references": [
+    {
+      "title": "Inside the Earth",
+      "publisher": "U.S. Geological Survey (USGS)",
+      "url": "https://pubs.usgs.gov/gip/dynamic/inside.html",
+      "license_or_access": "Public Domain (US Government)"
+    },
+    {
+      "title": "Earth's Layers & Magnetic Field Overview",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/earth/facts/",
+      "license_or_access": "Public Domain (US Government)"
+    }
+  ]
+}

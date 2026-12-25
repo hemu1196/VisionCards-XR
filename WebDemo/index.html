@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VisionCards XR — Interactive Browser Concept Demo</title>
+  <link rel="icon" type="image/svg+xml" href="assets/branding/app-icon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Honest Scope Disclaimer Banner -->
+  <div class="disclaimer-bar" role="note" aria-label="Concept demonstration notice">
+    <span class="dot" aria-hidden="true"></span>
+    <strong>Browser-Based Concept Demonstration:</strong>
+    This static preview showcases the five finalized cards, bilingual content, animated diagrams, and sample quizzes. It is <em>not</em> the Meta Quest 3 Mixed Reality app and performs <em>no</em> live XR tracking.
+  </div>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="VisionCards XR Home">
+        <img src="assets/branding/logo-primary.svg" alt="VisionCards XR" height="40" />
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#cards">Cards</a>
+        <a href="#explorer">Explorer</a>
+        <a href="#quiz">Quiz</a>
+        <a href="#workflow">Workflow</a>
+        <a href="#architecture">Architecture</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="lang-toggle" role="group" aria-label="Content language">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="te">తెలుగు</button>
+        </div>
+        <a class="btn-outline" href="https://github.com/hemu1196/VisionCards-XR" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">ACADEMIC MULTI-DOMAIN LEARNING · AR / VR / MR CONCEPT</div>
+          <h1>Physical cards transformed into <span>interactive spatial learning.</span></h1>
+          <p class="hero-sub">
+            <strong>VisionCards XR</strong> pairs pocket-sized 85.6 × 54 mm printed cards with bilingual
+            English &amp; Telugu explanations, verified assessments, a RAG-ready knowledge base, and a
+            planned Meta Quest 3 Unity experience.
+          </p>
+          <div class="hero-ctas">
+            <a href="#cards" class="btn-primary">Explore Five Cards</a>
+            <a href="#quiz" class="btn-secondary">Take Sample Quiz</a>
+          </div>
+          <div class="hero-stats" aria-label="Implemented Mac-side assets">
+            <div class="stat"><strong>5</strong><span>Finalized Cards</span></div>
+            <div class="stat"><strong>100</strong><span>Verified Questions</span></div>
+            <div class="stat"><strong>75</strong><span>AI KB FAQs</span></div>
+            <div class="stat"><strong>EN / TE</strong><span>Bilingual Data</span></div>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="Interactive Solar System preview canvas">
+          <div class="hero-stage">
+            <div class="hero-stage-bar">
+              <span class="pill-dark">CONCEPT PREVIEW</span>
+              <span class="stage-meta">ISO/IEC 7810 ID-1 · 85.6 × 54 mm</span>
+            </div>
+            <div class="hero-card-stack">
+              <img src="assets/cards/VC-003_earth_front.svg" alt="VC-003 Earth Card" class="stack-card stack-back" />
+              <img src="assets/cards/VC-002_heart_front.svg" alt="VC-002 Heart Card" class="stack-card stack-mid" />
+              <img src="assets/cards/VC-004_solar-system_front.svg" alt="VC-004 Solar System Card" class="stack-card stack-front" />
+            </div>
+            <p class="stage-caption">Card marker zones are replaceable placeholders pending HP Victus / Quest 3 validation.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Five Interactive Double-Sided Cards -->
+    <section id="cards" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">TASK C · PHYSICAL CARD DECK</span>
+            <h2>Five Finalized Educational Cards</h2>
+            <p>Select any card to inspect its front and back side in 3D flip preview, or open it directly in the interactive module explorer below.</p>
+          </div>
+        </div>
+        <div id="card-grid" class="card-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Interactive Module Explorer -->
+    <section id="explorer" class="section section-tinted">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">INTERACTIVE MODULE EXPLORER</span>
+            <h2 id="explorer-title">Human Skull</h2>
+            <p id="explorer-subtitle">Switch modules to explore animated lightweight SVG/Canvas diagrams, components, bilingual explanations, misconceptions, and verified FAQs.</p>
+          </div>
+          <div id="module-tabs" class="module-tabs" role="tablist" aria-label="Select educational module"></div>
+        </div>
+
+        <div class="explorer-grid">
+          <!-- Animated Lightweight Visual Stage -->
+          <div class="visual-panel">
+            <div class="visual-header">
+              <span id="visual-card-id" class="id-badge">VC-001</span>
+              <span id="visual-category" class="cat-text">Anatomy · Osteology</span>
+              <span class="concept-tag">SVG / Canvas Demo</span>
+            </div>
+            <div id="visual-stage" class="visual-stage"></div>
+            <div id="visual-controls" class="visual-controls"></div>
+            <p id="visual-caption" class="visual-caption"></p>
+          </div>
+
+          <!-- Bilingual Knowledge Panel -->
+          <div class="info-panel">
+            <p id="module-intro" class="module-intro"></p>
+            <div class="info-tabs" role="tablist" aria-label="Module information sections">
+              <button type="button" class="info-tab active" data-tab="components">Components</button>
+              <button type="button" class="info-tab" data-tab="facts">Facts &amp; Examples</button>
+              <button type="button" class="info-tab" data-tab="myths">Myths vs Facts</button>
+              <button type="button" class="info-tab" data-tab="glossary">Glossary</button>
+              <button type="button" class="info-tab" data-tab="faqs">AI KB FAQs</button>
+            </div>
+            <div id="info-body" class="info-body" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sample Interactive Quiz -->
+    <section id="quiz" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">TASK E · 100-QUESTION BANK PREVIEW</span>
+            <h2>Interactive Sample Quiz</h2>
+            <p>Test your knowledge using the exact verified questions stored in <code>LearningContent/</code> — including MCQ, True/False, Identify Structure, Conceptual, and Application items.</p>
+          </div>
+        </div>
+
+        <div class="quiz-shell">
+          <div class="quiz-controls">
+            <label>
+              <span>Module</span>
+              <select id="quiz-module">
+                <option value="all">All 5 Modules (Mixed)</option>
+                <option value="skull">VC-001 · Human Skull</option>
+                <option value="heart">VC-002 · Human Heart</option>
+                <option value="earth">VC-003 · Earth's Internal Structure</option>
+                <option value="solar-system">VC-004 · Solar System</option>
+                <option value="volcano">VC-005 · Volcano</option>
+              </select>
+            </label>
+            <label>
+              <span>Questions</span>
+              <select id="quiz-count">
+                <option value="5" selected>5 Questions</option>
+                <option value="10">10 Questions</option>
+                <option value="20">20 Questions (Full Module)</option>
+              </select>
+            </label>
+            <button type="button" id="quiz-start" class="btn-primary">Start Quiz</button>
+          </div>
+
+          <div id="quiz-area" class="quiz-area">
+            <p class="quiz-placeholder">Choose a module and click <strong>Start Quiz</strong> to begin.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proposed Card Workflow -->
+    <section id="workflow" class="section section-tinted">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">PROPOSED END-TO-END WORKFLOW</span>
+            <h2>How VisionCards XR Connects Print to Spatial Learning</h2>
+            <p>Clearly distinguishing what works right now in the browser from what is planned on the HP Victus / Meta Quest 3 system.</p>
+          </div>
+        </div>
+        <div class="workflow-grid">
+          <article class="wf-step">
+            <div class="wf-num">01</div>
+            <span class="status-pill done">Implemented</span>
+            <h3>Select Physical Card</h3>
+            <p>Student picks one of the five standardized 85.6 × 54 mm printed cards (<code>VC-001</code>–<code>VC-005</code>) and reads the objectives on the back.</p>
+          </article>
+          <article class="wf-step">
+            <div class="wf-num">02</div>
+            <span class="status-pill planned">Planned · Quest 3</span>
+            <h3>Optical Marker / QR Scan</h3>
+            <p>Meta Quest 3 passthrough camera will detect the replaceable visual marker zone to resolve the unique Card ID. <em>Not yet validated.</em></p>
+          </article>
+          <article class="wf-step">
+            <div class="wf-num">03</div>
+            <span class="status-pill planned">Planned · Victus</span>
+            <h3>Interactive 3D Model</h3>
+            <p>Unity maps logical component IDs (e.g., <code>heart.left-ventricle</code>) to Blender 3D meshes with grab, rotate, and cutaway inspection.</p>
+          </article>
+          <article class="wf-step">
+            <div class="wf-num">04</div>
+            <span class="status-pill ready">KB Ready · No LLM</span>
+            <h3>Grounded Tutor &amp; Quiz</h3>
+            <p>Verified EN/TE explanations and 100 assessment questions support mastery. Future RAG backend will index <code>AIKnowledgeBase/</code>.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- System Architecture & Tech Stack -->
+    <section id="architecture" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">DUAL-SYSTEM ARCHITECTURE</span>
+            <h2>Architecture &amp; Technology Stack</h2>
+            <p>Clean separation between System 2 (MacBook supporting development) and System 1 (HP Victus Unity/Blender XR development).</p>
+          </div>
+        </div>
+        <div class="arch-grid">
+          <div class="arch-card">
+            <div class="arch-head">
+              <h3>System 2 · MacBook</h3>
+              <span class="status-pill done">Completed Here</span>
+            </div>
+            <ul>
+              <li><strong>Branding &amp; Cards:</strong> SVG, HTML/CSS Print, Headless Chrome PDF/PNG, Python <code>qrcode</code></li>
+              <li><strong>Educational Data:</strong> Bilingual JSON (EN/TE), JSON Schema, 100 verified questions</li>
+              <li><strong>AI Knowledge Base:</strong> RAG-ready Markdown/JSON + 75 FAQs (no API keys stored)</li>
+              <li><strong>Concept Demo:</strong> Static HTML5, CSS3, ES JavaScript, SVG &amp; Canvas 2D</li>
+              <li><strong>QA Suite:</strong> Python 3, <code>pytest</code>, <code>jsonschema</code>, checklists</li>
+            </ul>
+          </div>
+          <div class="arch-card">
+            <div class="arch-head">
+              <h3>System 1 · HP Victus</h3>
+              <span class="status-pill planned">Planned / Separate</span>
+            </div>
+            <ul>
+              <li><strong>3D Modeling:</strong> Blender educational meshes (<code>BlenderAssets/</code>)</li>
+              <li><strong>XR Engine:</strong> Unity + OpenXR / Meta XR SDK (<code>UnityProject/</code>)</li>
+              <li><strong>Target Device:</strong> Meta Quest 3 Mixed Reality passthrough</li>
+              <li><strong>Data Bridge:</strong> <code>SharedContracts/</code> mapping logical component IDs</li>
+              <li><strong>Validation:</strong> Hardware optical tracking &amp; frame-rate testing</li>
+            </ul>
+          </div>
+          <div class="arch-card">
+            <div class="arch-head">
+              <h3>Future AI Tutor Service</h3>
+              <span class="status-pill ready">KB Prepared</span>
+            </div>
+            <ul>
+              <li><strong>Source Corpus:</strong> Citation-backed <code>AIKnowledgeBase/</code> (61 docs, 75 FAQs)</li>
+              <li><strong>Retrieval:</strong> Metadata-filtered vector search by <code>module_id</code> &amp; <code>component_id</code></li>
+              <li><strong>Grounding:</strong> Strict citation-first answers in English &amp; Telugu</li>
+              <li><strong>Status:</strong> No paid LLM API configured; zero secrets in repository</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/branding/logo-dark.svg" alt="VisionCards XR" height="36" />
+        <p>Academic concept demonstration for VisionCards XR. Not a live Mixed Reality build.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/hemu1196/VisionCards-XR" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+        <a href="#cards">Card Deck</a>
+        <a href="#quiz">Sample Quiz</a>
+        <a href="#architecture">Architecture</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data/content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,250 @@
+{
+  "schema_version": "1.0.0-draft",
+  "card_id": "VC-004",
+  "module_id": "solar-system",
+  "title": "Solar System",
+  "title_te": "సౌర కుటుంబం",
+  "category": "Astronomy · Astrophysics",
+  "document_count": 14,
+  "faq_count": 15,
+  "documents": [
+    {
+      "doc_id": "VC-004-DOC-INTRO",
+      "card_id": "VC-004",
+      "module_id": "solar-system",
+      "component_id": null,
+      "doc_type": "overview",
+      "title": "Solar System — Overview",
+      "content_en": "Our Solar System is a gravitationally bound family centered on the Sun, a G-type main-sequence star containing 99.86% of the system's mass. Orbiting around it are four rocky terrestrial planets (Mercury, Venus, Earth, Mars), the asteroid belt, two gas giants (Jupiter, Saturn), two ice giants (Uranus, Neptune), dwarf planets, moons, comets, and countless smaller bodies.",
+      "content_te": "మన సౌర కుటుంబం సూర్యుడిని కేంద్రంగా చేసుకుని గురుత్వాకర్షణ శక్తితో బంధించబడి ఉంది. సౌర కుటుంబ మొత్తం ద్రవ్యరాశిలో 99.86% సూర్యుడిలోనే ఉంటుంది. సూర్యుని చుట్టూ నాలుగు రాతి గ్రహాలు (బుధుడు, శుక్రుడు, భూమి, అంగారకుడు), గ్రహశకలాల పట్టీ, రెండు వాయు దిగ్గజాలు (బృహస్పతి, శని), మరియు రెండు మంచు దిగ్గజాలు (యురేనస్, నెప్ట్యూన్) తిరుగుతున్నాయి.",
+      "source_title": "Solar System Exploration — Our Solar System",
+      "source_url": "https://science.nasa.gov/solar-system/",
+      "source_publisher": "NASA Science"
+    },
+    {
+      "doc_id": "VC-004-DOC-C01",
+      "card_id": "VC-004",
+      "module_id": "solar-system",
+      "component_id": "solar-system.sun",
+      "doc_type": "component",
+      "title": "The Sun",
+      "title_te": "సూర్యుడు",
+      "content_en": "A luminous sphere of hot plasma (mostly hydrogen and helium) containing 99.86% of the Solar System's total mass. Function: Converts hydrogen into helium via nuclear fusion, providing light, heat, and the gravity anchoring every orbit.",
+      "content_te": "సౌర కుటుంబ ద్రవ్యరాశిలో 99.86% కలిగి ఉన్న హైడ్రోజన్, హీలియం వాయువుల మండుతున్న ప్లాస్మా నక్షత్రం. పని: కేంద్రక సంలీనం ద్వారా కాంతి, వేడిని అందిస్తుంది మరియు గ్రహాల కక్ష్యలను గురుత్వాకర్షణతో నిలుపుతుంది.",
+      "source_title": "Solar System Exploration — Our Solar System",
+      "source_url": "https://science.nasa.gov/solar-system/",
+      "source_publisher": "NASA Science"
+    },
+    {
+      "doc_id": "VC-004-DOC-C02",
+      "card_id": "VC-004",
+      "module_id": "solar-system",
+      "component_id": "solar-system.mercury",
+      "doc_type": "component",
+      "title": "Mercury",
+      "title_te": "బుధుడు",
+      "content_en": "The smallest and innermost rocky planet, covered in craters with almost no atmosphere. Function: Completes the fastest orbit around the Sun (about 88 Earth days) with extreme day-to-night temperature swings.",
+      "content_te": "సూర్యుడికి అత్యంత దగ్గరగా ఉన్న అతి చిన్న రాతి గ్రహం; దీనిపై వాతావరణం దాదాపు లేదు. పని: సుమారు 88 భూమి రోజులలో అత్యంత వేగంగా సూర్యుని చుట్టూ తిరుగుతుంది.",
+      "source_title": "Solar System Exploration — Our Solar System",
+      "source_url": "https://science.nasa.gov/solar-system/",
+      "source_publisher": "NASA Science"
+    },
+    {
+      "doc_id": "VC-004-DOC-C03",
+      "card_id": "VC-004",
+      "module_id": "solar-system",
+      "component_id": "solar-system.venus",
+      "doc_type": "component",
+      "title": "Venus",
+      "title_te": "శుక్రుడు",
+      "content_en": "Second planet from the Sun; similar in size to Earth but wrapped in thick carbon dioxide and sulfuric acid clouds. Function: Demonstrates a runaway greenhouse effect, making it the hottest planet (~465 °C) despite being farther than Mercury.",
+      "content_te": "పరిమాణంలో భూమిలా ఉన్నా, దట్టమైన కార్బన్ డయాక్సైడ్ మేఘాలతో కప్పబడిన రెండవ గ్రహం. పని: అత్యధిక గ్రీన్‌హౌస్ ప్రభావం వల్ల బుధుడి కంటే దూరంలో ఉన్నా అత్యంత వేడి గ్రహం.",
+      "source_title": "Solar System Exploration — Our Solar System",
+      "source_url": "https://science.nasa.gov/solar-system/",
+      "source_publisher": "NASA Science"
+    },
+    {
+      "doc_id": "VC-004-DOC-C04",
+      "card_id": "VC-004",
+      "module_id": "solar-system",
+      "component_id": "solar-system.earth",
+      "doc_type": "component",
+      "title": "Earth",
+      "title_te": "భూమి",
+      "content_en": "Third rocky planet from the Sun, with liquid water oceans, a nitrogen-oxygen atmosphere, and one large Moon. Function: Orbits in the habitable zone where temperatures sustain liquid water and life as we know it.",
+      "content_te": "ద్రవ నీరు, నైట్రోజన్-ఆక్సిజన్ వాతావరణం మరియు ఒక సహజ ఉపగ్రహం (చంద్రుడు) గల మూడవ గ్రహం. పని: జీవం మనుగడకు అనుకూలమైన ఉష్ణోగ్రత మరియు ద్రవ నీరు ఉన్న 'నివాసయోగ్య మండలం'లో తిరుగుతుంది.",
+      "source_title": "Solar System Exploration — Our Solar System",
+      "source_url": "https://science.nasa.gov/solar-system/",
+      "source_publisher": "NASA Science"
+    },
+    {
+      "doc_id": "VC-004-DOC-C05",
+      "card_id": "VC-004",
+      "module_id": "solar-system",
+      "component_id": "solar-system.mars",
+      "doc_type": "component",
+      "title": "Mars",
+      "title_te": "అంగారకుడు (కుజుడు)",
+      "content_en": "The reddish fourth terrestrial planet rich in iron-oxide dust, home to Olympus Mons and Valles Marineris. Function: A primary target for planetary exploration with rovers studying ancient riverbeds and potential past habitability.",
+      "content_te": "ఇనుప ఆక్సైడ్ ధూళి వల్ల ఎర్రగా కనిపించే నాలుగవ రాతి గ్రహం. పని: ప్రాచీన నీటి ఆనవాళ్లను అధ్యయనం చేయడానికి రోవర్లను పంపిన ప్రధాన గ్రహం.",
+      "source_title": "Solar System Exploration — Our Solar System",
+      "source_url": "https://science.nasa.gov/solar-system/",
+      "source_publisher": "NASA Science"
+    },
+    {
+      "doc_id": "VC-004-DOC-C06",
+      "card_id": "VC-004",
+      "module_id": "solar-system",
+      "component_id": "solar-system.asteroid-belt",
+      "doc_type": "component",
+      "title": "Asteroid Belt",
+      "title_te": "గ్రహశకలాల పట్టీ",
+      "content_en": "A broad ring of rocky leftovers orbiting between Mars and Jupiter, including dwarf planet Ceres. Function: Marks the transition between inner rocky worlds and outer giant planets, preserving clues from early Solar System formation.",
+      "content_te": "అంగారకుడు మరియు బృహస్పతి మధ్య తిరుగుతున్న రాతి శకలాల ప్రాంతం. పని: సౌర కుటుంబం పుట్టినప్పటి ప్రాచీన రాతి ఆధారాలను భద్రపరుస్తుంది.",
+      "source_title": "Solar System Exploration — Our Solar System",
+      "source_url": "https://science.nasa.gov/solar-system/",
+      "source_publisher": "NASA Science"
+    },
+    {
+      "doc_id": "VC-004-DOC-C07",
+      "card_id": "VC-004",
+      "module_id": "solar-system",
+      "component_id": "solar-system.jupiter",
+      "doc_type": "component",
+      "title": "Jupiter",
+      "title_te": "బృహస్పతి (గురు గ్రహం)",
+      "content_en": "The largest planet in the Solar System—a banded gas giant more than twice as massive as all other planets combined. Function: Hosts the centuries-old Great Red Spot storm and helps gravitationally shape asteroid and comet orbits.",
+      "content_te": "మిగిలిన అన్ని గ్రహాల మొత్తం ద్రవ్యరాశి కంటే రెట్టింపు పెద్దదైన అతి పెద్ద వాయు దిగ్గజం. పని: గ్రేట్ రెడ్ స్పాట్ తుఫానును కలిగి ఉండి, గురుత్వాకర్షణతో గ్రహశకల కక్ష్యలను ప్రభావితం చేస్తుంది.",
+      "source_title": "Solar System Exploration — Our Solar System",
+      "source_url": "https://science.nasa.gov/solar-system/",
+      "source_publisher": "NASA Science"
+    },
+    {
+      "doc_id": "VC-004-DOC-C08",
+      "card_id": "VC-004",
+      "module_id": "solar-system",
+      "component_id": "solar-system.saturn",
+      "doc_type": "component",
+      "title": "Saturn",
+      "title_te": "శని గ్రహం",
+      "content_en": "A gas giant famous for its vast, bright ring system made mostly of ice and rock particles. Function: Showcases planetary ring dynamics and diverse moons including Titan (thick atmosphere) and Enceladus (subsurface ocean).",
+      "content_te": "మంచు మరియు రాతి కణాలతో కూడిన అద్భుతమైన, ప్రకాశవంతమైన వలయాలకు ప్రసిద్ధి చెందిన వాయు దిగ్గజం. పని: వలయాల వ్యవస్థను మరియు టైటాన్, ఎన్సెలాడస్ వంటి ఆసక్తికర చంద్రులను కలిగి ఉంటుంది.",
+      "source_title": "Solar System Exploration — Our Solar System",
+      "source_url": "https://science.nasa.gov/solar-system/",
+      "source_publisher": "NASA Science"
+    },
+    {
+      "doc_id": "VC-004-DOC-C09",
+      "card_id": "VC-004",
+      "module_id": "solar-system",
+      "component_id": "solar-system.uranus",
+      "doc_type": "component",
+      "title": "Uranus",
+      "title_te": "యురేనస్",
+      "content_en": "A pale cyan ice giant tilted ~98° on its side, with faint rings and a cold methane-tinted atmosphere. Function: Exhibits extreme 42-year-long polar seasons as it rolls around the Sun.",
+      "content_te": "దాదాపు 98° పక్కకు వంగి తిరిగే లేత నీలం రంగు మంచు దిగ్గజం. పని: అత్యధిక వంపు కారణంగా ప్రతి ధ్రువంపై సుదీర్ఘమైన 42 సంవత్సరాల రుతువులను అనుభవిస్తుంది.",
+      "source_title": "Solar System Exploration — Our Solar System",
+      "source_url": "https://science.nasa.gov/solar-system/",
+      "source_publisher": "NASA Science"
+    },
+    {
+      "doc_id": "VC-004-DOC-C10",
+      "card_id": "VC-004",
+      "module_id": "solar-system",
+      "component_id": "solar-system.neptune",
+      "doc_type": "component",
+      "title": "Neptune",
+      "title_te": "నెప్ట్యూన్",
+      "content_en": "The eighth and farthest major planet, a deep-blue ice giant swept by the fastest supersonic winds in the Solar System. Function: Takes ~165 Earth years per orbit and demonstrates how planetary positions can be predicted mathematically using gravity.",
+      "content_te": "సూర్యుడికి అత్యంత దూరంగా ఉన్న ఎనిమిదవ మంచు దిగ్గజం; ఇక్కడ అత్యంత వేగవంతమైన గాలులు వీస్తాయి. పని: ఒక కక్ష్యకు సుమారు 165 సంవత్సరాలు తీసుకుంటుంది; దీనిని గణితపరంగా అంచనా వేసి కనుగొన్నారు.",
+      "source_title": "Solar System Exploration — Our Solar System",
+      "source_url": "https://science.nasa.gov/solar-system/",
+      "source_publisher": "NASA Science"
+    },
+    {
+      "doc_id": "VC-004-DOC-M01",
+      "card_id": "VC-004",
+      "module_id": "solar-system",
+      "component_id": null,
+      "doc_type": "misconception_correction",
+      "title": "Myth: Mercury is the hottest planet because it is closest to the Sun.",
+      "content_en": "Common misconception: 'Mercury is the hottest planet because it is closest to the Sun.' Correction: Venus is actually hotter (~465 °C) because its dense CO₂ atmosphere traps heat via a runaway greenhouse effect.",
+      "content_te": "అపోహకు వివరణ: బుధుడు దగ్గరగా ఉన్నా, దట్టమైన CO₂ వాతావరణం వల్ల శుక్రుడే అత్యంత వేడి గ్రహం.",
+      "source_title": "Solar System Exploration — Our Solar System",
+      "source_url": "https://science.nasa.gov/solar-system/",
+      "source_publisher": "NASA Science"
+    },
+    {
+      "doc_id": "VC-004-DOC-M02",
+      "card_id": "VC-004",
+      "module_id": "solar-system",
+      "component_id": null,
+      "doc_type": "misconception_correction",
+      "title": "Myth: Earth's seasons happen because Earth moves much closer to the Sun in summer.",
+      "content_en": "Common misconception: 'Earth's seasons happen because Earth moves much closer to the Sun in summer.' Correction: Seasons are caused by Earth's 23.5° axial tilt, not its tiny change in orbital distance.",
+      "content_te": "అపోహకు వివరణ: రుతువులు భూమి సూర్యుడికి దగ్గరవడం వల్ల కాదు, 23.5° అక్షపు వంపు వల్ల కలుగుతాయి.",
+      "source_title": "Solar System Exploration — Our Solar System",
+      "source_url": "https://science.nasa.gov/solar-system/",
+      "source_publisher": "NASA Science"
+    },
+    {
+      "doc_id": "VC-004-DOC-M03",
+      "card_id": "VC-004",
+      "module_id": "solar-system",
+      "component_id": null,
+      "doc_type": "misconception_correction",
+      "title": "Myth: The asteroid belt is a crowded obstacle field like in movies.",
+      "content_en": "Common misconception: 'The asteroid belt is a crowded obstacle field like in movies.' Correction: Asteroids are separated by hundreds of thousands of kilometers on average; spacecraft pass through easily.",
+      "content_te": "అపోహకు వివరణ: గ్రహశకలాల మధ్య లక్షలాది కిలోమీటర్ల ఖాళీ ఉంటుంది; అంతరిక్ష నౌకలు సులభంగా దాటగలవు.",
+      "source_title": "Solar System Exploration — Our Solar System",
+      "source_url": "https://science.nasa.gov/solar-system/",
+      "source_publisher": "NASA Science"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Astronomical Unit (AU)",
+      "term_te": "ఖగోళ యూనిట్ (AU)",
+      "definition_en": "The average distance between Earth and the Sun, roughly 149.6 million kilometers.",
+      "definition_te": "భూమి మరియు సూర్యుడి మధ్య సగటు దూరం (సుమారు 14.96 కోట్ల కి.మీ.)."
+    },
+    {
+      "term": "Terrestrial Planet",
+      "term_te": "రాతి గ్రహం",
+      "definition_en": "A compact inner planet made mostly of silicate rock and metal (Mercury, Venus, Earth, Mars).",
+      "definition_te": "ఎక్కువగా రాతి మరియు లోహాలతో కూడిన లోపలి గ్రహం."
+    },
+    {
+      "term": "Nuclear Fusion",
+      "term_te": "కేంద్రక సంలీనం",
+      "definition_en": "The reaction in the Sun's core where hydrogen nuclei merge into helium, releasing immense energy.",
+      "definition_te": "సూర్యుడి కేంద్రంలో హైడ్రోజన్ హీలియంగా మారి శక్తిని విడుదల చేసే ప్రక్రియ."
+    },
+    {
+      "term": "Greenhouse Effect",
+      "term_te": "గ్రీన్‌హౌస్ ప్రభావం",
+      "definition_en": "The trapping of outgoing thermal radiation by atmospheric gases such as CO₂ and water vapor.",
+      "definition_te": "CO₂ వంటి వాయువులు వాతావరణంలోని వేడిని బంధించే ప్రక్రియ."
+    },
+    {
+      "term": "Dwarf Planet",
+      "term_te": "మరుగుజ్జు గ్రహం",
+      "definition_en": "A round world orbiting the Sun that has not cleared its orbital path of other similar-sized objects (e.g., Pluto, Ceres).",
+      "definition_te": "సూర్యుని చుట్టూ తిరుగుతూ తన కక్ష్యను శుభ్రం చేసుకోలేని గోళాకార ఖగోళ వస్తువు."
+    }
+  ],
+  "references": [
+    {
+      "title": "Solar System Exploration — Our Solar System",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/solar-system/",
+      "license_or_access": "Public Domain (US Government)"
+    },
+    {
+      "title": "Astronomy 2e — Chapter 7 Other Worlds: An Introduction to the Solar System",
+      "publisher": "OpenStax (Rice University)",
+      "url": "https://openstax.org/books/astronomy-2e/pages/7-1-overview-of-our-planetary-system",
+      "license_or_access": "CC BY 4.0"
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "schema_version": "1.0.0-draft",
+  "module_id": "volcano",
+  "card_id": "VC-005",
+  "title": "Volcano",
+  "title_te": "అగ్నిపర్వతం",
+  "category": "Geology · Volcanology",
+  "difficulty_range": "Middle School – Undergraduate Intro",
+  "unity_asset_mapping_status": "logical_ids_only_pending_victus_blender_mapping",
+  "introduction": {
+    "en": "A volcano is an opening or rupture in Earth's crust where molten rock (magma), hot gases, and fragmented ash (tephra) escape from beneath the surface. Most active volcanoes form along tectonic plate boundaries—especially around the Pacific Ring of Fire—or above deep mantle hotspots, continually building mountains, islands, and fertile volcanic soils.",
+    "te": "అగ్నిపర్వతం అనేది భూపటలంలో ఏర్పడిన ఒక రంధ్రం లేదా పగులు. దీని ద్వారా భూమి లోపలి కరిగిన శిలలు (మాగ్మా), వేడి వాయువులు మరియు బూడిద బయటకు వస్తాయి. చాలా చురుకైన అగ్నిపర్వతాలు టెక్టోనిక్ ప్లేట్ సరిహద్దుల వద్ద (ముఖ్యంగా పసిఫిక్ రింగ్ ఆఫ్ ఫైర్ వద్ద) లేదా హాట్‌స్పాట్‌ల పైన ఏర్పడి కొత్త పర్వతాలను, ద్వీపాలను నిర్మిస్తాయి."
+  },
+  "learning_objectives": [
+    {
+      "en": "Identify core volcanic structures including the magma chamber, conduit, vent, crater, strata, and lava flow.",
+      "te": "మాగ్మా గది, నాళం, బిలం, క్రేటర్, పొరలు మరియు లావా ప్రవాహం వంటి అగ్నిపర్వత భాగాలను గుర్తించడం."
+    },
+    {
+      "en": "Distinguish underground magma from erupted surface lava and explain how dissolved gas drives explosivity.",
+      "te": "భూమి లోపలి మాగ్మాను, బయటకు వచ్చిన లావాను వేరు చేసి వాయువుల పాత్రను వివరించడం."
+    },
+    {
+      "en": "Explain why volcanoes cluster along tectonic plate boundaries and describe both hazards and benefits.",
+      "te": "టెక్టోనిక్ ప్లేట్ సరిహద్దుల వద్ద అగ్నిపర్వతాలు ఎందుకు ఏర్పడతాయో మరియు వాటి లాభనష్టాలను వివరించడం."
+    }
+  ],
+  "components": [
+    {
+      "component_id": "volcano.magma-chamber",
+      "name": "Magma Chamber",
+      "name_te": "మాగ్మా గది",
+      "description": {
+        "en": "A large subterranean reservoir of molten rock, dissolved gases, and crystals stored beneath a volcano.",
+        "te": "అగ్నిపర్వతం అడుగున కరిగిన శిలలు మరియు కరిగిన వాయువులు నిల్వ ఉండే పెద్ద భూగర్భ గది."
+      },
+      "function": {
+        "en": "Feeds eruptions; pressure builds when fresh magma rises or dissolved gases expand inside the chamber.",
+        "te": "కొత్త మాగ్మా మరియు వాయువుల పీడనం పెరిగినప్పుడు విస్ఫోటనాలకు ఇంధనాన్ని అందిస్తుంది."
+      }
+    },
+    {
+      "component_id": "volcano.conduit",
+      "name": "Main Conduit (Pipe)",
+      "name_te": "ప్రధాన నాళం (కండ్యూయిట్)",
+      "description": {
+        "en": "The nearly vertical underground channel linking the magma chamber upward to the summit crater.",
+        "te": "మాగ్మా గదిని శిఖర క్రేటర్‌తో కలిపే నిలువు భూగర్భ మార్గం."
+      },
+      "function": {
+        "en": "Serves as the primary highway carrying rising magma and expanding volcanic gases toward Earth's surface.",
+        "te": "మాగ్మా మరియు వేడి వాయువులు పైకి రావడానికి ప్రధాన మార్గంగా పనిచేస్తుంది."
+      }
+    },
+    {
+      "component_id": "volcano.side-vent",
+      "name": "Secondary Vent",
+      "name_te": "ద్వితీయ ద్వారం (సైడ్ వెంట్)",
+      "description": {
+        "en": "A smaller branch fracture channeling magma sideways out through the flank of a volcano.",
+        "te": "అగ్నిపర్వతం పక్క భాగం నుండి మాగ్మా బయటకు వచ్చే చిన్న శాఖా ద్వారం."
+      },
+      "function": {
+        "en": "Relieves subsurface pressure and can build smaller parasitic cones along the volcano's slopes.",
+        "te": "పీడనాన్ని తగ్గించి, పర్వత వాలుపై చిన్న ఉప-శంఖాలను ఏర్పరుస్తుంది."
+      }
+    },
+    {
+      "component_id": "volcano.crater",
+      "name": "Crater",
+      "name_te": "క్రేటర్ (అగ్నిబిలం)",
+      "description": {
+        "en": "The bowl-shaped depression surrounding the main summit vent where eruptions emerge.",
+        "te": "విస్ఫోటనం బయటకు వచ్చే శిఖర భాగం చుట్టూ ఉన్న గిన్నె ఆకారపు గుంత."
+      },
+      "function": {
+        "en": "Directs ash, gas, and molten rock outward; sometimes collects rainwater to form a crater lake during dormancy.",
+        "te": "లావా, బూడిదను బయటకు పంపుతుంది; విశ్రాంతి కాలంలో వర్షపు నీటితో సరస్సుగా మారవచ్చు."
+      }
+    },
+    {
+      "component_id": "volcano.ash-plume",
+      "name": "Ash & Gas Plume",
+      "name_te": "బూడిద మరియు వాయు మేఘం",
+      "description": {
+        "en": "A rising column of fine pulverized volcanic glass/rock particles, steam, CO₂, and sulfur dioxide.",
+        "te": "సన్నని రాతి కణాలు, ఆవిరి, కార్బన్ డయాక్సైడ్ మరియు సల్ఫర్ డయాక్సైడ్‌తో కూడిన ఎత్తైన మేఘం."
+      },
+      "function": {
+        "en": "Transports volcanic aerosols into the atmosphere, impacting aviation safety and temporary regional weather.",
+        "te": "వాయువులను వాతావరణంలోకి పంపుతుంది; విమానయానాన్ని మరియు తాత్కాలిక వాతావరణాన్ని ప్రభావితం చేస్తుంది."
+      }
+    },
+    {
+      "component_id": "volcano.lava-flow",
+      "name": "Lava Flow",
+      "name_te": "లావా ప్రవాహం",
+      "description": {
+        "en": "Streams of molten rock traveling across the ground after magma erupts out onto Earth's surface.",
+        "te": "భూమి ఉపరితలంపైకి వచ్చిన తర్వాత ప్రవహించే కరిగిన శిలల ప్రవాహం."
+      },
+      "function": {
+        "en": "Cools and hardens into volcanic rocks such as basalt or andesite, reshaping terrain and expanding coastlines.",
+        "te": "చల్లబడి గట్టిపడి బసాల్ట్ వంటి అగ్నిశిలలుగా మారి కొత్త భూభాగాలను ఏర్పరుస్తుంది."
+      }
+    },
+    {
+      "component_id": "volcano.strata",
+      "name": "Alternating Strata",
+      "name_te": "బూడిద-లావా పొరలు",
+      "description": {
+        "en": "Stacked layers of hardened lava flows and compacted ash/tephra typical of composite (stratovolcano) cones.",
+        "te": "గట్టిపడిన లావా మరియు బూడిద ఒకదానిపై ఒకటి పేరుకుపోయి ఏర్పడిన పొరలు."
+      },
+      "function": {
+        "en": "Builds steep, towering volcanic cones such as Mount Fuji, Mount Vesuvius, and Mount St. Helens.",
+        "te": "మౌంట్ ఫ్యూజి మరియు విసువియస్ వంటి ఎత్తైన స్ట్రాటో-అగ్నిపర్వతాలను నిర్మిస్తుంది."
+      }
+    },
+    {
+      "component_id": "volcano.pyroclastic-flow",
+      "name": "Pyroclastic Flow",
+      "name_te": "పైరోక్లాస్టిక్ ప్రవాహం",
+      "description": {
+        "en": "A fast-moving, ground-hugging density current of superheated gas, ash, and rock fragments.",
+        "te": "అత్యంత వేడి వాయువు, బూడిద మరియు రాళ్లతో వేగంగా వాలుపైకి దూసుకెళ్లే ప్రమాదకర ప్రవాహం."
+      },
+      "function": {
+        "en": "Represents the deadliest explosive volcanic hazard because of its extreme speed (>100 km/h) and heat.",
+        "te": "విపరీతమైన వేగం మరియు వేడి వల్ల అత్యంత ప్రమాదకరమైన అగ్నిపర్వత విపత్తు."
+      }
+    }
+  ],
+  "important_facts": [
+    {
+      "en": "Magma is molten rock beneath Earth's surface; once it erupts onto the surface, it is called lava.",
+      "te": "భూమి లోపల ఉంటే మాగ్మా అంటారు; ఉపరితలంపైకి బయటకు వస్తే దానిని లావా అంటారు."
+    },
+    {
+      "en": "Roughly 75% of the world's active volcanoes lie around the Pacific Ocean's 'Ring of Fire'.",
+      "te": "ప్రపంచంలోని సుమారు 75% చురుకైన అగ్నిపర్వతాలు పసిఫిక్ 'రింగ్ ఆఫ్ ఫైర్' వద్ద ఉన్నాయి."
+    },
+    {
+      "en": "India's only confirmed active volcano is Barren Island in the Andaman and Nicobar Islands.",
+      "te": "భారతదేశంలో ఉన్న ఏకైక చురుకైన అగ్నిపర్వతం అండమాన్-నికోబార్ దీవులలోని బ్యారెన్ ఐలాండ్."
+    },
+    {
+      "en": "Over time, weathered volcanic ash produces remarkably fertile soil rich in minerals for agriculture.",
+      "te": "కాలక్రమేణా అగ్నిపర్వత బూడిద ఖనిజాలతో నిండిన అత్యంత సారవంతమైన వ్యవసాయ నేలగా మారుతుంది."
+    }
+  ],
+  "real_world_examples": [
+    {
+      "title": "Barren Island (India)",
+      "en": "Located in the Andaman Sea, Barren Island is a classic stratovolcano sitting above the subduction zone of the Indian Plate.",
+      "te": "అండమాన్ సముద్రంలోని బ్యారెన్ ఐలాండ్ భారతదేశానికి చెందిన చురుకైన అగ్నిపర్వతం."
+    },
+    {
+      "title": "Hawaiian Islands (Hotspot Chain)",
+      "en": "Shield volcanoes like Kīlauea produce runny, low-viscosity basalt lava that flows smoothly over long distances.",
+      "te": "హవాయిలోని కిలాయే వంటి షీల్డ్ అగ్నిపర్వతాలు పలచని లావాను దూరం వరకు ప్రవహింపజేస్తాయి."
+    },
+    {
+      "title": "Volcano Monitoring Networks",
+      "en": "Seismometers, tiltmeters, GPS, and gas sensors help volcanologists detect rising magma before an eruption.",
+      "te": "సీస్మోమీటర్లు, జీపీఎస్ మరియు వాయు సెన్సార్ల ద్వారా శాస్త్రవేత్తలు విస్ఫోటనాలను ముందుగానే గమనిస్తారు."
+    }
+  ],
+  "common_misconceptions": [
+    {
+      "myth": "Magma and lava are two completely different substances.",
+      "correction_en": "They are the same molten rock material; the name changes strictly by location (underground = magma, on surface = lava).",
+      "correction_te": "రెండూ ఒకటే కరిగిన శిలా పదార్థం; భూమి లోపల మాగ్మా, బయట లావా అని పిలుస్తారు."
+    },
+    {
+      "myth": "Volcanic eruptions only cause destruction and have zero long-term benefits.",
+      "correction_en": "While hazardous during eruptions, volcanoes create fertile soils, geothermal energy, new land, and valuable mineral deposits.",
+      "correction_te": "విస్ఫోటనాలు ప్రమాదకరమైనప్పటికీ, దీర్ఘకాలంలో సారవంతమైన నేలలు, భూఉష్ణ శక్తి మరియు ఖనిజాలను ఇస్తాయి."
+    },
+    {
+      "myth": "A dormant volcano is permanently dead and can never erupt again.",
+      "correction_en": "Dormant volcanoes are simply resting and can reawaken centuries later; only extinct volcanoes are unlikely to erupt again.",
+      "correction_te": "నిద్రాణమైన అగ్నిపర్వతం శతాబ్దాల తర్వాత కూడా మళ్ళీ పేలవచ్చు; పూర్తిగా ఆగిపోయినవి మాత్రమే విలుప్తమైనవి."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Magma",
+      "term_te": "మాగ్మా",
+      "definition_en": "Molten or semi-molten rock, crystals, and dissolved gases stored beneath Earth's surface.",
+      "definition_te": "భూమి ఉపరితలం కింద ఉండే కరిగిన శిలలు మరియు వాయువులు."
+    },
+    {
+      "term": "Lava",
+      "term_te": "లావా",
+      "definition_en": "Magma that has emerged onto Earth's surface during a volcanic eruption.",
+      "definition_te": "విస్ఫోటనం ద్వారా భూమి ఉపరితలంపైకి వచ్చిన మాగ్మా."
+    },
+    {
+      "term": "Stratovolcano",
+      "term_te": "స్ట్రాటో-అగ్నిపర్వతం",
+      "definition_en": "A tall, steep conical volcano built of alternating layers of hardened lava and volcanic ash.",
+      "definition_te": "లావా మరియు బూడిద పొరలతో ఒకదానిపై ఒకటి నిర్మితమైన ఎత్తైన అగ్నిపర్వతం."
+    },
+    {
+      "term": "Ring of Fire",
+      "term_te": "రింగ్ ఆఫ్ ఫైర్",
+      "definition_en": "A horseshoe-shaped zone around the Pacific Ocean where tectonic subduction triggers frequent earthquakes and volcanoes.",
+      "definition_te": "పసిఫిక్ మహాసముద్రం చుట్టూ అధికంగా భూకంపాలు, అగ్నిపర్వతాలు సంభవించే ప్రాంతం."
+    },
+    {
+      "term": "Caldera",
+      "term_te": "కాల్డెరా",
+      "definition_en": "A huge cauldron-like depression formed when a volcano collapses after emptying a large magma chamber.",
+      "definition_te": "పెద్ద మాగ్మా గది ఖాళీ అయి పర్వతం కుప్పకూలిపోయినప్పుడు ఏర్పడే విశాలమైన గుంత."
+    }
+  ],
+  "references": [
+    {
+      "title": "Volcano Hazards Program — About Volcanoes",
+      "publisher": "U.S. Geological Survey (USGS)",
+      "url": "https://www.usgs.gov/programs/VHP/about-volcanoes",
+      "license_or_access": "Public Domain (US Government)"
+    },
+    {
+      "title": "Global Volcanism Program",
+      "publisher": "Smithsonian Institution",
+      "url": "https://volcano.si.edu/",
+      "license_or_access": "Open Academic Access"
+    }
+  ]
+}

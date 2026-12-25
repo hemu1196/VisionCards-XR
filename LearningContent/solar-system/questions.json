@@ -1,0 +1,278 @@
+{
+  "schema_version": "1.0.0-draft",
+  "module_id": "solar-system",
+  "card_id": "VC-004",
+  "total_questions": 20,
+  "questions": [
+    {
+      "question_id": "VC-004-Q01",
+      "module_id": "solar-system",
+      "difficulty": "easy",
+      "question_type": "multiple_choice",
+      "question": "Approximately what percentage of the Solar System's total mass is in the Sun?",
+      "options": ["50%", "75%", "90%", "99.86%"],
+      "correct_answer": "99.86%",
+      "explanation": "The Sun dominates the Solar System gravitationally because it holds nearly all of its mass.",
+      "related_component_id": "solar-system.sun",
+      "reference_source": "NASA Science: Solar System"
+    },
+    {
+      "question_id": "VC-004-Q02",
+      "module_id": "solar-system",
+      "difficulty": "easy",
+      "question_type": "multiple_choice",
+      "question": "Which planet is the largest in our Solar System?",
+      "options": ["Earth", "Saturn", "Jupiter", "Neptune"],
+      "correct_answer": "Jupiter",
+      "explanation": "Jupiter is more than twice as massive as all the other planets combined.",
+      "related_component_id": "solar-system.jupiter",
+      "reference_source": "NASA Science: Solar System"
+    },
+    {
+      "question_id": "VC-004-Q03",
+      "module_id": "solar-system",
+      "difficulty": "easy",
+      "question_type": "multiple_choice",
+      "question": "Which planet is the hottest on average in our Solar System?",
+      "options": ["Mercury", "Venus", "Earth", "Mars"],
+      "correct_answer": "Venus",
+      "explanation": "Venus's dense CO₂ atmosphere causes a runaway greenhouse effect reaching ~465 °C.",
+      "related_component_id": "solar-system.venus",
+      "reference_source": "NASA Science: Solar System"
+    },
+    {
+      "question_id": "VC-004-Q04",
+      "module_id": "solar-system",
+      "difficulty": "medium",
+      "question_type": "multiple_choice",
+      "question": "Which two planets lie directly on either side of the main Asteroid Belt?",
+      "options": [
+        "Earth and Mars",
+        "Mars and Jupiter",
+        "Jupiter and Saturn",
+        "Venus and Earth"
+      ],
+      "correct_answer": "Mars and Jupiter",
+      "explanation": "The main Asteroid Belt separates the rocky inner planets from the giant outer planets.",
+      "related_component_id": "solar-system.asteroid-belt",
+      "reference_source": "OpenStax Astronomy 2e, 7.1"
+    },
+    {
+      "question_id": "VC-004-Q05",
+      "module_id": "solar-system",
+      "difficulty": "medium",
+      "question_type": "multiple_choice",
+      "question": "Which pair of planets are classified as ice giants rather than gas giants?",
+      "options": [
+        "Jupiter and Saturn",
+        "Uranus and Neptune",
+        "Mercury and Venus",
+        "Earth and Mars"
+      ],
+      "correct_answer": "Uranus and Neptune",
+      "explanation": "Uranus and Neptune hold large mantles of water, ammonia, and methane 'ices'.",
+      "related_component_id": "solar-system.uranus",
+      "reference_source": "NASA Science: Solar System"
+    },
+    {
+      "question_id": "VC-004-Q06",
+      "module_id": "solar-system",
+      "difficulty": "hard",
+      "question_type": "multiple_choice",
+      "question": "Roughly how long does sunlight take to travel 1 Astronomical Unit (AU) from the Sun to Earth?",
+      "options": ["8 seconds", "8 minutes 20 seconds", "45 minutes", "8 hours"],
+      "correct_answer": "8 minutes 20 seconds",
+      "explanation": "At ~300,000 km/s, light covers ~149.6 million km in roughly 500 seconds.",
+      "related_component_id": "solar-system.earth",
+      "reference_source": "OpenStax Astronomy 2e, 7.1"
+    },
+    {
+      "question_id": "VC-004-Q07",
+      "module_id": "solar-system",
+      "difficulty": "easy",
+      "question_type": "true_false",
+      "question": "True or False: Mercury is the hottest planet because it is closest to the Sun.",
+      "options": ["True", "False"],
+      "correct_answer": "False",
+      "explanation": "Mercury lacks a thick atmosphere to retain heat; Venus is hotter due to its greenhouse effect.",
+      "related_component_id": "solar-system.mercury",
+      "reference_source": "NASA Science: Solar System"
+    },
+    {
+      "question_id": "VC-004-Q08",
+      "module_id": "solar-system",
+      "difficulty": "easy",
+      "question_type": "true_false",
+      "question": "True or False: Earth's seasons are caused mainly by its 23.5° axial tilt.",
+      "options": ["True", "False"],
+      "correct_answer": "True",
+      "explanation": "Axial tilt changes sunlight angle and day length across the year.",
+      "related_component_id": "solar-system.earth",
+      "reference_source": "NASA Science: Solar System"
+    },
+    {
+      "question_id": "VC-004-Q09",
+      "module_id": "solar-system",
+      "difficulty": "medium",
+      "question_type": "true_false",
+      "question": "True or False: Saturn is the only planet in the Solar System with rings.",
+      "options": ["True", "False"],
+      "correct_answer": "False",
+      "explanation": "Jupiter, Uranus, and Neptune also have fainter ring systems; Saturn's are simply the brightest.",
+      "related_component_id": "solar-system.saturn",
+      "reference_source": "NASA Science: Solar System"
+    },
+    {
+      "question_id": "VC-004-Q10",
+      "module_id": "solar-system",
+      "difficulty": "medium",
+      "question_type": "true_false",
+      "question": "True or False: The Asteroid Belt is tightly packed like a rock wall, making spacecraft travel impossible.",
+      "options": ["True", "False"],
+      "correct_answer": "False",
+      "explanation": "Asteroids are separated by immense distances; missions like Voyager and New Horizons crossed safely.",
+      "related_component_id": "solar-system.asteroid-belt",
+      "reference_source": "NASA Science: Solar System"
+    },
+    {
+      "question_id": "VC-004-Q11",
+      "module_id": "solar-system",
+      "difficulty": "easy",
+      "question_type": "identify_structure",
+      "question": "Identify the planet: known as the Red Planet because of iron-oxide dust on its surface.",
+      "options": ["Venus", "Mars", "Mercury", "Jupiter"],
+      "correct_answer": "Mars",
+      "explanation": "Oxidized iron minerals give Mars its signature reddish hue.",
+      "related_component_id": "solar-system.mars",
+      "reference_source": "NASA Science: Solar System"
+    },
+    {
+      "question_id": "VC-004-Q12",
+      "module_id": "solar-system",
+      "difficulty": "easy",
+      "question_type": "identify_structure",
+      "question": "Identify the planet: famous for its expansive, bright system of icy rings.",
+      "options": ["Saturn", "Uranus", "Earth", "Mars"],
+      "correct_answer": "Saturn",
+      "explanation": "Saturn's main rings span hundreds of thousands of kilometers yet are surprisingly thin.",
+      "related_component_id": "solar-system.saturn",
+      "reference_source": "NASA Science: Solar System"
+    },
+    {
+      "question_id": "VC-004-Q13",
+      "module_id": "solar-system",
+      "difficulty": "medium",
+      "question_type": "identify_structure",
+      "question": "Identify the planet: a pale cyan ice giant tilted roughly 98° so it appears to roll along its orbit.",
+      "options": ["Neptune", "Uranus", "Saturn", "Venus"],
+      "correct_answer": "Uranus",
+      "explanation": "Uranus has the most extreme axial tilt among the eight major planets.",
+      "related_component_id": "solar-system.uranus",
+      "reference_source": "NASA Science: Solar System"
+    },
+    {
+      "question_id": "VC-004-Q14",
+      "module_id": "solar-system",
+      "difficulty": "medium",
+      "question_type": "identify_structure",
+      "question": "Identify the planet: the farthest major planet from the Sun, taking ~165 Earth years per orbit.",
+      "options": ["Saturn", "Uranus", "Neptune", "Jupiter"],
+      "correct_answer": "Neptune",
+      "explanation": "Neptune orbits at roughly 30 AU and experiences the fastest sustained winds in the Solar System.",
+      "related_component_id": "solar-system.neptune",
+      "reference_source": "NASA Science: Solar System"
+    },
+    {
+      "question_id": "VC-004-Q15",
+      "module_id": "solar-system",
+      "difficulty": "medium",
+      "question_type": "conceptual",
+      "question": "Why don't planets fall straight into the Sun even though the Sun's gravity constantly pulls them inward?",
+      "options": [
+        "They have magnetic repulsion",
+        "Their high sideways (tangential) orbital velocity balances gravity into a stable orbit",
+        "Solar wind pushes them away as fast as gravity pulls",
+        "Gravity turns off outside Mercury"
+      ],
+      "correct_answer": "Their high sideways (tangential) orbital velocity balances gravity into a stable orbit",
+      "explanation": "An orbit is continuous free fall where sideways motion keeps the planet curving around the Sun.",
+      "related_component_id": "solar-system.sun",
+      "reference_source": "OpenStax Astronomy 2e, 7.1"
+    },
+    {
+      "question_id": "VC-004-Q16",
+      "module_id": "solar-system",
+      "difficulty": "hard",
+      "question_type": "conceptual",
+      "question": "What nuclear process generates energy deep inside the Sun's core?",
+      "options": [
+        "Combustion of coal",
+        "Nuclear fusion of hydrogen into helium",
+        "Radioactive fission of uranium",
+        "Friction between asteroids"
+      ],
+      "correct_answer": "Nuclear fusion of hydrogen into helium",
+      "explanation": "Immense core pressure and heat fuse hydrogen nuclei into helium, radiating energy.",
+      "related_component_id": "solar-system.sun",
+      "reference_source": "NASA Science: Solar System"
+    },
+    {
+      "question_id": "VC-004-Q17",
+      "module_id": "solar-system",
+      "difficulty": "hard",
+      "question_type": "conceptual",
+      "question": "Why was Pluto reclassified from a major planet to a dwarf planet in 2006?",
+      "options": [
+        "It stopped orbiting the Sun",
+        "It is not round",
+        "It has not cleared its orbital neighborhood of other icy bodies",
+        "It moved outside the Milky Way"
+      ],
+      "correct_answer": "It has not cleared its orbital neighborhood of other icy bodies",
+      "explanation": "Pluto shares the Kuiper Belt with numerous comparable icy objects.",
+      "related_component_id": null,
+      "reference_source": "NASA Science: Solar System"
+    },
+    {
+      "question_id": "VC-004-Q18",
+      "module_id": "solar-system",
+      "difficulty": "easy",
+      "question_type": "application",
+      "question": "Climate scientists study Venus to better understand what phenomenon on Earth?",
+      "options": ["Ocean tides", "The greenhouse effect", "Plate tectonics", "Magnetic pole reversal"],
+      "correct_answer": "The greenhouse effect",
+      "explanation": "Venus provides an extreme example of how greenhouse gases trap heat.",
+      "related_component_id": "solar-system.venus",
+      "reference_source": "NASA Science: Solar System"
+    },
+    {
+      "question_id": "VC-004-Q19",
+      "module_id": "solar-system",
+      "difficulty": "medium",
+      "question_type": "application",
+      "question": "Why do Mars rovers experience a communication delay of roughly 3 to 22 minutes with Earth?",
+      "options": [
+        "Radio signals travel at the finite speed of light across changing planetary distances",
+        "Saturn's rings block the radio link",
+        "Solar flares shut down Earth's internet",
+        "Mars has no gravity to carry radio waves"
+      ],
+      "correct_answer": "Radio signals travel at the finite speed of light across changing planetary distances",
+      "explanation": "Because Earth and Mars orbit at different speeds, their separation varies dramatically.",
+      "related_component_id": "solar-system.mars",
+      "reference_source": "NASA Science: Solar System"
+    },
+    {
+      "question_id": "VC-004-Q20",
+      "module_id": "solar-system",
+      "difficulty": "medium",
+      "question_type": "application",
+      "question": "Which everyday Earth technology relies on the same balance between forward velocity and gravity as planetary orbits?",
+      "options": ["GPS satellites", "Microwave ovens", "Quartz wristwatches", "Magnetic compasses"],
+      "correct_answer": "GPS satellites",
+      "explanation": "Artificial satellites stay aloft by moving fast enough sideways that Earth curves beneath them.",
+      "related_component_id": "solar-system.earth",
+      "reference_source": "OpenStax Astronomy 2e, 7.1"
+    }
+  ]
+}
