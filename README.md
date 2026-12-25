@@ -328,8 +328,26 @@ python3 EducationalCards/scripts/sync_webdemo_data.py
 
 ## 19. Previews
 
+### Printable Card Deck (`VC-001`–`VC-005`)
+
 <p align="center">
   <img src="EducationalCards/Previews/cards-overview.png" alt="Overview of the five VisionCards XR educational cards" width="96%" />
 </p>
 
-*Above: Rendered preview of the five printable front-side educational cards generated from the editable SVG masters. No Unity/Meta Quest 3 headset screenshots exist yet.*
+### Web Experience 2.0 — Browser Concept Demo (`WebDemo/`)
+
+Genuine screenshots captured via headless Chrome + Playwright (`WebDemo/screenshots/`). Browser simulations only — **no Unity/Meta Quest 3 headset screenshots exist yet**.
+
+| Homepage Hero (Light) | 3D Earth Explorer (Exploded + Compare) |
+|---|---|
+| <img src="WebDemo/screenshots/01_homepage_hero.png" alt="VisionCards XR Web Experience 2.0 Hero" width="100%" /> | <img src="WebDemo/screenshots/03_explorer_earth.png" alt="Interactive 3D Earth layers explorer" width="100%" /> |
+
+| Solar System Orbital Explorer | Physical Card Simulator (Browser Simulation) |
+|---|---|
+| <img src="WebDemo/screenshots/05_explorer_solar_system.png" alt="Solar System orbital simulation and size comparison" width="100%" /> | <img src="WebDemo/screenshots/08_card_simulation.png" alt="Virtual desk browser card simulation" width="100%" /> |
+
+| Telugu Interface (`తెలుగు`) | Faculty Presentation Mode |
+|---|---|
+| <img src="WebDemo/screenshots/11_telugu_interface.png" alt="VisionCards XR Telugu language interface" width="100%" /> | <img src="WebDemo/screenshots/13_presentation_mode.png" alt="Fullscreen faculty presentation mode" width="100%" /> |
+
+*Presentation display order (defined only in `WebDemo/js/config.js`; Card IDs unchanged): `1. Inside Our Earth (VC-003)` · `2. Beyond the Bones (VC-001)` · `3. Journey Through Space (VC-004)` · `4. The Rhythm of Life (VC-002)` · `5. Beneath the Volcano (VC-005)`.*
