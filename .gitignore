@@ -136,3 +136,7 @@ Thumbs.db
 ehthumbs.db
 Desktop.ini
 $RECYCLE.BIN/
+
+# Unity Android CMake cache
+[Uu]nityProject/.utmp/
+*.utmp/

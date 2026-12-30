@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    android:installLocation="auto">
+
+  <!-- Local LAN access for VisionCards XR AI Tutor backend (restricted to app networking) -->
+  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+  <!-- Meta Horizon OS Spatial Data permission (required for MRUK v78+ QR code tracking) -->
+  <uses-permission android:name="com.oculus.permission.USE_SCENE" />
+
+  <!-- Optional hand tracking (controller fallback always supported) -->
+  <uses-permission android:name="com.oculus.permission.HAND_TRACKING" />
+  <uses-feature android:name="oculus.software.handtracking" android:required="false" />
+
+  <!-- Passthrough support for Mixed Reality card mode -->
+  <uses-feature android:name="com.oculus.feature.PASSTHROUGH" android:required="false" />
+  <uses-feature android:name="android.hardware.vr.headtracking" android:required="true" android:version="1" />
+
+  <application
+      android:allowBackup="false"
+      android:usesCleartextTraffic="true">
+    <meta-data android:name="com.oculus.supportedDevices" android:value="quest3|quest3s" />
+    <meta-data android:name="com.oculus.vr.focusaware" android:value="true" />
+    <meta-data android:name="com.oculus.handtracking.frequency" android:value="LOW" />
+    <activity android:name="com.unity3d.player.UnityPlayerGameActivity"
+              android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen"
+              android:exported="true"
+              android:launchMode="singleTask"
+              android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|uiMode|density">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+        <category android:name="com.oculus.intent.category.VR" />
+      </intent-filter>
+    </activity>
+  </application>
+</manifest>

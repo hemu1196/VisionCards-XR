@@ -7,6 +7,7 @@ using VisionCards.Animations;
 using VisionCards.Cards;
 using VisionCards.Lab;
 using VisionCards.Learning;
+using VisionCards.XR;
 
 namespace VisionCards.UI
 {
@@ -46,6 +47,9 @@ namespace VisionCards.UI
         private CardRecognitionManager _cards;
         private AITutorClient _ai;
         private BilingualLearningLibrary _bilingual;
+        private XRExperienceModeController _xrMode;
+        private QuestQRTrackingBridge _qrBridge;
+        private string _aiEndpointDraft = "http://127.0.0.1:8088/ask";
 
         private DrawerMode _drawer = DrawerMode.MainMenu;
         private int _tutorialStep;
@@ -89,10 +93,17 @@ namespace VisionCards.UI
 
             _ai = gameObject.AddComponent<AITutorClient>();
             _ai.Initialize(_app, _bilingual);
+            _aiEndpointDraft = _ai.EndpointUrl;
             _ai.OnResponseReceived += resp =>
             {
                 _statusLine = $"AI [{resp.source_mode}]" + (string.IsNullOrEmpty(_ai.LastActionStatus) ? "" : $" | {_ai.LastActionStatus}");
             };
+
+            _xrMode = gameObject.AddComponent<XRExperienceModeController>();
+            _xrMode.Initialize(Camera.main, _lab);
+
+            _qrBridge = gameObject.AddComponent<QuestQRTrackingBridge>();
+            _qrBridge.Initialize(_cards, _app != null && _app.Orbit != null ? _app.Orbit.Target : null);
 
             try
             {
@@ -400,11 +411,18 @@ namespace VisionCards.UI
 
         private void DrawSettings()
         {
-            float w = 360f, h = 230f;
+            float w = 390f, h = 340f;
             GUILayout.BeginArea(new Rect(14f, 54f, w, h), _boxStyle);
             GUILayout.Label("VisionCards XR Settings", _titleStyle);
             if (GUILayout.Button($"Language: {(_bilingual.ActiveLanguage == "en" ? "English" : "తెలుగు (Telugu)")}", _btnStyle))
                 _bilingual.ActiveLanguage = _bilingual.ActiveLanguage == "en" ? "te" : "en";
+            if (_xrMode != null && GUILayout.Button($"Mode: {(_xrMode.CurrentMode == ExperienceMode.MixedRealityPassthrough ? "Mixed Reality (Passthrough)" : "Virtual Science Lab")}", _accentBtnStyle))
+            {
+                _xrMode.ToggleMode();
+                _statusLine = _xrMode.ActiveModeLabel;
+            }
+            if (_xrMode != null && _app?.Orbit?.Target != null && GUILayout.Button("Recenter Model Ahead", _btnStyle))
+                _xrMode.RecenterInFrontOfUser(_app.Orbit.Target);
             bool rm = GUILayout.Toggle(_reducedMotion, " Reduced Motion (pauses auto-animations)");
             if (rm != _reducedMotion)
             {
@@ -413,7 +431,15 @@ namespace VisionCards.UI
                 if (anim != null && _reducedMotion) anim.Pause();
             }
             GUILayout.Space(6);
-            GUILayout.Label("Note: Telugu renders via Windows OS Nirmala UI font. Complex Indic TTS narration requires platform Telugu voice pack.", _smallStyle);
+            GUILayout.Label("AI Backend URL (Quest LAN: http://10.12.86.50:8088/ask):", _smallStyle);
+            _aiEndpointDraft = GUILayout.TextField(_aiEndpointDraft);
+            if (GUILayout.Button("Save AI Endpoint", _btnStyle))
+            {
+                _ai.EndpointUrl = _aiEndpointDraft;
+                _statusLine = $"AI endpoint set: {_ai.EndpointUrl}";
+            }
+            if (_qrBridge != null)
+                GUILayout.Label($"QR Backend: {_qrBridge.BackendStatus}", _smallStyle);
             GUILayout.FlexibleSpace();
             if (GUILayout.Button("Close", _btnStyle)) _drawer = DrawerMode.None;
             GUILayout.EndArea();

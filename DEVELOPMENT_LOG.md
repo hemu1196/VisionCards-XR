@@ -182,3 +182,30 @@ Inspected the Windows 11 development machine using non-destructive PowerShell qu
 - **Generative LLM API credentials not configured:** `AIBackend/` runs cleanly in verified offline `local_retrieval` mode until optional server-side `VCXR_LLM_PROVIDER`/`VCXR_LLM_API_KEY` env vars are supplied.
 - **Telugu text shaping/TTS:** Renders via Windows `Nirmala UI` OS font; complex Indic HarfBuzz shaping and Telugu TTS voice narration depend on platform voice packs.
 - **Optional Sony mocopi** live skeletal module remains out-of-scope stretch goal.
+
+---
+
+## Session 6 — 2026-12-30 (Meta Quest 3 OpenXR Integration, MR Mode, QR Bridge & Native Android APK Build)
+
+### Completed Tasks
+1. **Git Preparation & Safety:** Tagged `fc0ac4b` as rollback checkpoint `checkpoint-vcxr-desktop-fc0ac4b`; branched active XR work on `feature/quest3-xr`. Verified `0` MacBook-owned files modified.
+2. **Environment & ADB Audit:**
+   - NVIDIA RTX 4050 Laptop GPU (`6141 MiB`), driver **`621.47`** (kept untouched).
+   - Unity `6000.7.1f1` AndroidPlayer verified: `android-34/36/37.0`, build-tools `36.0.0`, NDK `27.2.12479018`, OpenJDK Temurin `17.0.21.1+2`, ADB `1.0.41` (`37.0.1-15733141`).
+   - Meta VR Developer Hub `6.6.1` & Meta Horizon Link `1.115.0` installed.
+   - Physical Quest 3: **not connected via ADB** (`adb devices -l` empty).
+3. **Installed Mutually Compatible Bundled Offline Unity 6000.7 XR Stack (`Packages/manifest.json`):**
+   - `com.unity.xr.management 4.6.1`, `com.unity.xr.openxr 1.19.0`, `com.unity.xr.meta-openxr 2.7.0`, `com.unity.xr.interaction.toolkit 3.7.0`, `com.unity.xr.hands 1.10.0`.
+   - Verified desktop regression **still passes `6/6` (`XR_REG_EXIT=0`)**.
+4. **Built XR / Mixed Reality / Physical QR Pipeline:**
+   - `XRExperienceModeController.cs` — live `VirtualScienceLab` ↔ `MixedRealityPassthrough` toggle (camera clear alpha `0` for Quest passthrough, hides lab walls) + `RecenterInFrontOfUser(...)`.
+   - `QuestQRTrackingBridge.cs` — hardware-facing Horizon OS `v78+` `MRUK` QR Code Tracking bridge (`#if VCXR_META_MRUK`) forwarding `VCXR|v1|<CARD_ID>|<MODULE_ID>` payloads + 6DoF pose into `CardRecognitionManager` (no faked tracking when MRUK/headset absent).
+   - `AITutorClient.cs` & `AIBackend/` — upgraded for multi-provider env-configured LLM (`gemini` / `openai` / `groq` / `openai-compatible`), optional `VCXR_API_TOKEN` bearer auth, and persistent Quest LAN backend endpoint (`http://10.12.86.50:8088/ask` via Settings).
+5. **Configured Quest 3 Android & Built Native Signed APK:**
+   - `Quest3AndroidBuildTool.cs` (`com.visioncards.xr`, IL2CPP, ARM64, API `29+`, `targetSdk 36`, Vulkan/OpenGLES3, Linear, pre-registers `OpenXRPackageSettings` before `BuildPipeline`, assigns `OpenXRLoader`, adds `pickFirsts += ['lib/arm64-v8a/libopenxr_loader.so']` Gradle dedupe hook).
+   - `Assets/Plugins/Android/AndroidManifest.xml` (`UnityPlayerGameActivity`, `USE_SCENE`, optional `HAND_TRACKING`, `PASSTHROUGH`, `quest3|quest3s`).
+   - **Built `D:\VisionCards-XR\Builds\Quest3\VisionCardsXR.apk` — `59.87 MB` (`62,781,029` bytes), `Result=Succeeded`, `0` Errors, `1` Warning, `129.47 s`!**
+6. **Documentation Created:** `Documentation/FINAL_QUEST3_ACCEPTANCE_REPORT.md` (honest PASS/FAIL/NOT TESTED matrix + exact ADB install steps) and `Documentation/FACULTY_DEMO_SCRIPT.md` (5–7 min live script).
+
+### Pending Physical Hardware Validation (Quest 3 Not Connected)
+- USB/ADB install of `VisionCardsXR.apk`, live passthrough, MRUK `v78+` optical QR scanning of `VC-003` Earth (and remaining 4 cards), Quest LAN AI check, Telugu Android font rendering, and actual Quest 3 `72 FPS` profiling remain marked **`NOT TESTED`** until the physical headset is connected and authorized.

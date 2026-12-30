@@ -314,26 +314,54 @@ class KnowledgeRetriever:
         user_msg = "Verified notes:\n" + "\n".join(context_lines) + f"\n\nStudent question: {question}"
 
         try:
-            if provider == "openai":
-                model = os.getenv("VCXR_LLM_MODEL", "gpt-4o-mini")
+            if provider in ("openai", "groq", "openai-compatible"):
+                default_url = (
+                    "https://api.groq.com/openai/v1/chat/completions"
+                    if provider == "groq"
+                    else "https://api.openai.com/v1/chat/completions"
+                )
+                default_model = "llama-3.1-8b-instant" if provider == "groq" else "gpt-4o-mini"
+                model = os.getenv("VCXR_LLM_MODEL", default_model)
                 body = json.dumps({
                     "model": model,
                     "messages": [
                         {"role": "system", "content": system_prompt},
                         {"role": "user", "content": user_msg},
                     ],
-                    "max_tokens": 220,
+                    "max_tokens": 240,
                     "temperature": 0.2,
                 }).encode("utf-8")
                 req = urllib.request.Request(
-                    os.getenv("VCXR_LLM_BASE_URL", "https://api.openai.com/v1/chat/completions"),
+                    os.getenv("VCXR_LLM_BASE_URL", default_url),
                     data=body,
                     headers={"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"},
                     method="POST",
                 )
-                with urllib.request.urlopen(req, timeout=12) as resp:
+                with urllib.request.urlopen(req, timeout=14) as resp:
                     data = json.loads(resp.read().decode("utf-8"))
                     return data["choices"][0]["message"]["content"].strip()
+
+            if provider == "gemini":
+                model = os.getenv("VCXR_LLM_MODEL", "gemini-2.0-flash")
+                url = os.getenv(
+                    "VCXR_LLM_BASE_URL",
+                    f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}",
+                )
+                body = json.dumps({
+                    "systemInstruction": {"parts": [{"text": system_prompt}]},
+                    "contents": [{"role": "user", "parts": [{"text": user_msg}]}],
+                    "generationConfig": {"maxOutputTokens": 240, "temperature": 0.2},
+                }).encode("utf-8")
+                req = urllib.request.Request(
+                    url,
+                    data=body,
+                    headers={"Content-Type": "application/json"},
+                    method="POST",
+                )
+                with urllib.request.urlopen(req, timeout=14) as resp:
+                    data = json.loads(resp.read().decode("utf-8"))
+                    parts = data["candidates"][0]["content"]["parts"]
+                    return "".join(p.get("text", "") for p in parts).strip()
         except Exception:
             # Always gracefully fall back to verified local RAG retrieval
             return None

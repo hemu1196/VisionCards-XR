@@ -29,11 +29,25 @@ namespace VisionCards.AI
         [SerializeField] private string endpointUrl = "http://127.0.0.1:8088/ask";
         [SerializeField] private int timeoutSeconds = 6;
 
+        private const string PrefEndpointKey = "VCXR_AI_ENDPOINT";
         private AnatomyLabAppController _app;
         private BilingualLearningLibrary _bilingual;
         private bool _isBusy;
+        private string _sessionBearerToken = string.Empty;
 
-        public string EndpointUrl { get => endpointUrl; set => endpointUrl = value; }
+        public string EndpointUrl
+        {
+            get => endpointUrl;
+            set
+            {
+                if (string.IsNullOrWhiteSpace(value)) return;
+                endpointUrl = value.Trim();
+                PlayerPrefs.SetString(PrefEndpointKey, endpointUrl);
+                PlayerPrefs.Save();
+            }
+        }
+
+        public string SessionBearerToken { get => _sessionBearerToken; set => _sessionBearerToken = (value ?? string.Empty).Trim(); }
         public bool IsBusy => _isBusy;
         public string LastAnswer { get; private set; } = "Ask a question about the active module or selected part.";
         public string LastSourceMode { get; private set; } = "idle";
@@ -45,6 +59,8 @@ namespace VisionCards.AI
         {
             _app = app;
             _bilingual = bilingual;
+            string saved = PlayerPrefs.GetString(PrefEndpointKey, string.Empty);
+            if (!string.IsNullOrWhiteSpace(saved)) endpointUrl = saved;
         }
 
         public void AskQuestion(string question, string language = "en")
@@ -68,6 +84,10 @@ namespace VisionCards.AI
             req.uploadHandler = new UploadHandlerRaw(Encoding.UTF8.GetBytes(bodyJson));
             req.downloadHandler = new DownloadHandlerBuffer();
             req.SetRequestHeader("Content-Type", "application/json");
+            if (!string.IsNullOrWhiteSpace(_sessionBearerToken))
+            {
+                req.SetRequestHeader("Authorization", $"Bearer {_sessionBearerToken}");
+            }
             req.timeout = timeoutSeconds;
 
             yield return req.SendWebRequest();

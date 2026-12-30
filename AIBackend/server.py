@@ -47,9 +47,19 @@ class TutorHandler(BaseHTTPRequestHandler):
         else:
             self._send_json(404, {"error": "Not found"})
 
+    def _authorized(self) -> bool:
+        expected = os.getenv("VCXR_API_TOKEN", "").strip()
+        if not expected:
+            return True
+        auth = self.headers.get("Authorization", "").strip()
+        return auth == f"Bearer {expected}"
+
     def do_POST(self) -> None:  # noqa: N802
         if not self.path.startswith("/ask"):
             self._send_json(404, {"error": "Not found"})
+            return
+        if not self._authorized():
+            self._send_json(401, {"error": "Unauthorized"})
             return
         try:
             length = int(self.headers.get("Content-Length", "0"))

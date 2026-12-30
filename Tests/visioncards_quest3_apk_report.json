@@ -1,0 +1,12 @@
+{
+    "timestamp": "2026-12-30T13:53:08.5345046Z",
+    "unityVersion": "6000.7.1f1",
+    "result": "Succeeded",
+    "outputPath": "D:/VisionCards-XR/Builds/Quest3/VisionCardsXR.apk",
+    "totalSizeBytes": 1064718858,
+    "totalErrors": 0,
+    "totalWarnings": 1,
+    "buildTimeSeconds": 129.4665188,
+    "packageId": "com.visioncards.xr",
+    "note": "Compilation success does NOT verify physical Quest 3 launch, passthrough, QR tracking, or 72 FPS until tested on headset."
+}
