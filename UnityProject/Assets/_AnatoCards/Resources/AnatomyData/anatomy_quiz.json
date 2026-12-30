@@ -156,6 +156,66 @@
       ],
       "correctOptionIndex": 1,
       "explanation": "Extreme gravitational pressure keeps the iron-nickel inner core solid despite temperatures near 5,000\u20135,500 \u00b0C."
+    },
+    {
+      "id": "QS1",
+      "modelId": "solar-system",
+      "type": "MultipleChoice",
+      "targetStructureId": "solar-system.venus",
+      "prompt": "Which planet is the hottest in the Solar System due to a runaway CO2 greenhouse effect?",
+      "options": [
+        "Mercury",
+        "Venus",
+        "Mars",
+        "Jupiter"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "Venus traps intense heat under dense CO2 clouds (~465 \u00b0C), making it hotter than closer Mercury."
+    },
+    {
+      "id": "QS2",
+      "modelId": "solar-system",
+      "type": "IdentifyHighlighted",
+      "targetStructureId": "solar-system.saturn",
+      "prompt": "Identify the highlighted gas giant famous for its expansive icy ring system.",
+      "options": [
+        "Jupiter",
+        "Uranus",
+        "Saturn",
+        "Neptune"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "Saturn's bright rings are composed predominantly of water-ice and rock particles."
+    },
+    {
+      "id": "QV1",
+      "modelId": "volcano",
+      "type": "MultipleChoice",
+      "targetStructureId": "volcano.lava-flow",
+      "prompt": "What is molten rock called once it erupts onto Earth's surface?",
+      "options": [
+        "Magma",
+        "Lava",
+        "Strata",
+        "Bedrock"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "Molten rock is called magma underground and lava after erupting onto the surface."
+    },
+    {
+      "id": "QV2",
+      "modelId": "volcano",
+      "type": "IdentifyHighlighted",
+      "targetStructureId": "volcano.magma-chamber",
+      "prompt": "Identify the highlighted subterranean reservoir storing molten rock beneath the volcano.",
+      "options": [
+        "Crater",
+        "Secondary vent",
+        "Lava flow",
+        "Magma chamber"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "The magma chamber holds molten rock and dissolved gases that feed eruptions through the conduit."
     }
   ]
 }

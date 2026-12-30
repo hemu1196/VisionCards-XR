@@ -1,27 +1,8 @@
 {
-  "version": "2.0.0",
-  "disclaimer": "Aligned with SharedContracts/card-registry.json (VCXR|v1|<CARD_ID>|<MODULE_ID>). Quest 3 optical tracking is NOT yet implemented or tested on headset.",
+  "version": "2.1.0",
+  "presentationOrder": ["VC-003", "VC-001", "VC-004", "VC-002", "VC-005"],
+  "disclaimer": "Aligned with SharedContracts/card-registry.json (VCXR|v1|<CARD_ID>|<MODULE_ID>). Quest 3 optical tracking is pending physical headset validation.",
   "cards": [
-    {
-      "cardId": "VC-001",
-      "modelId": "human_skull",
-      "displayName": "Human Skull",
-      "learningObjective": "Identify the 14 cranial and facial bone types and explain the protective role of the neurocranium.",
-      "associatedLessonId": "skull_intro",
-      "modelPrefabPath": "AnatomyModels/HumanSkull",
-      "qrPayload": "VCXR|v1|VC-001|skull",
-      "trackingStatus": "Provisional — pending Quest 3 validation (Phase 4/5)"
-    },
-    {
-      "cardId": "VC-002",
-      "modelId": "human_heart",
-      "displayName": "Human Heart",
-      "learningObjective": "Trace blood flow through the four chambers, valves, and pulmonary trunk.",
-      "associatedLessonId": "heart_chambers",
-      "modelPrefabPath": "AnatomyModels/HumanHeart",
-      "qrPayload": "VCXR|v1|VC-002|heart",
-      "trackingStatus": "Provisional — pending Quest 3 validation (Phase 4/5)"
-    },
     {
       "cardId": "VC-003",
       "modelId": "earth",
@@ -30,7 +11,17 @@
       "associatedLessonId": "earth_layers",
       "modelPrefabPath": "AnatomyModels/EarthStructure",
       "qrPayload": "VCXR|v1|VC-003|earth",
-      "trackingStatus": "Provisional — pending Quest 3 validation (Phase 4/5)"
+      "trackingStatus": "Desktop verified — pending physical Quest 3 validation"
+    },
+    {
+      "cardId": "VC-001",
+      "modelId": "human_skull",
+      "displayName": "Human Skull",
+      "learningObjective": "Identify the 14 cranial and facial bone types and explain the protective role of the neurocranium.",
+      "associatedLessonId": "skull_intro",
+      "modelPrefabPath": "AnatomyModels/HumanSkull",
+      "qrPayload": "VCXR|v1|VC-001|skull",
+      "trackingStatus": "Desktop verified — pending physical Quest 3 validation"
     },
     {
       "cardId": "VC-004",
@@ -40,7 +31,17 @@
       "associatedLessonId": "solar_overview",
       "modelPrefabPath": "AnatomyModels/SolarSystem",
       "qrPayload": "VCXR|v1|VC-004|solar-system",
-      "trackingStatus": "Planned 3D module (Phase 6)"
+      "trackingStatus": "Desktop verified — pending physical Quest 3 validation"
+    },
+    {
+      "cardId": "VC-002",
+      "modelId": "human_heart",
+      "displayName": "Human Heart",
+      "learningObjective": "Trace blood flow through the four chambers, valves, and pulmonary trunk.",
+      "associatedLessonId": "heart_chambers",
+      "modelPrefabPath": "AnatomyModels/HumanHeart",
+      "qrPayload": "VCXR|v1|VC-002|heart",
+      "trackingStatus": "Desktop verified — pending physical Quest 3 validation"
     },
     {
       "cardId": "VC-005",
@@ -50,7 +51,7 @@
       "associatedLessonId": "volcano_structure",
       "modelPrefabPath": "AnatomyModels/Volcano",
       "qrPayload": "VCXR|v1|VC-005|volcano",
-      "trackingStatus": "Planned 3D module (Phase 6)"
+      "trackingStatus": "Desktop verified — pending physical Quest 3 validation"
     }
   ]
 }

@@ -1,0 +1,39 @@
+{
+    "timestamp": "2026-12-30T07:24:14.1123932Z",
+    "unityVersion": "6000.7.1f1",
+    "allPassed": true,
+    "passedCount": 6,
+    "totalCount": 6,
+    "checks": [
+        {
+            "name": "BilingualContent_5Mods100Qs",
+            "passed": true,
+            "detail": "modules=5, questions=100"
+        },
+        {
+            "name": "CardPayloadParser_ValidAndInvalid",
+            "passed": true,
+            "detail": "valid=(VC-003,earth), badRejected=True"
+        },
+        {
+            "name": "All6Models_238MeshesZeroUnmapped",
+            "passed": true,
+            "detail": "totalMeshes=238"
+        },
+        {
+            "name": "TeluguLocalization_Earth",
+            "passed": true,
+            "detail": "title='భూమి అంతర్గత నిర్మాణం'"
+        },
+        {
+            "name": "AI_AllowlistRejectsUnsafe",
+            "passed": true,
+            "detail": "ExecShell rejected"
+        },
+        {
+            "name": "MixedPresentationOrder",
+            "passed": true,
+            "detail": "VC-003 -> VC-001 -> VC-004 -> VC-002 -> VC-005"
+        }
+    ]
+}

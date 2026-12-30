@@ -1,0 +1,232 @@
+{
+  "schema_version": "1.0.0-draft",
+  "module_id": "skull",
+  "card_id": "VC-001",
+  "title": "Human Skull",
+  "title_te": "మానవ పుర్రె",
+  "category": "Anatomy · Osteology",
+  "difficulty_range": "Middle School – Undergraduate Intro",
+  "unity_asset_mapping_status": "logical_ids_only_pending_victus_blender_mapping",
+  "introduction": {
+    "en": "The human skull is the bony framework of the head, composed of 22 individual bones—8 cranial bones that enclose and shield the brain, and 14 facial bones that form the face, protect the eyes and nasal passages, and anchor the jaws and teeth. Except for the movable mandible, these bones join tightly along interlocking seams called sutures.",
+    "te": "మానవ పుర్రె అనేది తల యొక్క ఎముకల చట్రం. ఇది మొత్తం 22 ఎముకలతో నిర్మితమై ఉంటుంది: మెదడును చుట్టి రక్షించే 8 కపాల ఎముకలు (cranial bones), మరియు ముఖ ఆకారాన్ని ఏర్పరిచి కళ్ళు, ముక్కు, దవడలను రక్షించే 14 ముఖ ఎముకలు (facial bones). కదిలే దిగువ దవడ (mandible) తప్ప మిగిలిన ఎముకలు సూచర్లు (sutures) అనే గట్టి కీళ్లతో కలిసి ఉంటాయి."
+  },
+  "learning_objectives": [
+    {
+      "en": "Distinguish the 8 cranial bones from the 14 facial bones and explain their combined protective role.",
+      "te": "8 కపాల ఎముకలను మరియు 14 ముఖ ఎముకలను వేరుగా గుర్తించి, వాటి రక్షణ పాత్రను వివరించడం."
+    },
+    {
+      "en": "Locate major skull landmarks including sutures, orbits, nasal cavity, maxilla, and mandible.",
+      "te": "సూచర్లు, కంటి గుంటలు, నాసికా కుహరం, పై దవడ మరియు దిగువ దవడ వంటి ప్రధాన భాగాలను గుర్తించడం."
+    },
+    {
+      "en": "Explain how the skull supports chewing, breathing, vision, and clear human speech.",
+      "te": "నమలడం, శ్వాస, దృష్టి మరియు స్పష్టమైన మాటలలో పుర్రె ఎలా సహాయపడుతుందో వివరించడం."
+    }
+  ],
+  "components": [
+    {
+      "component_id": "skull.cranium",
+      "name": "Cranium (Neurocranium)",
+      "name_te": "కపాలం (న్యూరోక్రేనియం)",
+      "description": {
+        "en": "The rounded upper and rear bony vault formed by 8 cranial bones (frontal, two parietal, two temporal, occipital, sphenoid, and ethmoid).",
+        "te": "మెదడును ఆవరించి ఉండే 8 ఎముకల (ఫ్రంటల్, రెండు పెరైటల్, రెండు టెంపొరల్, ఆక్సిపిటల్, స్ఫీనాయిడ్, ఎథ్మాయిడ్) బలమైన ఎముకల గూడు."
+      },
+      "function": {
+        "en": "Forms a rigid helmet that shields the brain from mechanical injury and provides attachment points for head and neck muscles.",
+        "te": "మెదడును దెబ్బల నుండి రక్షించే కవచంలా పనిచేస్తుంది మరియు తల, మెడ కండరాలకు ఆధారాన్ని ఇస్తుంది."
+      }
+    },
+    {
+      "component_id": "skull.frontal-bone",
+      "name": "Frontal Bone",
+      "name_te": "నుదుటి ఎముక (ఫ్రంటల్ బోన్)",
+      "description": {
+        "en": "The single broad bone forming the forehead and the upper roof of both eye sockets (orbits).",
+        "te": "నుదుటిని మరియు రెండు కంటి గుంటల పై భాగాన్ని ఏర్పరిచే ఒక పెద్ద వెడల్పైన ఎముక."
+      },
+      "function": {
+        "en": "Protects the frontal lobes of the brain, which govern reasoning and movement, and contains the hollow frontal sinuses.",
+        "te": "ఆలోచన మరియు కదలికలను నియంత్రించే మెదడు ముందు భాగాన్ని రక్షిస్తుంది మరియు గాలితో నిండిన ఫ్రంటల్ సైనస్‌లను కలిగి ఉంటుంది."
+      }
+    },
+    {
+      "component_id": "skull.coronal-suture",
+      "name": "Coronal Suture",
+      "name_te": "కరోనల్ సూచర్",
+      "description": {
+        "en": "A dense, jagged fibrous joint running across the top of the skull between the frontal bone and the two parietal bones.",
+        "te": "నుదుటి ఎముక మరియు రెండు పెరైటల్ ఎముకల మధ్య పుర్రె పైభాగంలో ఉండే దృఢమైన, రంపపు అంచు గల అస్థిబంధం."
+      },
+      "function": {
+        "en": "Allows slight flexibility during childbirth and brain growth in infancy, then fuses tightly in adulthood for strength.",
+        "te": "జనన సమయంలో మరియు శిశువు మెదడు పెరుగుదల సమయంలో కొద్దిపాటి సౌలభ్యాన్ని ఇచ్చి, వయస్సు పెరిగేకొద్దీ బలంగా కలుస్తుంది."
+      }
+    },
+    {
+      "component_id": "skull.orbits",
+      "name": "Orbits (Eye Sockets)",
+      "name_te": "కంటి గుంటలు (ఆర్బిట్స్)",
+      "description": {
+        "en": "Two deep, cone-shaped bony cavities formed by contributions from seven different cranial and facial bones.",
+        "te": "ఏడు విభిన్న కపాల మరియు ముఖ ఎముకలతో ఏర్పడిన రెండు లోతైన శంఖాకార ఎముకల కుహరాలు."
+      },
+      "function": {
+        "en": "House and protect the eyeballs, optic nerves, tear glands, and the six extraocular muscles controlling eye movement.",
+        "te": "కంటి గుడ్లు, దృక్ నాడులు, కన్నీటి గ్రంథులు మరియు కంటి కదలిక కండరాలను సురక్షితంగా ఉంచి రక్షిస్తాయి."
+      }
+    },
+    {
+      "component_id": "skull.nasal-cavity",
+      "name": "Nasal Cavity",
+      "name_te": "నాసికా కుహరం",
+      "description": {
+        "en": "The central air-filled opening behind the nose, divided down the middle by the nasal septum.",
+        "te": "ముక్కు వెనుక ఉన్న మధ్య గాలి మార్గం; ఇది నాసికా విభజన (nasal septum) ద్వారా రెండు భాగాలుగా విడిపోయి ఉంటుంది."
+      },
+      "function": {
+        "en": "Warms, moistens, and filters inhaled air before it enters the lungs, and houses smell receptors at its roof.",
+        "te": "పీల్చే గాలిని వెచ్చగా, తేమగా చేసి వడపోస్తుంది మరియు వాసన గుర్తించే గ్రాహకాలను కలిగి ఉంటుంది."
+      }
+    },
+    {
+      "component_id": "skull.zygomatic-bone",
+      "name": "Zygomatic Bone (Cheekbone)",
+      "name_te": "చెంప ఎముక (జైగోమాటిక్ బోన్)",
+      "description": {
+        "en": "Paired lateral facial bones forming the prominence of the cheeks and part of the outer wall of each orbit.",
+        "te": "చెంపల ఎత్తైన భాగాన్ని మరియు కంటి గుంటల బయటి గోడను ఏర్పరిచే రెండు పక్క ముఖ ఎముకలు."
+      },
+      "function": {
+        "en": "Shields the sides of the eyes and forms the zygomatic arch, anchoring strong chewing muscles like the masseter.",
+        "te": "కళ్ళ పక్క భాగాలను రక్షిస్తుంది మరియు బలమైన నమలడం కండరాలకు (మాసెటర్) ఆధారంగా ఉండే ఆర్చ్‌ను ఏర్పరుస్తుంది."
+      }
+    },
+    {
+      "component_id": "skull.maxilla",
+      "name": "Maxilla (Upper Jaw)",
+      "name_te": "పై దవడ (మ్యాక్సిల్లా)",
+      "description": {
+        "en": "Two fused facial bones forming the central face, the roof of the mouth (hard palate), and the upper tooth sockets.",
+        "te": "ముఖ మధ్య భాగాన్ని, నోటి పైకప్పును మరియు పై దంతాల గుంటలను ఏర్పరిచే రెండు కలిసిన ఎముకలు."
+      },
+      "function": {
+        "en": "Holds the upper teeth firmly in place, shapes the nasal floor, and separates the oral and nasal cavities.",
+        "te": "పై దంతాలను గట్టిగా పట్టుకుని ఉంటుంది మరియు నోటి కుహరాన్ని నాసికా కుహరం నుండి వేరు చేస్తుంది."
+      }
+    },
+    {
+      "component_id": "skull.mandible",
+      "name": "Mandible (Lower Jaw)",
+      "name_te": "దిగువ దవడ (మ్యాండిబుల్)",
+      "description": {
+        "en": "The largest, strongest, and only freely movable bone of the adult human skull, hinged at the temporomandibular joints (TMJ).",
+        "te": "పెద్దవారి పుర్రెలో అతి పెద్ద, బలమైన మరియు స్వేచ్ఛగా కదలగల ఏకైక ఎముక; ఇది TMJ కీళ్ల వద్ద కలుస్తుంది."
+      },
+      "function": {
+        "en": "Holds the lower teeth and moves up, down, and sideways to enable biting, chewing, and clear speech.",
+        "te": "దిగువ దంతాలను పట్టుకుని పైకి, కిందికి, పక్కలకు కదులుతూ కొరకడం, నమలడం మరియు మాట్లాడటంలో సహాయపడుతుంది."
+      }
+    }
+  ],
+  "important_facts": [
+    {
+      "en": "The adult human skull typically contains 22 bones (not counting the 6 tiny middle-ear ossicles).",
+      "te": "మధ్య చెవిలోని 6 చిన్న ఎముకలను లెక్కించకుండా, పెద్దవారి పుర్రెలో సాధారణంగా 22 ఎముకలు ఉంటాయి."
+    },
+    {
+      "en": "Newborns have soft spots called fontanelles where skull bones have not yet fused, allowing rapid brain growth.",
+      "te": "నవజాత శిశువులలో పుర్రె ఎముకలు పూర్తిగా కలవని మెత్తని భాగాలను ఫాంటనెల్స్ (fontanelles) అంటారు; ఇవి మెదడు వేగంగా ఎదగడానికి సహాయపడతాయి."
+    },
+    {
+      "en": "The mandible is the only movable bone in the skull, articulating with the temporal bones at the TMJ.",
+      "te": "దిగువ దవడ (mandible) మాత్రమే పుర్రెలో కదలగల ఎముక; ఇది టెంపొరల్ ఎముకలతో TMJ వద్ద కలుస్తుంది."
+    },
+    {
+      "en": "Hollow air-filled paranasal sinuses lighten the skull's weight and act as resonance chambers for your voice.",
+      "te": "గాలితో నిండిన సైనస్‌లు పుర్రె బరువును తగ్గిస్తాయి మరియు మన గొంతు ప్రతిధ్వనించడంలో సహాయపడతాయి."
+    }
+  ],
+  "real_world_examples": [
+    {
+      "title": "Bicycle & Sports Helmets",
+      "en": "Protective helmets mimic the cranium's domed shell by distributing impact force over a wider area to prevent brain trauma.",
+      "te": "సైకిల్ మరియు క్రీడా హెల్మెట్‌లు కపాలం ఆకారాన్ని అనుకరించి, దెబ్బ తీవ్రతను విస్తృతంగా పంపిణీ చేయడం ద్వారా మెదడును రక్షిస్తాయి."
+    },
+    {
+      "title": "Dental Orthodontics",
+      "en": "Braces apply gentle pressure to reposition teeth anchored in the maxilla and mandible alveolar sockets over time.",
+      "te": "దంతాల బ్రేస్‌లు పై మరియు దిగువ దవడ ఎముకలలోని దంతాలను నెమ్మదిగా సరైన స్థానానికి అమరుస్తాయి."
+    },
+    {
+      "title": "Forensic & Anthropological Identification",
+      "en": "Skull sutures, tooth wear, and bone proportions help scientists estimate age and understand human evolution.",
+      "te": "పుర్రె సూచర్లు మరియు దంతాల ఆధారంగా శాస్త్రవేత్తలు వయస్సును అంచనా వేసి మానవ పరిణామాన్ని అధ్యయనం చేస్తారు."
+    }
+  ],
+  "common_misconceptions": [
+    {
+      "myth": "The human skull is one single solid bone.",
+      "correction_en": "It is actually 22 separate bones tightly interlocked along fibrous seams called sutures (plus the movable mandible).",
+      "correction_te": "పుర్రె ఒకే ఎముక కాదు; ఇది సూచర్లు అనే గట్టి కీళ్లతో కలిసిన 22 వేర్వేరు ఎముకల సముదాయం."
+    },
+    {
+      "myth": "Teeth are bones.",
+      "correction_en": "Teeth are hard mineral structures covered in enamel and anchored in the jaws, but unlike bones they lack living marrow and cannot heal fractures.",
+      "correction_te": "దంతాలు ఎముకలు కావు. వాటిపై ఎనామెల్ పొర ఉంటుంది మరియు అవి విరిగితే ఎముకల్లా స్వయంగా అతుక్కోలేవు."
+    },
+    {
+      "myth": "Both the upper and lower jaws move when we chew.",
+      "correction_en": "Only the lower jaw (mandible) moves during chewing; the upper jaw (maxilla) is fused to the rest of the skull.",
+      "correction_te": "నమిలేటప్పుడు దిగువ దవడ మాత్రమే కదులుతుంది; పై దవడ పుర్రెతో గట్టిగా కలిసి ఉంటుంది."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Suture",
+      "term_te": "సూచర్ (అస్థిబంధం)",
+      "definition_en": "An immovable fibrous joint connecting adjacent bones of the skull.",
+      "definition_te": "పుర్రెలోని పక్కపక్క ఎముకలను గట్టిగా కలిపే కదలని కీలు."
+    },
+    {
+      "term": "Fontanelle",
+      "term_te": "ఫాంటనెల్",
+      "definition_en": "A soft membranous gap between unfused cranial bones in an infant's skull.",
+      "definition_te": "శిశువు పుర్రెలో ఎముకల మధ్య ఉండే మెత్తని ఖాళీ భాగం."
+    },
+    {
+      "term": "Foramen Magnum",
+      "term_te": "ఫొరామెన్ మాగ్నమ్",
+      "definition_en": "The large opening at the base of the occipital bone where the spinal cord exits the skull.",
+      "definition_te": "పుర్రె అడుగుభాగంలో వెన్నుపాము బయటకు వెళ్ళే పెద్ద రంధ్రం."
+    },
+    {
+      "term": "Paranasal Sinus",
+      "term_te": "సైనస్",
+      "definition_en": "An air-filled cavity inside facial or cranial bones connected to the nasal cavity.",
+      "definition_te": "నాసికా కుహరానికి అనుసంధానమైన ఎముకలలోని గాలితో నిండిన ఖాళీ."
+    },
+    {
+      "term": "TMJ",
+      "term_te": "టీఎమ్‌జే (దవడ కీలు)",
+      "definition_en": "Temporomandibular joint—the hinge connecting the mandible to the temporal bone.",
+      "definition_te": "దిగువ దవడను టెంపొరల్ ఎముకతో కలిపే కీలు."
+    }
+  ],
+  "references": [
+    {
+      "title": "Anatomy and Physiology 2e — Section 7.2 The Skull",
+      "publisher": "OpenStax (Rice University)",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+      "license_or_access": "CC BY 4.0"
+    },
+    {
+      "title": "Anatomy, Head and Neck, Skull",
+      "publisher": "StatPearls / NCBI Bookshelf (NLM)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK499834/",
+      "license_or_access": "Open Access (NCBI)"
+    }
+  ]
+}

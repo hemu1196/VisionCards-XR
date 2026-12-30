@@ -53,5 +53,9 @@ All anatomical and supporting assets used in **AnatoCards AI-XR** must be freely
 ### VisionCards XR Phase 3 — Procedural Earth Model (`VC-003`)
 - **Earth's Internal Structure (`EarthStructure.fbx`, `264.1 KB`, `6` layers, `18,880` tris):** Authored procedurally in Blender `5.3.0` Python (`BlenderAssets/Scripts/prepare_earth.py`). **CC0 / Team-Authored**. Educational facts sourced from USGS *Inside the Earth* (Public Domain) and NASA Science.
 
+### VisionCards XR Phase 4 — Procedural Solar System (`VC-004`) & Volcano (`VC-005`)
+- **Solar System (`SolarSystem.fbx`, `155.1 KB`, `12` meshes, `7,592` tris):** Authored procedurally in Blender `5.3.0` Python (`BlenderAssets/Scripts/prepare_solar_system.py`). **CC0 / Team-Authored**. Strictly schematic scale. Educational facts sourced from NASA Science Solar System Exploration (Public Domain).
+- **Volcano (`Volcano.fbx`, `71.7 KB`, `8` meshes, `2,412` tris):** Half-cutaway stratovolcano authored procedurally in Blender `5.3.0` Python (`BlenderAssets/Scripts/prepare_volcano.py`). **CC0 / Team-Authored**. Educational facts sourced from USGS Volcano Hazards Program (Public Domain) and Smithsonian Global Volcanism Program.
+
 ### Unused Alternative Candidates
 - **High quality skull.stl** by Dr. Mariano Coretti (`41.06 MB`, CC BY-SA 4.0, Wikimedia Commons) — **not downloaded** (automated CLI request returned `HTTP 429` in Phase 0; preserved as an alternate reference).

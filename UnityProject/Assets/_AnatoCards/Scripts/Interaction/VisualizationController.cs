@@ -56,6 +56,18 @@ namespace AnatoCards.Interaction
             { "Mantle", new Color(0.86f, 0.34f, 0.16f, 1.0f) },
             { "Outer Core", new Color(0.98f, 0.64f, 0.12f, 1.0f) },
             { "Inner Core", new Color(1.00f, 0.92f, 0.46f, 1.0f) },
+            // Solar System (VC-004)
+            { "Star", new Color(1.00f, 0.72f, 0.15f, 1.0f) },
+            { "Rocky Planet", new Color(0.76f, 0.50f, 0.34f, 1.0f) },
+            { "Gas Giant", new Color(0.86f, 0.72f, 0.48f, 1.0f) },
+            { "Ice Giant", new Color(0.36f, 0.70f, 0.90f, 1.0f) },
+            { "Minor Bodies", new Color(0.55f, 0.53f, 0.50f, 1.0f) },
+            // Volcano (VC-005)
+            { "Internal Plumbing", new Color(0.98f, 0.38f, 0.10f, 1.0f) },
+            { "Eruption Products", new Color(1.00f, 0.56f, 0.12f, 1.0f) },
+            { "Surface Structure", new Color(0.54f, 0.36f, 0.28f, 1.0f) },
+            { "Volcanic Cone", new Color(0.52f, 0.44f, 0.40f, 1.0f) },
+            { "Host Geology", new Color(0.28f, 0.28f, 0.30f, 1.0f) },
         };
 
         [SerializeField] private Material sharedOpaqueMaterial;
@@ -230,17 +242,29 @@ namespace AnatoCards.Interaction
 
                 Color baseCol = ResolveBaseColor(p, isSelected);
                 float smoothness = p.Metadata != null && p.Metadata.category == "Teeth" ? 0.68f : 0.44f;
+                Color emission = isSelected ? HighlightEmission : ResolveNaturalEmission(p.Metadata?.id, baseCol);
 
                 p.Renderer.GetPropertyBlock(_mpb);
                 _mpb.SetColor(BaseColorId, baseCol);
                 _mpb.SetFloat(SmoothnessId, smoothness);
-                _mpb.SetColor(EmissionColorId, isSelected ? HighlightEmission : Color.black);
+                _mpb.SetColor(EmissionColorId, emission);
                 _mpb.SetFloat(OpacityId, makeTransparent ? _transparencyOpacity : 1.0f);
                 _mpb.SetFloat(ClipEnabledId, clipOn ? 1.0f : 0.0f);
                 _mpb.SetVector(ClipPlaneId, clipPlane);
                 _mpb.SetColor(CutCapColorId, CutBoundaryColor);
                 p.Renderer.SetPropertyBlock(_mpb);
             }
+        }
+
+        private static Color ResolveNaturalEmission(string id, Color baseCol)
+        {
+            if (string.IsNullOrEmpty(id)) return Color.black;
+            if (id == "solar-system.sun") return baseCol * 0.55f;
+            if (id == "earth.outer-core") return baseCol * 0.25f;
+            if (id == "earth.inner-core") return baseCol * 0.35f;
+            if (id == "volcano.magma-chamber" || id == "volcano.conduit" || id == "volcano.side-vent" || id == "volcano.lava-flow")
+                return baseCol * 0.38f;
+            return Color.black;
         }
 
         private Color ResolveBaseColor(BonePart part, bool isSelected)

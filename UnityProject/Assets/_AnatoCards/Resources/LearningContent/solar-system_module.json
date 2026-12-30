@@ -1,0 +1,258 @@
+{
+  "schema_version": "1.0.0-draft",
+  "module_id": "solar-system",
+  "card_id": "VC-004",
+  "title": "Solar System",
+  "title_te": "సౌర కుటుంబం",
+  "category": "Astronomy · Astrophysics",
+  "difficulty_range": "Middle School – Undergraduate Intro",
+  "unity_asset_mapping_status": "logical_ids_only_pending_victus_blender_mapping",
+  "introduction": {
+    "en": "Our Solar System is a gravitationally bound family centered on the Sun, a G-type main-sequence star containing 99.86% of the system's mass. Orbiting around it are four rocky terrestrial planets (Mercury, Venus, Earth, Mars), the asteroid belt, two gas giants (Jupiter, Saturn), two ice giants (Uranus, Neptune), dwarf planets, moons, comets, and countless smaller bodies.",
+    "te": "మన సౌర కుటుంబం సూర్యుడిని కేంద్రంగా చేసుకుని గురుత్వాకర్షణ శక్తితో బంధించబడి ఉంది. సౌర కుటుంబ మొత్తం ద్రవ్యరాశిలో 99.86% సూర్యుడిలోనే ఉంటుంది. సూర్యుని చుట్టూ నాలుగు రాతి గ్రహాలు (బుధుడు, శుక్రుడు, భూమి, అంగారకుడు), గ్రహశకలాల పట్టీ, రెండు వాయు దిగ్గజాలు (బృహస్పతి, శని), మరియు రెండు మంచు దిగ్గజాలు (యురేనస్, నెప్ట్యూన్) తిరుగుతున్నాయి."
+  },
+  "learning_objectives": [
+    {
+      "en": "Order the Sun and eight planets correctly and distinguish terrestrial planets from gas and ice giants.",
+      "te": "సూర్యుడు మరియు ఎనిమిది గ్రహాలను వరుసగా చెప్పి, రాతి గ్రహాలను మరియు వాయు/మంచు దిగ్గజాలను వేరు చేయడం."
+    },
+    {
+      "en": "Compare key characteristics including relative size, rings, temperature, and orbital period.",
+      "te": "గ్రహాల పరిమాణం, వలయాలు, ఉష్ణోగ్రత మరియు కక్ష్యా కాలాలను పోల్చడం."
+    },
+    {
+      "en": "Explain how the Sun's gravity keeps planets in elliptical orbits without pulling them straight inward.",
+      "te": "సూర్యుడి గురుత్వాకర్షణ గ్రహాలను దీర్ఘవృత్తాకార కక్ష్యలలో ఎలా నిలుపుతుందో వివరించడం."
+    }
+  ],
+  "components": [
+    {
+      "component_id": "solar-system.sun",
+      "name": "The Sun",
+      "name_te": "సూర్యుడు",
+      "description": {
+        "en": "A luminous sphere of hot plasma (mostly hydrogen and helium) containing 99.86% of the Solar System's total mass.",
+        "te": "సౌర కుటుంబ ద్రవ్యరాశిలో 99.86% కలిగి ఉన్న హైడ్రోజన్, హీలియం వాయువుల మండుతున్న ప్లాస్మా నక్షత్రం."
+      },
+      "function": {
+        "en": "Converts hydrogen into helium via nuclear fusion, providing light, heat, and the gravity anchoring every orbit.",
+        "te": "కేంద్రక సంలీనం ద్వారా కాంతి, వేడిని అందిస్తుంది మరియు గ్రహాల కక్ష్యలను గురుత్వాకర్షణతో నిలుపుతుంది."
+      }
+    },
+    {
+      "component_id": "solar-system.mercury",
+      "name": "Mercury",
+      "name_te": "బుధుడు",
+      "description": {
+        "en": "The smallest and innermost rocky planet, covered in craters with almost no atmosphere.",
+        "te": "సూర్యుడికి అత్యంత దగ్గరగా ఉన్న అతి చిన్న రాతి గ్రహం; దీనిపై వాతావరణం దాదాపు లేదు."
+      },
+      "function": {
+        "en": "Completes the fastest orbit around the Sun (about 88 Earth days) with extreme day-to-night temperature swings.",
+        "te": "సుమారు 88 భూమి రోజులలో అత్యంత వేగంగా సూర్యుని చుట్టూ తిరుగుతుంది."
+      }
+    },
+    {
+      "component_id": "solar-system.venus",
+      "name": "Venus",
+      "name_te": "శుక్రుడు",
+      "description": {
+        "en": "Second planet from the Sun; similar in size to Earth but wrapped in thick carbon dioxide and sulfuric acid clouds.",
+        "te": "పరిమాణంలో భూమిలా ఉన్నా, దట్టమైన కార్బన్ డయాక్సైడ్ మేఘాలతో కప్పబడిన రెండవ గ్రహం."
+      },
+      "function": {
+        "en": "Demonstrates a runaway greenhouse effect, making it the hottest planet (~465 °C) despite being farther than Mercury.",
+        "te": "అత్యధిక గ్రీన్‌హౌస్ ప్రభావం వల్ల బుధుడి కంటే దూరంలో ఉన్నా అత్యంత వేడి గ్రహం."
+      }
+    },
+    {
+      "component_id": "solar-system.earth",
+      "name": "Earth",
+      "name_te": "భూమి",
+      "description": {
+        "en": "Third rocky planet from the Sun, with liquid water oceans, a nitrogen-oxygen atmosphere, and one large Moon.",
+        "te": "ద్రవ నీరు, నైట్రోజన్-ఆక్సిజన్ వాతావరణం మరియు ఒక సహజ ఉపగ్రహం (చంద్రుడు) గల మూడవ గ్రహం."
+      },
+      "function": {
+        "en": "Orbits in the habitable zone where temperatures sustain liquid water and life as we know it.",
+        "te": "జీవం మనుగడకు అనుకూలమైన ఉష్ణోగ్రత మరియు ద్రవ నీరు ఉన్న 'నివాసయోగ్య మండలం'లో తిరుగుతుంది."
+      }
+    },
+    {
+      "component_id": "solar-system.mars",
+      "name": "Mars",
+      "name_te": "అంగారకుడు (కుజుడు)",
+      "description": {
+        "en": "The reddish fourth terrestrial planet rich in iron-oxide dust, home to Olympus Mons and Valles Marineris.",
+        "te": "ఇనుప ఆక్సైడ్ ధూళి వల్ల ఎర్రగా కనిపించే నాలుగవ రాతి గ్రహం."
+      },
+      "function": {
+        "en": "A primary target for planetary exploration with rovers studying ancient riverbeds and potential past habitability.",
+        "te": "ప్రాచీన నీటి ఆనవాళ్లను అధ్యయనం చేయడానికి రోవర్లను పంపిన ప్రధాన గ్రహం."
+      }
+    },
+    {
+      "component_id": "solar-system.asteroid-belt",
+      "name": "Asteroid Belt",
+      "name_te": "గ్రహశకలాల పట్టీ",
+      "description": {
+        "en": "A broad ring of rocky leftovers orbiting between Mars and Jupiter, including dwarf planet Ceres.",
+        "te": "అంగారకుడు మరియు బృహస్పతి మధ్య తిరుగుతున్న రాతి శకలాల ప్రాంతం."
+      },
+      "function": {
+        "en": "Marks the transition between inner rocky worlds and outer giant planets, preserving clues from early Solar System formation.",
+        "te": "సౌర కుటుంబం పుట్టినప్పటి ప్రాచీన రాతి ఆధారాలను భద్రపరుస్తుంది."
+      }
+    },
+    {
+      "component_id": "solar-system.jupiter",
+      "name": "Jupiter",
+      "name_te": "బృహస్పతి (గురు గ్రహం)",
+      "description": {
+        "en": "The largest planet in the Solar System—a banded gas giant more than twice as massive as all other planets combined.",
+        "te": "మిగిలిన అన్ని గ్రహాల మొత్తం ద్రవ్యరాశి కంటే రెట్టింపు పెద్దదైన అతి పెద్ద వాయు దిగ్గజం."
+      },
+      "function": {
+        "en": "Hosts the centuries-old Great Red Spot storm and helps gravitationally shape asteroid and comet orbits.",
+        "te": "గ్రేట్ రెడ్ స్పాట్ తుఫానును కలిగి ఉండి, గురుత్వాకర్షణతో గ్రహశకల కక్ష్యలను ప్రభావితం చేస్తుంది."
+      }
+    },
+    {
+      "component_id": "solar-system.saturn",
+      "name": "Saturn",
+      "name_te": "శని గ్రహం",
+      "description": {
+        "en": "A gas giant famous for its vast, bright ring system made mostly of ice and rock particles.",
+        "te": "మంచు మరియు రాతి కణాలతో కూడిన అద్భుతమైన, ప్రకాశవంతమైన వలయాలకు ప్రసిద్ధి చెందిన వాయు దిగ్గజం."
+      },
+      "function": {
+        "en": "Showcases planetary ring dynamics and diverse moons including Titan (thick atmosphere) and Enceladus (subsurface ocean).",
+        "te": "వలయాల వ్యవస్థను మరియు టైటాన్, ఎన్సెలాడస్ వంటి ఆసక్తికర చంద్రులను కలిగి ఉంటుంది."
+      }
+    },
+    {
+      "component_id": "solar-system.uranus",
+      "name": "Uranus",
+      "name_te": "యురేనస్",
+      "description": {
+        "en": "A pale cyan ice giant tilted ~98° on its side, with faint rings and a cold methane-tinted atmosphere.",
+        "te": "దాదాపు 98° పక్కకు వంగి తిరిగే లేత నీలం రంగు మంచు దిగ్గజం."
+      },
+      "function": {
+        "en": "Exhibits extreme 42-year-long polar seasons as it rolls around the Sun.",
+        "te": "అత్యధిక వంపు కారణంగా ప్రతి ధ్రువంపై సుదీర్ఘమైన 42 సంవత్సరాల రుతువులను అనుభవిస్తుంది."
+      }
+    },
+    {
+      "component_id": "solar-system.neptune",
+      "name": "Neptune",
+      "name_te": "నెప్ట్యూన్",
+      "description": {
+        "en": "The eighth and farthest major planet, a deep-blue ice giant swept by the fastest supersonic winds in the Solar System.",
+        "te": "సూర్యుడికి అత్యంత దూరంగా ఉన్న ఎనిమిదవ మంచు దిగ్గజం; ఇక్కడ అత్యంత వేగవంతమైన గాలులు వీస్తాయి."
+      },
+      "function": {
+        "en": "Takes ~165 Earth years per orbit and demonstrates how planetary positions can be predicted mathematically using gravity.",
+        "te": "ఒక కక్ష్యకు సుమారు 165 సంవత్సరాలు తీసుకుంటుంది; దీనిని గణితపరంగా అంచనా వేసి కనుగొన్నారు."
+      }
+    }
+  ],
+  "important_facts": [
+    {
+      "en": "Light from the Sun takes about 8 minutes and 20 seconds to reach Earth (1 Astronomical Unit ≈ 150 million km).",
+      "te": "సూర్యకాంతి భూమిని చేరుకోవడానికి సుమారు 8 నిమిషాల 20 సెకన్లు పడుతుంది."
+    },
+    {
+      "en": "Venus rotates backward (retrograde) relative to most planets, and its thick atmosphere traps heat making it hotter than Mercury.",
+      "te": "శుక్రుడు చాలా గ్రహాలకు వ్యతిరేక దిశలో తిరుగుతుంది మరియు బుధుడి కంటే ఎక్కువ వేడిగా ఉంటుంది."
+    },
+    {
+      "en": "Jupiter spins faster than any other planet, completing one full day in under 10 Earth hours.",
+      "te": "బృహస్పతి అన్ని గ్రహాల కంటే వేగంగా (10 గంటలలోపు) తన చుట్టూ తాను తిరుగుతుంది."
+    },
+    {
+      "en": "Pluto was reclassified as a dwarf planet in 2006 because it has not cleared its orbital neighborhood of debris.",
+      "te": "2006లో ప్లూటోను 'మరుగుజ్జు గ్రహం' (dwarf planet)గా వర్గీకరించారు."
+    }
+  ],
+  "real_world_examples": [
+    {
+      "title": "GPS & Satellite Orbits",
+      "en": "Satellites stay in orbit around Earth for the same reason planets orbit the Sun: forward speed balances gravitational pull.",
+      "te": "గ్రహాలు సూర్యుని చుట్టూ తిరిగే విధంగానే ఉపగ్రహాలు భూమి గురుత్వాకర్షణతో కక్ష్యలో ఉంటాయి."
+    },
+    {
+      "title": "Seasonal Tilt & Daylight",
+      "en": "Earth's 23.5° axial tilt produces our seasons—just as Uranus's extreme 98° tilt produces extreme seasons.",
+      "te": "భూమి యొక్క 23.5° అక్షపు వంపు మన రుతువులకు కారణం."
+    },
+    {
+      "title": "Greenhouse Effect Comparison",
+      "en": "Studying Venus helps climate scientists understand how excess carbon dioxide warms planetary atmospheres.",
+      "te": "శుక్రుడి అధ్యయనం కార్బన్ డయాక్సైడ్ వాతావరణాన్ని ఎంత వేడి చేస్తుందో తెలుసుకోవడానికి సహాయపడుతుంది."
+    }
+  ],
+  "common_misconceptions": [
+    {
+      "myth": "Mercury is the hottest planet because it is closest to the Sun.",
+      "correction_en": "Venus is actually hotter (~465 °C) because its dense CO₂ atmosphere traps heat via a runaway greenhouse effect.",
+      "correction_te": "బుధుడు దగ్గరగా ఉన్నా, దట్టమైన CO₂ వాతావరణం వల్ల శుక్రుడే అత్యంత వేడి గ్రహం."
+    },
+    {
+      "myth": "Earth's seasons happen because Earth moves much closer to the Sun in summer.",
+      "correction_en": "Seasons are caused by Earth's 23.5° axial tilt, not its tiny change in orbital distance.",
+      "correction_te": "రుతువులు భూమి సూర్యుడికి దగ్గరవడం వల్ల కాదు, 23.5° అక్షపు వంపు వల్ల కలుగుతాయి."
+    },
+    {
+      "myth": "The asteroid belt is a crowded obstacle field like in movies.",
+      "correction_en": "Asteroids are separated by hundreds of thousands of kilometers on average; spacecraft pass through easily.",
+      "correction_te": "గ్రహశకలాల మధ్య లక్షలాది కిలోమీటర్ల ఖాళీ ఉంటుంది; అంతరిక్ష నౌకలు సులభంగా దాటగలవు."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Astronomical Unit (AU)",
+      "term_te": "ఖగోళ యూనిట్ (AU)",
+      "definition_en": "The average distance between Earth and the Sun, roughly 149.6 million kilometers.",
+      "definition_te": "భూమి మరియు సూర్యుడి మధ్య సగటు దూరం (సుమారు 14.96 కోట్ల కి.మీ.)."
+    },
+    {
+      "term": "Terrestrial Planet",
+      "term_te": "రాతి గ్రహం",
+      "definition_en": "A compact inner planet made mostly of silicate rock and metal (Mercury, Venus, Earth, Mars).",
+      "definition_te": "ఎక్కువగా రాతి మరియు లోహాలతో కూడిన లోపలి గ్రహం."
+    },
+    {
+      "term": "Nuclear Fusion",
+      "term_te": "కేంద్రక సంలీనం",
+      "definition_en": "The reaction in the Sun's core where hydrogen nuclei merge into helium, releasing immense energy.",
+      "definition_te": "సూర్యుడి కేంద్రంలో హైడ్రోజన్ హీలియంగా మారి శక్తిని విడుదల చేసే ప్రక్రియ."
+    },
+    {
+      "term": "Greenhouse Effect",
+      "term_te": "గ్రీన్‌హౌస్ ప్రభావం",
+      "definition_en": "The trapping of outgoing thermal radiation by atmospheric gases such as CO₂ and water vapor.",
+      "definition_te": "CO₂ వంటి వాయువులు వాతావరణంలోని వేడిని బంధించే ప్రక్రియ."
+    },
+    {
+      "term": "Dwarf Planet",
+      "term_te": "మరుగుజ్జు గ్రహం",
+      "definition_en": "A round world orbiting the Sun that has not cleared its orbital path of other similar-sized objects (e.g., Pluto, Ceres).",
+      "definition_te": "సూర్యుని చుట్టూ తిరుగుతూ తన కక్ష్యను శుభ్రం చేసుకోలేని గోళాకార ఖగోళ వస్తువు."
+    }
+  ],
+  "references": [
+    {
+      "title": "Solar System Exploration — Our Solar System",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/solar-system/",
+      "license_or_access": "Public Domain (US Government)"
+    },
+    {
+      "title": "Astronomy 2e — Chapter 7 Other Worlds: An Introduction to the Solar System",
+      "publisher": "OpenStax (Rice University)",
+      "url": "https://openstax.org/books/astronomy-2e/pages/7-1-overview-of-our-planetary-system",
+      "license_or_access": "CC BY 4.0"
+    }
+  ]
+}

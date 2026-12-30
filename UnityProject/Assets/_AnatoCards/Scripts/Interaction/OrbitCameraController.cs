@@ -42,6 +42,7 @@ namespace AnatoCards.Interaction
         private bool _pointerStartedOverUi;
         private float _dragAccumulatedPixels;
 
+        public Transform Target => target;
         public float CurrentDistance => _targetDistance;
         public float DragAccumulatedPixels => _dragAccumulatedPixels;
         public bool WasClickWithoutDrag => _dragAccumulatedPixels < 6f;

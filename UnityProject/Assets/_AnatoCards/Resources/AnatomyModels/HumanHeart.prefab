@@ -1478,6 +1478,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3658785546082534775}
+  - component: {fileID: 2457493357383287156}
   m_Layer: 0
   m_Name: HumanHeart
   m_TagString: Untagged
@@ -1518,6 +1519,21 @@ Transform:
   - {fileID: 8462966339880906308}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2457493357383287156
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5385512398197496311}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4463a66cfdf6ad4eb91f2ad379ee144, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::VisionCards.Animations.HeartAnimationController
+  playOnStart: 0
+  speedMultiplier: 1
+  beatsPerMinute: 72
 --- !u!1 &5577972433693997899
 GameObject:
   m_ObjectHideFlags: 0

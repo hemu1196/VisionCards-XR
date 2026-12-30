@@ -339,6 +339,118 @@
           "visualizationMode": "Natural"
         }
       ]
+    },
+    {
+      "lessonId": "solar_overview",
+      "modelId": "solar-system",
+      "title": "Solar System Tour",
+      "description": "Compare the Sun, inner rocky worlds, asteroid belt, gas giants, and ice giants. Note: schematic scale only.",
+      "steps": [
+        {
+          "title": "The Sun — Central Star",
+          "highlightStructureIds": [
+            "solar-system.sun"
+          ],
+          "narration": "Containing 99.86% of the Solar System's mass, the Sun's gravity holds every planet in orbit and powers life on Earth.",
+          "explodeFactor": 0.0,
+          "enableTransparency": false,
+          "enableLabels": true,
+          "visualizationMode": "Natural"
+        },
+        {
+          "title": "Rocky Inner Planets",
+          "highlightStructureIds": [
+            "solar-system.mercury",
+            "solar-system.venus",
+            "solar-system.earth",
+            "solar-system.mars"
+          ],
+          "narration": "Mercury, Venus, Earth, and Mars are compact silicate-and-iron worlds closest to the Sun, separated from outer giants by the Asteroid Belt.",
+          "explodeFactor": 0.0,
+          "enableTransparency": false,
+          "enableLabels": true,
+          "visualizationMode": "Natural"
+        },
+        {
+          "title": "Gas Giants — Jupiter & Saturn",
+          "highlightStructureIds": [
+            "solar-system.jupiter",
+            "solar-system.saturn"
+          ],
+          "narration": "Jupiter is the largest planet and spins in under 10 hours. Saturn's bright icy rings make it the Solar System's signature ringed world.",
+          "explodeFactor": 0.0,
+          "enableTransparency": false,
+          "enableLabels": false,
+          "visualizationMode": "Natural"
+        },
+        {
+          "title": "Ice Giants — Uranus & Neptune",
+          "highlightStructureIds": [
+            "solar-system.uranus",
+            "solar-system.neptune"
+          ],
+          "narration": "Cold outer ice giants tinted blue-cyan by methane. Uranus rolls ~98\u00b0 sideways; Neptune experiences supersonic winds over 2,000 km/h.",
+          "explodeFactor": 0.0,
+          "enableTransparency": false,
+          "enableLabels": true,
+          "visualizationMode": "Natural"
+        }
+      ]
+    },
+    {
+      "lessonId": "volcano_structure",
+      "modelId": "volcano",
+      "title": "Volcano Anatomy & Eruption Stages",
+      "description": "Explore the cutaway internal plumbing of a stratovolcano and distinguish magma from lava.",
+      "steps": [
+        {
+          "title": "Magma Chamber",
+          "highlightStructureIds": [
+            "volcano.magma-chamber"
+          ],
+          "narration": "Deep underground, molten rock (magma) and dissolved gases accumulate. Pressure builds as fresh magma enters the chamber.",
+          "explodeFactor": 0.0,
+          "enableTransparency": false,
+          "enableLabels": true,
+          "visualizationMode": "Natural"
+        },
+        {
+          "title": "Main Conduit & Secondary Vent",
+          "highlightStructureIds": [
+            "volcano.conduit",
+            "volcano.side-vent"
+          ],
+          "narration": "Expanding gas pushes magma upward through the vertical central conduit and sideways along secondary flank fractures.",
+          "explodeFactor": 0.0,
+          "enableTransparency": false,
+          "enableLabels": true,
+          "visualizationMode": "ColorCoded"
+        },
+        {
+          "title": "Crater & Lava Flow",
+          "highlightStructureIds": [
+            "volcano.crater",
+            "volcano.lava-flow"
+          ],
+          "narration": "Once magma erupts through the summit crater onto Earth's surface, it is called lava. Cooling lava and ash build alternating strata.",
+          "explodeFactor": 0.0,
+          "enableTransparency": false,
+          "enableLabels": true,
+          "visualizationMode": "Natural"
+        },
+        {
+          "title": "Alternating Strata",
+          "highlightStructureIds": [
+            "volcano.strata",
+            "volcano.cone"
+          ],
+          "narration": "Repeated explosive ash layers and hardened lava beds construct steep stratovolcanoes like Mount Fuji and Barren Island.",
+          "explodeFactor": 0.25,
+          "enableTransparency": false,
+          "enableLabels": false,
+          "visualizationMode": "ColorCoded"
+        }
+      ]
     }
   ]
 }

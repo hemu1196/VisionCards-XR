@@ -1,0 +1,62 @@
+{
+  "model": "SolarSystem",
+  "cardId": "VC-004",
+  "moduleId": "solar-system",
+  "blender_version": "5.3.0",
+  "source": "Procedural educational model authored in Blender Python (CC0 / team-authored)",
+  "schematicScaleNote": "Planet diameters, orbital radii, and speeds are strictly schematic for tabletop XR visibility (not to scale).",
+  "object_count": 12,
+  "material_count": 12,
+  "total_tris": 7592,
+  "fbx_bytes": 158812,
+  "objects": [
+    {
+      "name": "Solar_Sun",
+      "tris": 952
+    },
+    {
+      "name": "Solar_Mercury",
+      "tris": 520
+    },
+    {
+      "name": "Solar_Venus",
+      "tris": 520
+    },
+    {
+      "name": "Solar_Earth",
+      "tris": 520
+    },
+    {
+      "name": "Solar_Mars",
+      "tris": 520
+    },
+    {
+      "name": "Solar_Jupiter",
+      "tris": 952
+    },
+    {
+      "name": "Solar_Saturn",
+      "tris": 952
+    },
+    {
+      "name": "Solar_Uranus",
+      "tris": 520
+    },
+    {
+      "name": "Solar_Neptune",
+      "tris": 520
+    },
+    {
+      "name": "Solar_SaturnRings",
+      "tris": 192
+    },
+    {
+      "name": "Solar_UranusRings",
+      "tris": 144
+    },
+    {
+      "name": "Solar_AsteroidBelt",
+      "tris": 1280
+    }
+  ]
+}

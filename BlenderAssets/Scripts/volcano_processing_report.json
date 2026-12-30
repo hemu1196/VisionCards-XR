@@ -1,0 +1,45 @@
+{
+  "model": "Volcano",
+  "cardId": "VC-005",
+  "moduleId": "volcano",
+  "blender_version": "5.3.0",
+  "source": "Procedural educational model authored in Blender Python (CC0 / team-authored)",
+  "object_count": 8,
+  "material_count": 6,
+  "total_tris": 2412,
+  "fbx_bytes": 73452,
+  "objects": [
+    {
+      "name": "Volcano_Cone",
+      "tris": 984
+    },
+    {
+      "name": "Volcano_Strata",
+      "tris": 96
+    },
+    {
+      "name": "Volcano_Base",
+      "tris": 12
+    },
+    {
+      "name": "Volcano_MagmaChamber",
+      "tris": 840
+    },
+    {
+      "name": "Volcano_Conduit",
+      "tris": 76
+    },
+    {
+      "name": "Volcano_SideVent",
+      "tris": 76
+    },
+    {
+      "name": "Volcano_Crater",
+      "tris": 196
+    },
+    {
+      "name": "Volcano_LavaFlow",
+      "tris": 132
+    }
+  ]
+}

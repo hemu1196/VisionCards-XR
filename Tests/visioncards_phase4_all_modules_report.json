@@ -1,0 +1,79 @@
+{
+    "timestamp": "2026-12-30T07:21:47.3775402Z",
+    "unityVersion": "6000.7.1f1",
+    "allPassed": true,
+    "passedCount": 14,
+    "totalCount": 14,
+    "checks": [
+        {
+            "name": "Module_earth",
+            "passed": true,
+            "detail": "card=VC-003, meshes=6/6, unmapped=0, missingCol=0"
+        },
+        {
+            "name": "Module_human_skull",
+            "passed": true,
+            "detail": "card=VC-001, meshes=50/50, unmapped=0, missingCol=0"
+        },
+        {
+            "name": "Module_solar-system",
+            "passed": true,
+            "detail": "card=VC-004, meshes=12/12, unmapped=0, missingCol=0"
+        },
+        {
+            "name": "Module_human_heart",
+            "passed": true,
+            "detail": "card=VC-002, meshes=18/18, unmapped=0, missingCol=0"
+        },
+        {
+            "name": "Module_volcano",
+            "passed": true,
+            "detail": "card=VC-005, meshes=8/8, unmapped=0, missingCol=0"
+        },
+        {
+            "name": "Module_human_brain",
+            "passed": true,
+            "detail": "card=BONUS-BRAIN, meshes=144/144, unmapped=0, missingCol=0"
+        },
+        {
+            "name": "SolarSystem_SaturnAndAnimator",
+            "passed": true,
+            "detail": "Saturn highlighted + orbit step/restart verified"
+        },
+        {
+            "name": "Volcano_MagmaAndAnimator",
+            "passed": true,
+            "detail": "Magma chamber highlighted + eruption stage step/restart verified"
+        },
+        {
+            "name": "Volcano_ExplodedReversible",
+            "passed": true,
+            "detail": "disp=0.0850m, err=0.0000000m"
+        },
+        {
+            "name": "GuidedLessons_SolarAndVolcano",
+            "passed": true,
+            "detail": "solar=True, volcano=True"
+        },
+        {
+            "name": "Quizzes_SolarAndVolcano",
+            "passed": true,
+            "detail": "solar=1/1, volcano=1/1"
+        },
+        {
+            "name": "PreBakedCollision_SolarAndVolcano",
+            "passed": true,
+            "detail": "solar=True, volcano=True"
+        },
+        {
+            "name": "AI_SafetyAllowlist",
+            "passed": true,
+            "detail": "Disallowed action rejected"
+        },
+        {
+            "name": "All5Cards_VCXRv1Payloads",
+            "passed": true,
+            "detail": "VC-003, VC-001, VC-004, VC-002, VC-005 verified"
+        }
+    ]
+}

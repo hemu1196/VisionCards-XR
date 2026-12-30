@@ -141,7 +141,7 @@ namespace AnatoCards.Core
             selectionController.Configure(mainCamera, modelController, orbitCamera, null, visualizationController, measurementTool);
             labelController.Configure(mainCamera, labelLayer, modelController);
 
-            // Re-frame orbit camera cleanly to model bounds center
+            // Re-frame orbit camera cleanly to model bounds center (tailored per module)
             var renderers = instance.GetComponentsInChildren<MeshRenderer>(true);
             if (renderers.Length > 0)
             {
@@ -149,7 +149,28 @@ namespace AnatoCards.Core
                 for (int i = 1; i < renderers.Length; i++) b.Encapsulate(renderers[i].bounds);
                 float maxDim = Mathf.Max(b.size.x, b.size.y, b.size.z);
                 float dist = Mathf.Clamp(maxDim * 2.55f, 0.42f, 0.85f);
-                orbitCamera.Configure(modelAnchor, 24f, 8f, dist, new Vector3(0f, b.center.y - modelAnchor.position.y, 0f));
+                float yaw = 24f;
+                float pitch = 8f;
+                Vector3 offset = new Vector3(0f, b.center.y - modelAnchor.position.y, 0f);
+                if (modelId == "solar-system")
+                {
+                    yaw = 16f;
+                    pitch = 32f;
+                    dist = Mathf.Clamp(maxDim * 1.38f, 0.56f, 0.90f);
+                    offset = new Vector3(0f, b.center.y - modelAnchor.position.y + 0.01f, 0f);
+                }
+                else if (modelId == "volcano")
+                {
+                    yaw = 14f;
+                    pitch = 10f;
+                    dist = Mathf.Clamp(maxDim * 1.85f, 0.46f, 0.78f);
+                }
+                else if (modelId == "earth")
+                {
+                    yaw = 20f;
+                    pitch = 8f;
+                }
+                orbitCamera.Configure(modelAnchor, yaw, pitch, dist, offset);
             }
 
             _learningMode = LearningMode.Explore;
