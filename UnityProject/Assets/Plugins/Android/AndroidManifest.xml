@@ -19,7 +19,6 @@
   <application
       android:allowBackup="false"
       android:usesCleartextTraffic="true">
-    <meta-data android:name="com.oculus.supportedDevices" android:value="quest3|quest3s" />
     <meta-data android:name="com.oculus.vr.focusaware" android:value="true" />
     <meta-data android:name="com.oculus.handtracking.frequency" android:value="LOW" />
     <activity android:name="com.unity3d.player.UnityPlayerGameActivity"

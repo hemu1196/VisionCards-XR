@@ -35,7 +35,7 @@
    # $env:VCXR_LLM_API_KEY = "<YOUR_LOCAL_KEY>"
    python D:\VisionCards-XR\AIBackend\server.py
    ```
-   In the Quest app → **Settings** → set AI Backend URL to `http://10.12.86.50:8088/ask` (verify your current Wi-Fi IP via `ipconfig`).
+   In the Quest app → **Settings** → set AI Backend URL printed by `AIBackend\Start-AI-Backend-LAN.ps1` (current detected Wi-Fi LAN IP on 2027-01-01: `http://10.12.235.234:8088/ask`).
 
 ## 3. Physical Headset Acceptance Matrix
 | Test Item | Status | Notes |
@@ -54,7 +54,7 @@
 | Manual card/module fallback | `PASS` (Desktop) / `NOT TESTED` (Quest) | Verified across all 6 models (`238` meshes) |
 | Component selection & animations | `PASS` (Desktop) / `NOT TESTED` (Quest) | Verified on RTX 4050 URP |
 | AI tutor contextual EN/TE RAG | `PASS` (Backend `6/6`) / `NOT TESTED` (Quest LAN) | Local retrieval verified; generative LLM requires local API key env var |
-| Telugu font rendering on Android | `NOT TESTED` | Desktop uses OS `Nirmala UI`; Android requires bundled Telugu TTF/SDF asset for guaranteed shaping |
+| Telugu font rendering on Android | `NOT TESTED` | Desktop uses Windows OS `Nirmala UI`; for guaranteed Android/Quest 3 Telugu glyphs (without bundling proprietary Windows fonts), add open-source `NotoSansTelugu-Regular.ttf` (SIL OFL 1.1) to `Resources/Fonts/` |
 | Measured Quest 3 FPS (target `72 FPS`) | `NOT TESTED` | Measure via Meta VR Developer Hub / OVR Metrics Tool after install |
 | Critical runtime errors check (`logcat`) | `NOT TESTED` | Pending install |
 

@@ -105,6 +105,9 @@ namespace VisionCards.UI
             _qrBridge = gameObject.AddComponent<QuestQRTrackingBridge>();
             _qrBridge.Initialize(_cards, _app != null && _app.Orbit != null ? _app.Orbit.Target : null);
 
+            var xrBar = gameObject.AddComponent<WorldSpaceXRQuickBar>();
+            xrBar.Initialize(_app, _xrMode, forceShowInDesktopPreview: false);
+
             try
             {
                 _uiFont = Font.CreateDynamicFontFromOSFont(new[] { "Nirmala UI", "Segoe UI", "Arial" }, 13);
@@ -431,7 +434,7 @@ namespace VisionCards.UI
                 if (anim != null && _reducedMotion) anim.Pause();
             }
             GUILayout.Space(6);
-            GUILayout.Label("AI Backend URL (Quest LAN: http://10.12.86.50:8088/ask):", _smallStyle);
+            GUILayout.Label("AI Backend URL (run AIBackend/Start-AI-Backend-LAN.ps1 for live Quest LAN IP):", _smallStyle);
             _aiEndpointDraft = GUILayout.TextField(_aiEndpointDraft);
             if (GUILayout.Button("Save AI Endpoint", _btnStyle))
             {

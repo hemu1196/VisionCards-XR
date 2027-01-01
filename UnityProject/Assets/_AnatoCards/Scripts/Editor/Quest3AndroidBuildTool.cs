@@ -110,6 +110,43 @@ namespace VisionCards.Editor
                         BuildTargetGroup.Android);
                     Debug.Log($"[VCXR-QUEST] Android OpenXRLoader assigned={assigned}");
                 }
+
+                // Refresh feature registry first — in batchmode Unity does not populate features unless explicitly requested.
+                UnityEditor.XR.OpenXR.Features.FeatureHelpers.RefreshFeatures(BuildTargetGroup.Android);
+
+                // Enable required Meta Quest 3 OpenXR features & interaction profiles on Android
+                var openxrSettings = UnityEngine.XR.OpenXR.OpenXRSettings.GetSettingsForBuildTargetGroup(BuildTargetGroup.Android);
+                if (openxrSettings != null)
+                {
+                    openxrSettings.renderMode = UnityEngine.XR.OpenXR.OpenXRSettings.RenderMode.SinglePassInstanced;
+                    openxrSettings.symmetricProjection = true;
+                    string[] enableMatches =
+                    {
+                        "MetaQuestFeature",
+                        "OculusTouchControllerProfile",
+                        "MetaQuestTouchPlusControllerProfile",
+                        "MetaQuestTouchProControllerProfile",
+                        "HandTracking",
+                        "MetaHandTrackingAim",
+                        "MetaQuestPassthroughFeature"
+                    };
+                    var features = openxrSettings.GetFeatures<UnityEngine.XR.OpenXR.Features.OpenXRFeature>();
+                    int enabledCount = 0;
+                    foreach (var f in features)
+                    {
+                        if (f == null) continue;
+                        string tn = f.GetType().Name;
+                        if (Array.Exists(enableMatches, m => string.Equals(m, tn, StringComparison.OrdinalIgnoreCase)))
+                        {
+                            f.enabled = true;
+                            EditorUtility.SetDirty(f);
+                            enabledCount++;
+                            Debug.Log($"[VCXR-QUEST] Enabled OpenXR Feature: {tn} ({f.name})");
+                        }
+                    }
+                    EditorUtility.SetDirty(openxrSettings);
+                    Debug.Log($"[VCXR-QUEST] OpenXR Android configured: SinglePassInstanced, symmetricProjection=true, enabledFeatures={enabledCount}/{features.Length}");
+                }
                 AssetDatabase.SaveAssets();
             }
             catch (Exception ex)

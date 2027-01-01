@@ -209,3 +209,21 @@ Inspected the Windows 11 development machine using non-destructive PowerShell qu
 
 ### Pending Physical Hardware Validation (Quest 3 Not Connected)
 - USB/ADB install of `VisionCardsXR.apk`, live passthrough, MRUK `v78+` optical QR scanning of `VC-003` Earth (and remaining 4 cards), Quest LAN AI check, Telugu Android font rendering, and actual Quest 3 `72 FPS` profiling remain marked **`NOT TESTED`** until the physical headset is connected and authorized.
+
+---
+
+## Session 7 — 2027-01-01 (OpenXR Feature Enablement Audit, World-Space VR Control Bar & Updated Quest 3 APK)
+
+### Completed Tasks
+1. **Fresh Hardware & Network Audit:** `adb devices -l` still empty (Quest 3 not connected); NVIDIA driver `621.47` untouched; Wi-Fi LAN IP updated (`10.12.235.234`).
+2. **Real OpenXR Catch & Fix (`Quest3AndroidBuildTool.cs`):**
+   - Audit of `OpenXR Package Settings.asset` caught that `enabledFeatures` had been `0/0` in batchmode.
+   - Added `FeatureHelpers.RefreshFeatures(BuildTargetGroup.Android)` and enabled all **6 real Meta Quest 3 OpenXR features (`6/45`)**: `MetaQuestFeature`, `HandTracking`, `MetaHandTrackingAim`, `OculusTouchControllerProfile`, `MetaQuestTouchPlusControllerProfile`, `MetaQuestTouchProControllerProfile`, plus `SinglePassInstanced` and `symmetricProjection = true`.
+   - Removed duplicate `com.oculus.supportedDevices` meta-data from `AndroidManifest.xml` so `MetaQuestFeature`'s generated manifest (`quest|quest2|cambria|eureka|quest3s`) merges cleanly.
+3. **Added Stereoscopic World-Space VR Bar (`WorldSpaceXRQuickBar.cs`):**
+   - Pure Unity `Canvas` (`RenderMode.WorldSpace`) auto-created whenever an active XR display is running (since `OnGUI` is unsuitable for binocular Quest views), exposing `Earth`, `Skull`, `Solar`, `Heart`, `Volcano`, `Explode`, `Play/Pause`, `MR / Lab`, and `Reset`.
+4. **Added One-Click LAN AI Launcher (`AIBackend/Start-AI-Backend-LAN.ps1`):** Auto-detects current Wi-Fi IPv4 and launches `server.py` on `0.0.0.0:8088` without storing credentials.
+5. **Rebuilt & Verified:**
+   - Desktop regression: **`6 / 6` PASS** (`REG_EXIT=0`).
+   - **Native Quest 3 APK:** `D:\VisionCards-XR\Builds\Quest3\VisionCardsXR.apk` — **`76.75 MB` (`80,475,882` bytes), `Result=Succeeded`, `0` Errors, `3` Warnings, `76.0 s`!**
+   - Physical headset tests remain honestly marked **`NOT TESTED`** until Quest 3 is attached via USB/ADB.
